@@ -8,6 +8,7 @@ import { HomePage } from '../features/home/HomePage'
 import { MaterialPage } from '../features/material/MaterialPage'
 import { NotFoundPage } from '../features/not-found/NotFoundPage'
 import { SearchPage } from '../features/search/SearchPage'
+import { ShelfPage } from '../features/shelf/ShelfPage'
 import { ThemePage } from '../features/theme/ThemePage'
 import { LightboxProvider } from '../ui/Lightbox'
 import { ErrorBoundary } from './ErrorBoundary'
@@ -20,6 +21,8 @@ function pageTitle(route: Route): string {
   switch (route.name) {
     case 'home':
       return 'ОСЬ — глубинный узел Организации'
+    case 'shelf':
+      return 'Полка — ОСЬ'
     case 'gallery':
       return 'Иллюстрации — ОСЬ'
     case 'theme': {
@@ -48,6 +51,8 @@ function routeView(route: Route) {
   switch (route.name) {
     case 'home':
       return <HomePage />
+    case 'shelf':
+      return <ShelfPage />
     case 'gallery':
       return <GalleryPage />
     case 'theme':
@@ -122,7 +127,7 @@ export function App() {
         >
           <Menu size={18} aria-hidden="true" />
         </button>
-        <a className="brand" href="#/" aria-label="ОСЬ — на полку">
+        <a className="brand" href="#/" aria-label="ОСЬ — на главную">
           <span className="brand__name">ОСЬ</span>
           <span className="brand__sub">глубинный архив</span>
         </a>

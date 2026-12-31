@@ -1,5 +1,6 @@
 export type Route =
   | { name: 'home' }
+  | { name: 'shelf' }
   | { name: 'theme'; volumeCode: string }
   | { name: 'material'; number: number; at: string | null }
   | { name: 'search'; query: string }
@@ -24,6 +25,10 @@ export function galleryHref(): string {
   return '#/gallery'
 }
 
+export function shelfHref(): string {
+  return '#/shelf'
+}
+
 /**
  * Разбирает hash приложения. `null` — это не маршрут (например, переход
  * по skip-link `#main-content`); такой hash не должен менять экран.
@@ -37,6 +42,7 @@ export function parseHash(hash: string): Route | null {
   const query = new URLSearchParams(queryPart)
 
   if (pathname === '/') return { name: 'home' }
+  if (pathname === '/shelf') return { name: 'shelf' }
   if (pathname === '/gallery') return { name: 'gallery' }
   if (pathname === '/search') return { name: 'search', query: query.get('q') ?? '' }
 
@@ -65,6 +71,8 @@ export function routeKey(route: Route): string {
   switch (route.name) {
     case 'home':
       return 'home'
+    case 'shelf':
+      return 'shelf'
     case 'gallery':
       return 'gallery'
     case 'theme':

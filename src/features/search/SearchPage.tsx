@@ -3,7 +3,7 @@ import { Search } from 'lucide-react'
 import { library } from '../../data/library'
 import { loadSearchIndex } from '../../data/loadMaterial'
 import { countLabel, formatMaterialNumber, RESULT_FORMS } from '../../domain/format'
-import { searchHref } from '../../domain/route'
+import { searchHref, shelfHref } from '../../domain/route'
 import {
   highlightText,
   queryTerms,
@@ -97,7 +97,7 @@ export function SearchPage({ query }: { query: string }) {
             <button type="button" className="button" onClick={() => setRetry((value) => value + 1)}>
               Повторить
             </button>
-            <a className="button button--ghost" href="#/">
+            <a className="button button--ghost" href={shelfHref()}>
               На полку
             </a>
           </div>
@@ -171,7 +171,7 @@ export function SearchPage({ query }: { query: string }) {
           ) : (
             <div className="empty-state">
               <p>По запросу «{query}» ничего не найдено. Попробуй одно слово или открой полку.</p>
-              <a className="button button--ghost" href="#/">
+              <a className="button button--ghost" href={shelfHref()}>
                 На полку
               </a>
             </div>

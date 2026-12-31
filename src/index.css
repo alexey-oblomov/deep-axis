@@ -539,6 +539,10 @@ img {
   color: var(--text);
 }
 
+#page-title {
+  display: inline-block;
+}
+
 .page-head h1 {
   max-width: 22ch;
   font-family: var(--font-serif);
@@ -613,6 +617,10 @@ img {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+}
+
+.section__note a {
+  white-space: nowrap;
 }
 
 .section__note a:hover,
@@ -851,7 +859,7 @@ img {
   text-align: center;
 }
 
-.volume__intro h3 {
+.volume__intro h2 {
   margin: 0;
   font-family: var(--font-serif);
   font-size: var(--text-title);
@@ -859,7 +867,7 @@ img {
   line-height: 1.25;
 }
 
-.volume__intro h3 a:hover {
+.volume__intro h2 a:hover {
   color: var(--gold);
 }
 
@@ -1921,9 +1929,274 @@ dialog::backdrop {
   padding-bottom: var(--space-6);
 }
 
+/* ---------- главная: обзор и вход ---------- */
+
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.75fr);
+  gap: var(--space-7);
+  align-items: start;
+  margin-top: var(--space-7);
+}
+
+.about__copy {
+  min-width: 0;
+}
+
+.about h2,
+.home-coda h2 {
+  margin: 0 0 var(--space-4);
+  color: var(--text);
+  font-family: var(--font-serif);
+  font-size: var(--text-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.about__copy p {
+  max-width: 68ch;
+  margin: 0 0 var(--space-4);
+  color: var(--muted);
+  font-size: var(--text-body);
+  line-height: 1.65;
+}
+
+.about__copy .about__lead {
+  color: var(--text-soft);
+  font-size: var(--text-title);
+  line-height: 1.5;
+}
+
+.about__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.about__quote {
+  margin: 0;
+  padding: var(--space-5);
+  border-left: 1px solid var(--gold-deep);
+  border-radius: var(--r-md);
+  background: var(--ink-1);
+  color: var(--text-soft);
+  font-family: var(--font-serif);
+  font-size: var(--text-title);
+  line-height: 1.45;
+}
+
+.about__quote cite {
+  display: block;
+  margin-top: var(--space-3);
+  color: var(--faint);
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  font-style: normal;
+}
+
+.world-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.world-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--ink-1);
+  transition: border-color 150ms ease;
+}
+
+.world-card:hover {
+  border-color: var(--line-strong);
+}
+
+.world-card__media {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--ink-1);
+}
+
+.world-card__media:hover {
+  border-color: var(--line);
+  background: var(--ink-1);
+}
+
+.world-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.world-card__kicker {
+  color: var(--gold-deep);
+}
+
+.world-card h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-title);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.world-card h3 a:hover {
+  color: var(--gold);
+}
+
+.world-card__summary {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-small);
+  line-height: 1.55;
+}
+
+.world-card__link {
+  margin-top: auto;
+  padding-top: var(--space-2);
+  font-size: var(--text-small);
+}
+
+.structure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.structure__text {
+  max-width: 78ch;
+  margin: 0;
+  color: var(--text-soft);
+  font-size: var(--text-body);
+  line-height: 1.65;
+}
+
+.structure__scheme {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.structure__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.theme-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--ink-1);
+  transition:
+    border-color 150ms ease,
+    background-color 150ms ease;
+}
+
+.theme-card:hover {
+  border-color: var(--line-strong);
+  background: var(--ink-2);
+}
+
+.theme-card__head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.theme-card__code {
+  color: var(--gold-deep);
+  font-family: var(--font-mono);
+  font-size: var(--text-meta);
+}
+
+.theme-card__title {
+  color: var(--text);
+  font-family: var(--font-serif);
+  font-size: var(--text-title);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.theme-card__desc {
+  color: var(--muted);
+  font-size: var(--text-small);
+  line-height: 1.5;
+}
+
+.theme-card__count {
+  margin-top: auto;
+  padding-top: var(--space-2);
+  color: var(--faint);
+  font-size: var(--text-meta);
+}
+
+.home-coda {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-6);
+  margin-top: var(--space-7);
+  padding: var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--ink-1);
+}
+
+.home-coda h2 {
+  margin-bottom: var(--space-2);
+}
+
+.home-coda p {
+  max-width: 58ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-small);
+  line-height: 1.55;
+}
+
+.home-coda__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: flex-end;
+  max-width: 520px;
+}
+
 /* ---------- приспособление к экрану ---------- */
 
 @media (max-width: 1100px) {
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .about__quote {
+    max-width: 560px;
+  }
+
+  .theme-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .hero {
     grid-template-columns: 1fr;
     gap: var(--space-6);
@@ -1975,6 +2248,15 @@ dialog::backdrop {
   .site-footer {
     padding: var(--space-4) var(--space-5);
   }
+
+  .home-coda {
+    flex-direction: column;
+  }
+
+  .home-coda__actions {
+    justify-content: flex-start;
+    max-width: none;
+  }
 }
 
 @media (max-width: 720px) {
@@ -2021,9 +2303,24 @@ dialog::backdrop {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .world-grid,
+  .theme-grid,
   .art-grid,
   .scheme-grid {
     grid-template-columns: 1fr;
+  }
+
+  .about__copy .about__lead {
+    font-size: var(--text-body);
+  }
+
+  .about__quote {
+    padding: var(--space-4);
+    font-size: var(--text-body);
+  }
+
+  .home-coda {
+    padding: var(--space-4);
   }
 
   .section__head {

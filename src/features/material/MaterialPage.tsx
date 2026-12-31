@@ -9,7 +9,7 @@ import {
   SCHEME_FORMS,
   SECTION_FORMS,
 } from '../../domain/format'
-import { materialHref, themeHref } from '../../domain/route'
+import { materialHref, shelfHref, themeHref } from '../../domain/route'
 import type { MaterialContent, TocItem } from '../../domain/types'
 import { useActiveHeading } from '../../lib/useActiveHeading'
 import { useLightbox } from '../../ui/Lightbox'
@@ -151,7 +151,7 @@ export function MaterialPage({ number, at }: { number: number; at: string | null
   return (
     <article className="material-page">
       <nav className="breadcrumbs" aria-label="Хлебные крошки">
-        <a href="#/">Полка</a>
+        <a href={shelfHref()}>Полка</a>
         <span aria-hidden="true">/</span>
         <a href={themeHref(meta.volumeCode)}>{meta.volumeTitle}</a>
         <span aria-hidden="true">/</span>
@@ -227,7 +227,7 @@ export function MaterialPage({ number, at }: { number: number; at: string | null
                 >
                   Повторить
                 </button>
-                <a className="button button--ghost" href="#/">
+                <a className="button button--ghost" href={shelfHref()}>
                   На полку
                 </a>
               </div>

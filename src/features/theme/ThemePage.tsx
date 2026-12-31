@@ -6,7 +6,7 @@ import {
   SCHEME_FORMS,
   SECTION_FORMS,
 } from '../../domain/format'
-import { materialHref, themeHref } from '../../domain/route'
+import { materialHref, shelfHref, themeHref } from '../../domain/route'
 import { SchemeCard } from '../../ui/Media'
 import { NotFoundPage } from '../not-found/NotFoundPage'
 
@@ -20,7 +20,7 @@ export function ThemePage({ volumeCode }: { volumeCode: string }) {
   return (
     <div className="theme-page">
       <nav className="breadcrumbs" aria-label="Хлебные крошки">
-        <a href="#/">Полка</a>
+        <a href={shelfHref()}>Полка</a>
         <span aria-hidden="true">/</span>
         <span>Том {volume.code}</span>
       </nav>

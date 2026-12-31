@@ -5,6 +5,7 @@ import {
   parseHash,
   routeKey,
   searchHref,
+  shelfHref,
   themeHref,
 } from '../../src/domain/route'
 
@@ -13,6 +14,7 @@ describe('маршруты', () => {
     expect(parseHash('')).toEqual({ name: 'home' })
     expect(parseHash('#')).toEqual({ name: 'home' })
     expect(parseHash('#/')).toEqual({ name: 'home' })
+    expect(parseHash('#/shelf')).toEqual({ name: 'shelf' })
   })
 
   it('не считает якорь skip-link маршрутом приложения', () => {
@@ -52,6 +54,7 @@ describe('маршруты', () => {
     expect(searchHref('  Венец  ')).toBe('#/search?q=%D0%92%D0%B5%D0%BD%D0%B5%D1%86')
     expect(searchHref('   ')).toBe('#/search')
     expect(galleryHref()).toBe('#/gallery')
+    expect(shelfHref()).toBe('#/shelf')
   })
 
   it('различает ключи маршрута для фокуса и перерисовки', () => {
@@ -60,5 +63,7 @@ describe('маршруты', () => {
     expect(routeKey({ name: 'search', query: 'a' })).not.toBe(
       routeKey({ name: 'search', query: 'b' }),
     )
+    expect(routeKey({ name: 'shelf' })).toBe('shelf')
+    expect(routeKey({ name: 'home' })).not.toBe(routeKey({ name: 'shelf' }))
   })
 })

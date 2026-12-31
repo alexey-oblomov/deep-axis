@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
-import { ChevronRight, Images, Library } from 'lucide-react'
+import { ChevronRight, Compass, Images, Library } from 'lucide-react'
 import { getMaterial, library } from '../data/library'
 import type { Route } from '../domain/route'
-import { galleryHref, materialHref, themeHref } from '../domain/route'
+import { galleryHref, materialHref, shelfHref, themeHref } from '../domain/route'
 import { CONCEPT_FORMS, countLabel, formatMaterialNumber, MATERIAL_FORMS } from '../domain/format'
 
 interface SidebarProps {
@@ -49,6 +49,15 @@ export function Sidebar({ route, onNavigate, idPrefix = 'desktop' }: SidebarProp
           className="sidebar-link"
           href="#/"
           aria-current={route.name === 'home' ? 'page' : undefined}
+          onClick={onNavigate}
+        >
+          <Compass size={14} aria-hidden="true" />
+          <span>Обзор</span>
+        </a>
+        <a
+          className="sidebar-link"
+          href={shelfHref()}
+          aria-current={route.name === 'shelf' ? 'page' : undefined}
           onClick={onNavigate}
         >
           <Library size={14} aria-hidden="true" />

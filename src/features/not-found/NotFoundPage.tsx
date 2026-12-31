@@ -1,3 +1,5 @@
+import { shelfHref } from '../../domain/route'
+
 export function NotFoundPage({ path }: { path?: string }) {
   return (
     <section className="empty-page">
@@ -10,7 +12,7 @@ export function NotFoundPage({ path }: { path?: string }) {
           ? `Адрес «${path}» не ведёт ни в том, ни в материал.`
           : 'Такого адреса в корпусе нет.'}
       </p>
-      <a className="button button--primary" href="#/">
+      <a className="button button--primary" href={shelfHref()}>
         На полку
       </a>
     </section>

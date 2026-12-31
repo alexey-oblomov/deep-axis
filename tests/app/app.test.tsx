@@ -15,13 +15,16 @@ function main() {
   return screen.getByRole('main')
 }
 
-describe('оболочка и полка', () => {
-  it('главная показывает имя мира, числа, маршруты, полку и концепт-арты', () => {
+describe('обзор и полка', () => {
+  it('главная объясняет проект и показывает визуальный обзор', () => {
     renderAt('#/')
     expect(screen.getByRole('heading', { level: 1, name: 'ОСЬ' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Маршруты чтения' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Полка' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Концепт-арты' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Что это' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Что здесь можно увидеть' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Как устроена ОСЬ' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'С чего начать' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Темы' })).toBeInTheDocument()
+    expect(screen.getByText(/небо — слишком ненадёжная крыша/u)).toBeInTheDocument()
     expect(screen.getByText('больших Мез')).toBeInTheDocument()
     expect(screen.getByText('малая Меза')).toBeInTheDocument()
     expect(screen.getByText('жилая глубина')).toBeInTheDocument()
@@ -32,8 +35,20 @@ describe('оболочка и полка', () => {
       'href',
       '#/material/1',
     )
-    expect(document.querySelectorAll('.volume').length).toBe(11)
-    expect(document.querySelectorAll('.art-card').length).toBe(9)
+    expect(screen.getByRole('link', { name: /Открыть полку/u })).toHaveAttribute('href', '#/shelf')
+    expect(document.querySelectorAll('.world-card').length).toBe(4)
+    expect(document.querySelectorAll('.theme-card').length).toBe(11)
+    expect(document.querySelectorAll('.material-row').length).toBe(0)
+  })
+
+  it('полка показывает полный указатель материалов', async () => {
+    const user = userEvent.setup()
+    renderAt('#/')
+    await user.click(screen.getByRole('link', { name: /Открыть полку/u }))
+    expect(await screen.findByRole('heading', { level: 1, name: 'Полка' })).toBeInTheDocument()
+    expect(window.location.hash).toBe('#/shelf')
+    await waitFor(() => expect(document.querySelectorAll('.volume').length).toBe(11))
+    expect(document.querySelectorAll('.material-row').length).toBe(37)
   })
 
   it('переход по обложке открывает материал, фокус уходит на h1', async () => {
@@ -211,7 +226,7 @@ describe('неизвестный адрес и изолированные ком
     expect(
       screen.getByRole('heading', { level: 1, name: 'Страница не найдена' }),
     ).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'На полку' })).toHaveAttribute('href', '#/')
+    expect(screen.getByRole('link', { name: 'На полку' })).toHaveAttribute('href', '#/shelf')
   })
 
   it('карточка и фигура концепт-арта открывают просмотр', async () => {
