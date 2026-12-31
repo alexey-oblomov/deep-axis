@@ -7,7 +7,7 @@
 **Тип:** статический веб-читатель. **Стек:** React 18, TypeScript, Vite 6, CSS-токены.
 **Дизайн-система:** «Глубинный журнал», версия 1.1. **Статус:** 0.1.0.
 
-Репозиторий: <https://github.com/alexey-oblomov/deep-axis>
+Репозиторий: <https://github.com/alexey-oblomov/deep-axis> · Онлайн: <https://alexey-oblomov.github.io/deep-axis/>
 
 ![Главная «ОСЬ»: обложка, числа мира, маршруты и содержание](docs/screenshots/home-1440.png)
 
@@ -25,6 +25,12 @@ pnpm build     # production-сборка в dist/
 Если в PowerShell не запускается шим `pnpm`, используй `pnpm.cmd`. Приложение не требует
 сервера: `dist/` можно положить на любой статический хостинг, включая подпапку GitHub Pages.
 Маршруты хешевые (`#/material/9`), поэтому прямые ссылки переживают перезагрузку.
+
+## Публикация
+
+Push в `main` запускает `.github/workflows/deploy.yml`: установка зависимостей, `pnpm check`,
+`pnpm build` и выкладка `dist/` в GitHub Pages. В настройках репозитория источник Pages — GitHub
+Actions. Живой адрес: <https://alexey-oblomov.github.io/deep-axis/>.
 
 ## Что умеет
 

@@ -139,6 +139,16 @@ Markdown-парсер, YAML и Sharp не входят в runtime-бандл. Б
   схему/арт в текстовый резерв.
 - `prefers-reduced-motion` отключает переходы; `:focus-visible` — 2px латунью.
 
+## Публикация
+
+Push в `main` запускает `.github/workflows/deploy.yml`: pnpm 12.31.0, Node 26, `pnpm install
+--frozen-lockfile`, `pnpm check`, `pnpm build`, загрузка `dist/` артефактом и `deploy-pages`.
+Источник GitHub Pages — GitHub Actions. Адрес:
+<https://alexey-oblomov.github.io/deep-axis/>.
+
+`base: './'` и hash-маршруты позволяют сайту жить в подпапке `/deep-axis/`; абсолютных путей к
+ассетам нет.
+
 ## Проверки
 
 ```powershell
