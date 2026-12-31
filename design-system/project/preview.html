@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>ОСЬ — превью дизайн-системы</title>
+    <link rel="stylesheet" href="./tokens.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--ink-0);
+        color: var(--text);
+        font-family: var(--font-sans);
+        font-size: var(--text-body);
+        line-height: 1.6;
+      }
+      main {
+        width: min(1080px, calc(100% - 48px));
+        margin: 0 auto;
+        padding: 48px 0 72px;
+      }
+      h1,
+      h2 {
+        font-family: var(--font-serif);
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      h1 {
+        margin: 0;
+        font-size: var(--text-hero);
+        font-weight: 500;
+        letter-spacing: -0.03em;
+        line-height: 0.95;
+      }
+      h2 {
+        margin: 48px 0 12px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--line);
+        font-size: var(--text-display);
+        line-height: 1.2;
+      }
+      p {
+        max-width: 72ch;
+        color: var(--text-soft);
+      }
+      .eyebrow {
+        margin: 0 0 8px;
+        color: var(--gold-deep);
+        font-size: var(--text-meta);
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+      }
+      .swatches {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 12px;
+        margin-top: 16px;
+      }
+      .swatch {
+        padding: 12px;
+        border: 1px solid var(--line);
+        border-radius: var(--r-md);
+        background: var(--ink-1);
+        color: var(--muted);
+        font-size: var(--text-small);
+      }
+      .swatch::before {
+        display: block;
+        height: 44px;
+        margin-bottom: 8px;
+        border: 1px solid var(--line);
+        border-radius: var(--r-sm);
+        background: var(--swatch, var(--ink-0));
+        content: '';
+      }
+      .panel {
+        margin-top: 16px;
+        padding: 24px;
+        border: 1px solid var(--line);
+        border-radius: var(--r-lg);
+        background: var(--ink-1);
+      }
+      .panel h3 {
+        margin: 0 0 8px;
+        font-size: var(--text-title);
+      }
+      .caption {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: var(--text-small);
+      }
+      .focus-demo {
+        padding: 6px 8px;
+        border: 0;
+        background: transparent;
+      }
+      .focus-demo:focus {
+        outline: 2px solid var(--gold);
+        outline-offset: 2px;
+      }
+      .small-note {
+        color: var(--faint);
+        font-size: var(--text-meta);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">дизайн-система · версия 1.1</p>
+      <h1>Глубинный журнал</h1>
+      <p>
+        Холодные каменные поверхности, один латунный акцент и плотная справочная типографика. Экран
+        — документ и прибор одновременно.
+      </p>
+
+      <h2>Цвет</h2>
+      <div class="swatches">
+        <div class="swatch" style="--swatch: var(--ink-0)">ink-0 · #07090c</div>
+        <div class="swatch" style="--swatch: var(--ink-1)">ink-1 · #0b1014</div>
+        <div class="swatch" style="--swatch: var(--ink-2)">ink-2 · #0f161b</div>
+        <div class="swatch" style="--swatch: var(--ink-3)">ink-3 · #151f26</div>
+        <div class="swatch" style="--swatch: var(--gold)">gold · #d6a55c</div>
+        <div class="swatch" style="--swatch: var(--gold-deep)">gold-deep · #b78847</div>
+        <div class="swatch" style="--swatch: var(--ok)">ok · #64b89d</div>
+        <div class="swatch" style="--swatch: var(--warn)">warn · #d18e4f</div>
+        <div class="swatch" style="--swatch: var(--alert)">alert · #cc7072</div>
+      </div>
+
+      <h2>Типографика</h2>
+      <div class="panel">
+        <h1 style="font-size: var(--text-display); line-height: 1.2">Заголовок экрана</h1>
+        <h3>Заголовок карточки</h3>
+        <p>
+          Проза материала: 15 пикселей, межстрочный 1.65. Длинный текст остаётся читаемым, а таблицы
+          и схемы — частью документа.
+        </p>
+        <p class="caption">Аннотация и метаданные — 13 пикселей.</p>
+        <p class="eyebrow">служебная метка</p>
+        <p class="mono" style="margin: 0; color: var(--muted)">09.14 · 4 200 000 · vector</p>
+      </div>
+
+      <h2>Действия и состояния</h2>
+      <div class="panel">
+        <div class="row">
+          <a class="button button--primary" href="#focus-demo">Начать с концепта</a>
+          <a class="button button--ghost" href="#focus-demo">Смотреть иллюстрации</a>
+          <span class="chip">схема</span>
+          <span class="chip">концепт-арт · не канон</span>
+        </div>
+        <div class="row" style="margin-top: 16px">
+          <span class="status status--ok">штатно</span>
+          <span class="status status--warn">внимание</span>
+          <span class="status status--alert">кризис</span>
+        </div>
+        <p class="small-note" style="margin-top: 16px">
+          Фокус видим и на кнопке, и на ссылке: 2 px латунью с отступом 2 px.
+        </p>
+        <button id="focus-demo" class="button focus-demo" type="button">Проверить фокус</button>
+      </div>
+
+      <h2>Тень и форма</h2>
+      <div class="panel" style="box-shadow: var(--shadow-overlay)">
+        <h3>Плавающий слой</h3>
+        <p class="caption">Тень только для плавающих слоёв: поиск, меню, просмотр схемы.</p>
+      </div>
+    </main>
+  </body>
+</html>

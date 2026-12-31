@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+test-results/
+.tmpdir/
+*.log
+.DS_Store

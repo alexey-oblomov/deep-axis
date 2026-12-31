@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800" role="img" aria-labelledby="title desc">
+  <title id="title">Покров — разрез поверхности Керна</title>
+  <desc id="desc">Схематический разрез Покрова: атмосфера, атмосферные иглы, зеркальные леса, ложные города, гнёзда, порт с иглой, панцирь, кора, станции Слуха и тепловые контуры. Не в масштабе, не визуальный контракт.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08182b"/>
+      <stop offset="100%" stop-color="#112b44"/>
+    </linearGradient>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10243a"/>
+      <stop offset="100%" stop-color="#081523"/>
+    </linearGradient>
+    <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="2600" height="1800" fill="#081321"/>
+
+<rect x="120" y="130" width="1680" height="430" rx="14" fill="url(#sky)" stroke="#23415e" />
+<rect x="120" y="560" width="1680" height="140" rx="0" fill="#173048" stroke="#36546f" />
+<rect x="120" y="700" width="1680" height="220" rx="0" fill="#10243a" stroke="#2f4b68" />
+<rect x="120" y="920" width="1680" height="780" rx="0" fill="url(#crust)" stroke="#223d59" />
+<text x="60" y="165" font-size="18" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Атмосфера</text>
+<text x="60" y="625" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Лицо</text>
+<text x="60" y="650" font-size="13" fill="#91abc5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0–сотни м</text>
+<text x="60" y="760" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Панцирь</text>
+<text x="60" y="786" font-size="13" fill="#91abc5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">укрытия и створы</text>
+<text x="60" y="970" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Кора</text>
+<text x="60" y="996" font-size="13" fill="#91abc5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Слух» и тепло</text>
+<text x="60" y="1730" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">ниже — стволы,</text>
+<text x="60" y="1750" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">жилы и Корни</text>
+<text x="1840" y="118" font-size="13" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">схема; не в масштабе</text>
+<circle cx="300" cy="240" r="48" fill="#ffd166" stroke="#fff0b8" stroke-width="2" filter="url(#glow)"/>
+<line x1="360" y1="240" x2="382" y2="240" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="351.9615242270663" y1="270" x2="371.014083110324" y2="281" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="330" y1="291.9615242270663" x2="341" y2="311.01408311032395" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="300" y1="300" x2="300" y2="322" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="270" y1="291.9615242270663" x2="259" y2="311.014083110324" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="248.03847577293368" y1="270" x2="228.98591688967602" y2="281" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="240" y1="240" x2="218" y2="240" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="248.03847577293368" y1="210.00000000000003" x2="228.98591688967602" y2="199.00000000000003" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="270" y1="188.03847577293368" x2="258.99999999999994" y2="168.98591688967605" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="300" y1="180" x2="300" y2="158" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="330" y1="188.03847577293368" x2="341" y2="168.98591688967605" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<line x1="351.9615242270663" y1="209.99999999999997" x2="371.01408311032395" y2="198.99999999999997" stroke="#ffd166" stroke-width="2" opacity="0.7"/>
+<ellipse cx="510" cy="300" rx="110" ry="38.5" fill="#294965" opacity="0.7"/>
+<ellipse cx="680" cy="250" rx="85" ry="29.749999999999996" fill="#294965" opacity="0.7"/>
+<ellipse cx="790" cy="325" rx="95" ry="33.25" fill="#294965" opacity="0.7"/>
+<ellipse cx="420" cy="380" rx="75" ry="26.25" fill="#294965" opacity="0.7"/>
+<line x1="500" y1="350" x2="490" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="522" y1="350" x2="512" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="544" y1="350" x2="534" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="566" y1="350" x2="556" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="588" y1="350" x2="578" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="610" y1="350" x2="600" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="632" y1="350" x2="622" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="654" y1="350" x2="644" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="676" y1="350" x2="666" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="698" y1="350" x2="688" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="720" y1="350" x2="710" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="742" y1="350" x2="732" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="764" y1="350" x2="754" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<line x1="786" y1="350" x2="776" y2="390" stroke="#7fb5dc" stroke-width="1" opacity="0.35"/>
+<text x="835" y="405" font-size="16" fill="#9edcff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">зеркальный лес</text>
+<line x1="450" y1="300" x2="830" y2="460" stroke="#d8f2ff" stroke-width="1.6" stroke-dasharray="4 5" opacity="0.75"/>
+<line x1="810" y1="560" x2="810" y2="500" stroke="#6787a5" stroke-width="3" opacity="1"/>
+<ellipse cx="796" cy="488" rx="18" ry="7" transform="rotate(-22 796 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="810" cy="488" rx="18" ry="7" transform="rotate(0 810 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="824" cy="488" rx="18" ry="7" transform="rotate(22 824 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<line x1="852" y1="560" x2="852" y2="482" stroke="#6787a5" stroke-width="3" opacity="1"/>
+<ellipse cx="838" cy="470" rx="18" ry="7" transform="rotate(-22 838 470)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="852" cy="470" rx="18" ry="7" transform="rotate(0 852 470)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="866" cy="470" rx="18" ry="7" transform="rotate(22 866 470)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<line x1="894" y1="560" x2="894" y2="500" stroke="#6787a5" stroke-width="3" opacity="1"/>
+<ellipse cx="880" cy="488" rx="18" ry="7" transform="rotate(-22 880 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="894" cy="488" rx="18" ry="7" transform="rotate(0 894 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="908" cy="488" rx="18" ry="7" transform="rotate(22 908 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<line x1="936" y1="560" x2="936" y2="482" stroke="#6787a5" stroke-width="3" opacity="1"/>
+<ellipse cx="922" cy="470" rx="18" ry="7" transform="rotate(-22 922 470)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="936" cy="470" rx="18" ry="7" transform="rotate(0 936 470)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="950" cy="470" rx="18" ry="7" transform="rotate(22 950 470)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<line x1="978" y1="560" x2="978" y2="500" stroke="#6787a5" stroke-width="3" opacity="1"/>
+<ellipse cx="964" cy="488" rx="18" ry="7" transform="rotate(-22 964 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="978" cy="488" rx="18" ry="7" transform="rotate(0 978 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<ellipse cx="992" cy="488" rx="18" ry="7" transform="rotate(22 992 488)" fill="#a9ddff" stroke="#e5f7ff" stroke-width="1" opacity="0.95"/>
+<line x1="890" y1="560" x2="890" y2="900" stroke="#9edcff" stroke-width="3" stroke-dasharray="3 6" opacity="0.65"/>
+<text x="908" y="870" font-size="14" fill="#9edcff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">световой колодец</text>
+<text x="1130" y="235" font-size="17" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">12 погодных полей × 4 иглы = 48</text>
+<line x1="1150" y1="560" x2="1150" y2="300" stroke="#ffb86b" stroke-width="4" opacity="1"/>
+<line x1="1141" y1="326" x2="1159" y2="326" stroke="#ffe1a3" stroke-width="2" opacity="1"/>
+<circle cx="1150" cy="290" r="5" fill="#ffe7b3" stroke="#ffb86b" stroke-width="1.4" filter="url(#glow)"/>
+<line x1="1150" y1="300" x2="1136" y2="270" stroke="#ffcf8a" stroke-width="1.2" opacity="0.55"/>
+<line x1="1150" y1="300" x2="1162" y2="262" stroke="#ffcf8a" stroke-width="1.2" opacity="0.55"/>
+<line x1="1210" y1="560" x2="1210" y2="255" stroke="#ffb86b" stroke-width="4" opacity="1"/>
+<line x1="1201" y1="281" x2="1219" y2="281" stroke="#ffe1a3" stroke-width="2" opacity="1"/>
+<circle cx="1210" cy="245" r="5" fill="#ffe7b3" stroke="#ffb86b" stroke-width="1.4" filter="url(#glow)"/>
+<line x1="1210" y1="255" x2="1196" y2="225" stroke="#ffcf8a" stroke-width="1.2" opacity="0.55"/>
+<line x1="1210" y1="255" x2="1222" y2="217" stroke="#ffcf8a" stroke-width="1.2" opacity="0.55"/>
+<line x1="1270" y1="560" x2="1270" y2="315" stroke="#ffb86b" stroke-width="4" opacity="1"/>
+<line x1="1261" y1="341" x2="1279" y2="341" stroke="#ffe1a3" stroke-width="2" opacity="1"/>
+<circle cx="1270" cy="305" r="5" fill="#ffe7b3" stroke="#ffb86b" stroke-width="1.4" filter="url(#glow)"/>
+<line x1="1270" y1="315" x2="1256" y2="285" stroke="#ffcf8a" stroke-width="1.2" opacity="0.55"/>
+<line x1="1270" y1="315" x2="1282" y2="277" stroke="#ffcf8a" stroke-width="1.2" opacity="0.55"/>
+<line x1="1330" y1="560" x2="1330" y2="280" stroke="#ffb86b" stroke-width="4" opacity="1"/>
+<line x1="1321" y1="306" x2="1339" y2="306" stroke="#ffe1a3" stroke-width="2" opacity="1"/>
+<circle cx="1330" cy="270" r="5" fill="#ffe7b3" stroke="#ffb86b" stroke-width="1.4" filter="url(#glow)"/>
+<line x1="1330" y1="280" x2="1316" y2="250" stroke="#ffcf8a" stroke-width="1.2" opacity="0.55"/>
+<line x1="1330" y1="280" x2="1342" y2="242" stroke="#ffcf8a" stroke-width="1.2" opacity="0.55"/>
+<text x="1140" y="610" font-size="13" fill="#ffd7a1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">погода и облака</text>
+<line x1="610" y1="120" x2="610" y2="560" stroke="#ffd166" stroke-width="2" stroke-dasharray="7 6" opacity="0.8"/>
+<text x="628" y="155" font-size="15" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">игла → Венец</text>
+<circle cx="610" cy="560" r="58" fill="#0b1c2e" stroke="#ffd166" stroke-width="4" />
+<circle cx="610" cy="560" r="40" fill="#122b42" stroke="#ffcf67" stroke-width="2" />
+<line x1="540" y1="560" x2="552" y2="560" stroke="#ffd166" stroke-width="5" opacity="1"/>
+<line x1="668" y1="560" x2="680" y2="560" stroke="#ffd166" stroke-width="5" opacity="1"/>
+<text x="688" y="555" font-size="16" fill="#ffe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">порт</text>
+<rect x="572" y="610" width="76" height="610" rx="4" fill="#0f1e2e" stroke="#c99b45" opacity="0.9"/>
+<text x="658" y="710" font-size="13" fill="#ffd9a1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">ствол к Мезе</text>
+<text x="658" y="730" font-size="13" fill="#91abc5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">игла / капсулы</text>
+<text x="658" y="1500" font-size="15" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 портов</text>
+<text x="658" y="1522" font-size="13" fill="#91abc5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 больших Мез</text>
+<rect x="435" y="542" width="72" height="36" rx="6" fill="#142a3e" stroke="#7d9ab6" />
+<text x="438" y="530" font-size="12" fill="#b6cbe1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">сервисное устье</text>
+<rect x="274" y="542" width="52" height="18" rx="4" fill="#152a3d" stroke="#ff7a7a" />
+<line x1="300" y1="542" x2="300" y2="506" stroke="#ff8b8b" stroke-width="3" opacity="1"/>
+<circle cx="300" cy="502" r="7" fill="#ff7a7a" stroke="#ffd6d6" stroke-width="1.2" />
+<text x="300" y="582" font-size="12" fill="#ff9b9b" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">гнездо</text>
+<rect x="1674" y="542" width="52" height="18" rx="4" fill="#152a3d" stroke="#ff7a7a" />
+<line x1="1700" y1="542" x2="1700" y2="506" stroke="#ff8b8b" stroke-width="3" opacity="1"/>
+<circle cx="1700" cy="502" r="7" fill="#ff7a7a" stroke="#ffd6d6" stroke-width="1.2" />
+<text x="1700" y="582" font-size="12" fill="#ff9b9b" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">гнездо</text>
+<text x="450" y="600" font-size="16" fill="#ff9b9b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">4_000 гнёзд</text>
+<text x="1515" y="450" font-size="16" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ложный город</text>
+<rect x="1500" y="490" width="28" height="70" rx="2" fill="#12263a" stroke="#55728f" />
+<rect x="1507" y="508" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1507" y="530" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1540" y="455" width="28" height="105" rx="2" fill="#12263a" stroke="#55728f" />
+<rect x="1547" y="473" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1547" y="495" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1580" y="505" width="28" height="55" rx="2" fill="#12263a" stroke="#55728f" />
+<rect x="1587" y="523" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1587" y="545" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1620" y="472" width="28" height="88" rx="2" fill="#12263a" stroke="#55728f" />
+<rect x="1627" y="490" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1627" y="512" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1660" y="515" width="28" height="45" rx="2" fill="#12263a" stroke="#55728f" />
+<rect x="1667" y="533" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1667" y="555" width="5" height="8" rx="0" fill="#ffd166" stroke="none" opacity="0.8"/>
+<rect x="1490" y="560" width="210" height="8" rx="0" fill="#213c57" stroke="none" />
+<text x="980" y="1130" font-size="17" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">«Слух» — 4_000 станций в коре</text>
+<circle cx="1000" cy="1180" r="15" fill="#0d1f31" stroke="#c7a4ff" stroke-width="2" />
+<circle cx="1000" cy="1180" r="4" fill="#d9bfff" stroke="none" stroke-width="1" />
+<line x1="972" y1="1202" x2="992" y2="1192" stroke="#6d59a0" stroke-width="1.5" opacity="1"/>
+<line x1="1008" y1="1192" x2="1028" y2="1202" stroke="#6d59a0" stroke-width="1.5" opacity="1"/>
+<circle cx="1250" cy="1310" r="15" fill="#0d1f31" stroke="#c7a4ff" stroke-width="2" />
+<circle cx="1250" cy="1310" r="4" fill="#d9bfff" stroke="none" stroke-width="1" />
+<line x1="1222" y1="1332" x2="1242" y2="1322" stroke="#6d59a0" stroke-width="1.5" opacity="1"/>
+<line x1="1258" y1="1322" x2="1278" y2="1332" stroke="#6d59a0" stroke-width="1.5" opacity="1"/>
+<circle cx="1520" cy="1200" r="15" fill="#0d1f31" stroke="#c7a4ff" stroke-width="2" />
+<circle cx="1520" cy="1200" r="4" fill="#d9bfff" stroke="none" stroke-width="1" />
+<line x1="1492" y1="1222" x2="1512" y2="1212" stroke="#6d59a0" stroke-width="1.5" opacity="1"/>
+<line x1="1528" y1="1212" x2="1548" y2="1222" stroke="#6d59a0" stroke-width="1.5" opacity="1"/>
+<circle cx="800" cy="1430" r="15" fill="#0d1f31" stroke="#c7a4ff" stroke-width="2" />
+<circle cx="800" cy="1430" r="4" fill="#d9bfff" stroke="none" stroke-width="1" />
+<line x1="772" y1="1452" x2="792" y2="1442" stroke="#6d59a0" stroke-width="1.5" opacity="1"/>
+<line x1="808" y1="1442" x2="828" y2="1452" stroke="#6d59a0" stroke-width="1.5" opacity="1"/>
+<path d="M400 1450 C600 1340 700 1450 900 1380 S1300 1500 1600 1390" fill="none" stroke="#ff9b6b" stroke-width="3" opacity="0.65"/>
+<text x="1160" y="1475" font-size="13" fill="#ffb28b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">тепло к зеркалам и радиаторам</text>
+<text x="650" y="1735" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">к якорям Кокона — 8–12 км</text>
+<rect x="1880" y="100" width="660" height="1640" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="1910" y="148" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Покров в цифрах</text>
+<text x="1910" y="177" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">поверхность, погода и укрытие</text>
+<text x="1910" y="225" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Ярусы</text>
+<text x="1910" y="255" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Лицо: почва, зеркала, ложные города, иглы, гнёзда.</text>
+<text x="1910" y="280" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Панцирь: бронеплиты, створы, склады, убежища.</text>
+<text x="1910" y="305" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Кора: «Слух», тепло, стволы.</text>
+<text x="1910" y="352" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Порты</text>
+<text x="1910" y="382" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 портов на семи секторах; 6 активных.</text>
+<text x="1910" y="407" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Порт 6 «Тишина» работает в штатном режиме.</text>
+<text x="1910" y="432" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12 устьев: 7 портов и 5 сервисных.</text>
+<text x="1910" y="479" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Погода</text>
+<text x="1910" y="509" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12 полей × 4 атмосферные иглы = 48.</text>
+<text x="1910" y="534" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Зеркальные леса: свет, тепло, маскировка.</text>
+<text x="1910" y="559" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 световых колодцев больших Мез.</text>
+<text x="1910" y="606" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Оборона</text>
+<text x="1910" y="636" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4_000 гнёзд: датчики, реле, зенитные точки.</text>
+<text x="1910" y="661" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4_000 станций «Слух» — отдельная сеть в коре.</text>
+<text x="1910" y="686" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Щит» не управляет Покровом в одиночку.</text>
+<text x="1910" y="733" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Время</text>
+<text x="1910" y="763" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">13 минут — полная складка.</text>
+<text x="1910" y="788" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">72 часа — тепловой буфер до остановки.</text>
+<text x="1910" y="813" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Полог Венца — 90 секунд.</text>
+<text x="1910" y="860" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Управление</text>
+<text x="1910" y="890" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Служба Покрова — гражданская; Смотритель — Совет Семи.</text>
+<text x="1910" y="915" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Караул Покрова — гнёзда; Щит — через Ткача.</text>
+<text x="1910" y="940" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Куратор — внешний ключ, не погода.</text>
+<text x="1910" y="987" font-size="20" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Люди</text>
+<text x="1910" y="1017" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Постоянного гражданского населения нет.</text>
+<text x="1910" y="1042" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Вахты, биологи, гарнизон; без семей.</text>
+<text x="1910" y="1067" font-size="14.5" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Дети Покрова хотят вернуться; выход закрыт Уставом.</text>
+<text x="1910" y="1660" font-size="15" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Служба Покрова — гражданская.</text>
+<text x="1910" y="1688" font-size="15" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Караул Покрова — гнёзда и оборона.</text>
+<text x="1910" y="1720" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не визуальный контракт.</text>
+</svg>

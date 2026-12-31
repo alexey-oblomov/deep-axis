@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800" role="img" aria-labelledby="title desc">
+  <title id="title">Меза-0 «Сердце»: семь колец под 72 километрами</title>
+  <desc id="desc">Разрез Мезы-0: семь колец на «Позвоночнике», Большой Шлюз, Игла-0, жилы, Зал Ключей, Архив, резервный биосад; справа — оси власти.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7e9bb8"/>
+    </marker>
+  </defs>
+  <rect width="2600" height="1800" fill="#081321"/>
+  <text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Меза-0 «Сердце»: семь колец под 72 километрами</text>
+  <text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Разрез · не в масштабе · кольца нанизаны на «Позвоночник»</text>
+
+<rect x="80" y="130" width="1560" height="1580" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="112" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Разрез</text>
+<text x="112" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">сверху — Покров, снизу — Корни</text>
+<line x1="120" y1="250" x2="1600" y2="250" stroke="#6f8aa6" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="120" y="235" font-size="14" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Покров, 0 км</text>
+<line x1="1250" y1="170" x2="1250" y2="370" stroke="#ffd166" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1270" y="200" font-size="16" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Игла-0</text>
+<text x="1270" y="226" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">к Венцу</text>
+<line x1="150" y1="430" x2="255" y2="430" stroke="#69c9e8" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="120" y="412" font-size="14" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">жилы</text>
+<text x="120" y="462" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">к Кузне</text>
+<text x="120" y="486" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">и Тишине</text>
+<text x="700" y="300" font-size="16" fill="#ffd166" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Позвоночник</text>
+<text x="820" y="300" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">главный ствол</text>
+<rect x="250" y="380" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#69c9e8" />
+<text x="278" y="428" font-size="21" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 0 «СТВОР»</text>
+<text x="278" y="462" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">300_000</text>
+<text x="278" y="492" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="454" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Большой Шлюз · Игла-0 · вокзал</text>
+<circle cx="1360" cy="450" r="5" fill="#69c9e8"/>
+<rect x="250" y="555" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#ffd166" />
+<text x="278" y="603" font-size="21" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 1 «ДВОР»</text>
+<text x="278" y="637" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">450_000</text>
+<text x="278" y="667" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="629" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Двор, Внешний дом, Зал Сот</text>
+<circle cx="1360" cy="625" r="5" fill="#ffd166"/>
+<rect x="250" y="730" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#c7a4ff" />
+<text x="278" y="778" font-size="21" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 2 «КЛЮЧИ»</text>
+<text x="278" y="812" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">350_000</text>
+<text x="278" y="842" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="804" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Зал Ключей, «Тихие», «Щит»</text>
+<circle cx="1360" cy="800" r="5" fill="#c7a4ff"/>
+<rect x="250" y="905" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#8fb8ff" />
+<text x="278" y="953" font-size="21" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 3 «ПАМЯТЬ»</text>
+<text x="278" y="987" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">650_000</text>
+<text x="278" y="1017" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="979" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Архив Сердца, школы, «Память»</text>
+<circle cx="1360" cy="975" r="5" fill="#8fb8ff"/>
+<rect x="250" y="1080" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#ffb86b" />
+<text x="278" y="1128" font-size="21" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 4 «ОЧАГ»</text>
+<text x="278" y="1162" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">1_300_000</text>
+<text x="278" y="1192" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="1154" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Ложное небо, рынки, театр</text>
+<circle cx="1360" cy="1150" r="5" fill="#ffb86b"/>
+<rect x="250" y="1255" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#67d897" />
+<text x="278" y="1303" font-size="21" fill="#67d897" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 5 «ЛЁГКИЕ»</text>
+<text x="278" y="1337" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">550_000</text>
+<text x="278" y="1367" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="1329" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Резервный биосад 5,5 млн, госпитали</text>
+<circle cx="1360" cy="1325" r="5" fill="#67d897"/>
+<rect x="250" y="1430" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#ff9b6b" />
+<text x="278" y="1478" font-size="21" fill="#ff9b6b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 6 «ГОРН»</text>
+<text x="278" y="1512" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">600_000</text>
+<text x="278" y="1542" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="1504" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Горн», Коллегия Икс, мастерские</text>
+<circle cx="1360" cy="1500" r="5" fill="#ff9b6b"/>
+<rect x="756" y="250" width="32" height="1410" rx="4" fill="#c79a45" stroke="#ffd166" />
+<rect x="1110" y="328" width="250" height="36" rx="8" fill="#081321" stroke="#69c9e8" />
+<text x="1235" y="352" font-size="15" fill="#69c9e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Большой Шлюз · 40 с</text>
+<text x="250" y="344" font-size="22" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">72 км</text>
+<text x="250" y="368" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">предместье</text>
+<line x1="772" y1="1580" x2="772" y2="1660" stroke="#c79a45" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="800" y="1630" font-size="14" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">→ Корни, 2 900 км</text>
+<text x="112" y="1672" font-size="14" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Ствол 350 км (секции 25 км) · Шлюз 40 с · секция 90 с · кольцо 30 суток · биосад 5,5 млн</text>
+<rect x="1680" y="130" width="840" height="1580" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="1712" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Кто здесь правит</text>
+<text x="1712" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">шесть осей одного города</text>
+<rect x="1712" y="245" width="776" height="176" rx="12" fill="#0d1e32" stroke="#ffd166" />
+<text x="1740" y="287" font-size="19" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КАПИТАН СЕРДЦА</text>
+<text x="1740" y="321" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Кольцевые советы, 7 лет. Входит в Совет Семи. Город и бюджет.</text>
+<rect x="1712" y="443" width="776" height="176" rx="12" fill="#0d1e32" stroke="#ffb86b" />
+<text x="1740" y="485" font-size="19" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ДВОР АРДЕН</text>
+<text x="1740" y="519" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Хранитель Клятвы. Ключи, непрерывность, быт. Не правит ежедневно.</text>
+<rect x="1712" y="641" width="776" height="176" rx="12" fill="#0d1e32" stroke="#c7a4ff" />
+<text x="1740" y="683" font-size="19" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КУРАТОР</text>
+<text x="1740" y="717" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Представитель Центра. Внешний дом, канал в сеть, приостановка решений.</text>
+<rect x="1712" y="839" width="776" height="176" rx="12" fill="#0d1e32" stroke="#69c9e8" />
+<text x="1740" y="881" font-size="19" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">СОВЕТ СЕМИ</text>
+<text x="1740" y="915" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Капитаны семи больших Мез. Председатель сменяется каждые 280 дней.</text>
+<rect x="1712" y="1037" width="776" height="176" rx="12" fill="#0d1e32" stroke="#67d897" />
+<text x="1740" y="1079" font-size="19" fill="#67d897" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ПАЛАТА СОТ</text>
+<text x="1740" y="1113" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">700 человек по жребию, 3 года. Ресурсы, суд, отставка капитана или Хранителя.</text>
+<rect x="1712" y="1235" width="776" height="176" rx="12" fill="#0d1e32" stroke="#ff9b6b" />
+<text x="1740" y="1277" font-size="19" fill="#ff9b6b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЛЕГИЯ ИКС</text>
+<text x="1740" y="1311" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">40 мастеров. Техническое вето на 40 дней; не правит, а останавливает.</text>
+<text x="1712" y="1460" font-size="16" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Ни одна ось не действует в одиночку.</text>
+<text x="1712" y="1490" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Ключи: Дом, Совет, Архив, Куратор, Печать Ветви, Седьмой.</text>
+<text x="1712" y="1520" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Зал Ключей — не сейф с одним замком, а точка сборки контуров.</text>
+<text x="1712" y="1560" font-size="14" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Быт: ложное небо — «Очаг»; архив — «Память»;</text>
+<text x="1712" y="1587" font-size="14" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">воздух и вода — «Лёгкие»; энергия — «Горн».</text>
+<text x="60" y="1770" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. Внутренние кольца — не семь больших Мез; числа — рабочая разбивка.</text>
+</svg>

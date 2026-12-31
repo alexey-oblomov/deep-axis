@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800" role="img" aria-labelledby="title desc">
+<title id="title">Тензорный Кокон: десять защитных слоёв</title>
+<desc id="desc">Разрез оболочки · рабочие оценки · не в масштабе</desc>
+<rect width="2600" height="1800" fill="#081321"/>
+<text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Тензорный Кокон: десять защитных слоёв</text>
+<text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Разрез оболочки · рабочие оценки · не в масштабе</text>
+
+<rect x="80" y="130" width="1560" height="1600" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="112" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Слои</text>
+<text x="112" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">снаружи — порода, внутри — город</text>
+<circle cx="820" cy="960" r="700" fill="#e7eef8" fill-opacity="0.18" stroke="#e7eef8" stroke-width="3"/>
+<circle cx="820" cy="960" r="642" fill="#ffd166" fill-opacity="0.18" stroke="#ffd166" stroke-width="3"/>
+<circle cx="820" cy="960" r="584" fill="#a8bdd5" fill-opacity="0.18" stroke="#a8bdd5" stroke-width="3"/>
+<circle cx="820" cy="960" r="526" fill="#ff6f61" fill-opacity="0.18" stroke="#ff6f61" stroke-width="3"/>
+<circle cx="820" cy="960" r="468" fill="#8fe3a6" fill-opacity="0.18" stroke="#8fe3a6" stroke-width="3"/>
+<circle cx="820" cy="960" r="410" fill="#c7a4ff" fill-opacity="0.18" stroke="#c7a4ff" stroke-width="3"/>
+<circle cx="820" cy="960" r="352" fill="#69c9e8" fill-opacity="0.18" stroke="#69c9e8" stroke-width="3"/>
+<circle cx="820" cy="960" r="294" fill="#8fb8ff" fill-opacity="0.18" stroke="#8fb8ff" stroke-width="3"/>
+<circle cx="820" cy="960" r="236" fill="#ffb86b" fill-opacity="0.18" stroke="#ffb86b" stroke-width="3"/>
+<circle cx="820" cy="960" r="178" fill="#8fa8c0" fill-opacity="0.18" stroke="#8fa8c0" stroke-width="3"/>
+<circle cx="820" cy="960" r="120" fill="#0d1e32" stroke="#e7eef8" stroke-width="3"/>
+<text x="820" y="952" font-size="22" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ГОРОД</text>
+<text x="820" y="980" font-size="14" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">101 кПа · 20–24 °C</text>
+<text x="140" y="300" font-size="16" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ПОРОДА</text>
+<text x="1580" y="960" font-size="15" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">9 ГПа / 1 100 °C</text>
+<text x="820" y="782" font-size="12" fill="#8fa8c0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<text x="848.7611650436148" y="725.759108212648" font-size="12" fill="#ffb86b" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2</text>
+<text x="891.1250373063024" y="674.733056474857" font-size="12" fill="#8fb8ff" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">3</text>
+<text x="946.1455182399458" y="631.379689872985" font-size="12" fill="#69c9e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">4</text>
+<text x="1012.4833407422152" y="597.99148692784" font-size="12" fill="#c7a4ff" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5</text>
+<text x="1088.4337722122896" y="576.6368432727518" font-size="12" fill="#8fe3a6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">6</text>
+<text x="1171.9626989447595" y="569.1058217988907" font-size="12" fill="#ff6f61" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">7</text>
+<text x="1260.750394850099" y="576.8615270695439" font-size="12" fill="#a8bdd5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">8</text>
+<text x="1352.2421215803367" y="600.9981559717805" font-size="12" fill="#ffd166" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">9</text>
+<text x="1443.7045669318577" y="642.2066501823173" font-size="12" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">10</text>
+<text x="112" y="1660" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Внутренняя отделка не входит в десять защитных слоёв.</text>
+<rect x="1680" y="130" width="840" height="1600" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="1712" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Десять слоёв</text>
+<text x="1712" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">активные: К-1…К-4 и К-0</text>
+<rect x="1712" y="240" width="776" height="104" rx="10" fill="#0d1e32" stroke="#8fa8c0"/>
+<text x="1740" y="278" font-size="17" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1. Броня</text>
+<text x="1740" y="306" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">пассивный слой</text>
+<rect x="1712" y="362" width="776" height="104" rx="10" fill="#0d1e32" stroke="#ffb86b"/>
+<text x="1740" y="400" font-size="17" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2. Тепловой экран</text>
+<text x="1740" y="428" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">пассивный слой</text>
+<rect x="1712" y="484" width="776" height="104" rx="10" fill="#0d1e32" stroke="#8fb8ff"/>
+<text x="1740" y="522" font-size="17" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">3. К-1</text>
+<text x="1740" y="550" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">основной активный пояс</text>
+<rect x="1712" y="606" width="776" height="104" rx="10" fill="#0d1e32" stroke="#69c9e8"/>
+<text x="1740" y="644" font-size="17" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">4. К-2</text>
+<text x="1740" y="672" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">основной активный пояс</text>
+<rect x="1712" y="728" width="776" height="104" rx="10" fill="#0d1e32" stroke="#c7a4ff"/>
+<text x="1740" y="766" font-size="17" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5. К-3</text>
+<text x="1740" y="794" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">основной активный пояс</text>
+<rect x="1712" y="850" width="776" height="104" rx="10" fill="#0d1e32" stroke="#8fe3a6"/>
+<text x="1740" y="888" font-size="17" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">6. К-4</text>
+<text x="1740" y="916" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">основной активный пояс</text>
+<rect x="1712" y="972" width="776" height="104" rx="10" fill="#0d1e32" stroke="#ff6f61"/>
+<text x="1740" y="1010" font-size="17" fill="#ff6f61" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">7. К-0</text>
+<text x="1740" y="1038" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">одноразовая аварийная мембрана на 90 с</text>
+<rect x="1712" y="1094" width="776" height="104" rx="10" fill="#0d1e32" stroke="#a8bdd5"/>
+<text x="1740" y="1132" font-size="17" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">8. Силовой каркас</text>
+<text x="1740" y="1160" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">пассивный/функциональный слой</text>
+<rect x="1712" y="1216" width="776" height="104" rx="10" fill="#0d1e32" stroke="#ffd166"/>
+<text x="1740" y="1254" font-size="17" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">9. Сервисный слой</text>
+<text x="1740" y="1282" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">пассивный/функциональный слой</text>
+<rect x="1712" y="1338" width="776" height="104" rx="10" fill="#0d1e32" stroke="#e7eef8"/>
+<text x="1740" y="1376" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">10. Мембрана</text>
+<text x="1740" y="1404" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">внутренняя герметизация</text>
+<text x="1712" y="1688" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Рабочие оценки: толщины и радиусы не являются JSON-каноном.</text>
+</svg>

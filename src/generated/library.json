@@ -1,0 +1,2871 @@
+{
+  "schemaVersion": "1.0",
+  "world": {
+    "name": "ОСЬ",
+    "description": "Глубинный узел Организации — планета Керн, сектор «Ветвь» и Складская матрица.",
+    "population": 23400000,
+    "rules": {
+      "bigMesas": 7,
+      "smallMesas": 41,
+      "bigMesaPopulation": 15500000,
+      "smallMesaPopulation": 7200000,
+      "reserveBiosads": 5,
+      "reserveBiosadCapacity": 5500000,
+      "shafts": 12,
+      "mainVeins": 7,
+      "verticals": 7,
+      "smallMesaPopulationMin": 10000,
+      "smallMesaPopulationMax": 350000,
+      "livingDepthMinKm": 18,
+      "livingDepthMaxKm": 247,
+      "sectors": 7
+    }
+  },
+  "stats": {
+    "volumes": 11,
+    "materials": 37,
+    "sections": 472,
+    "schemes": 84,
+    "conceptArt": 9,
+    "words": 75203,
+    "routes": 5
+  },
+  "volumes": [
+    {
+      "code": "00",
+      "folder": "00_Ядро",
+      "title": "Ядро",
+      "description": "Основной концепт, физика глубины и карты мира.",
+      "materialNumbers": [
+        1,
+        4,
+        5,
+        17
+      ],
+      "materialCount": 4,
+      "schemeCount": 2,
+      "conceptArtIds": [
+        "v-01"
+      ]
+    },
+    {
+      "code": "10",
+      "folder": "10_Оболочка_и_обмен",
+      "title": "Оболочка и обмен",
+      "description": "Поверхность, орбита, межзвёздные связи, свет, защита и склады.",
+      "materialNumbers": [
+        3,
+        6,
+        7,
+        8,
+        25,
+        36
+      ],
+      "materialCount": 6,
+      "schemeCount": 12,
+      "conceptArtIds": [
+        "v-10"
+      ]
+    },
+    {
+      "code": "20",
+      "folder": "20_Сердце",
+      "title": "Сердце",
+      "description": "Меза-0 — столица узла. Обзор → инженерная анатомия → второй круг.",
+      "materialNumbers": [
+        9,
+        19,
+        32
+      ],
+      "materialCount": 3,
+      "schemeCount": 8,
+      "conceptArtIds": [
+        "v-02"
+      ]
+    },
+    {
+      "code": "30",
+      "folder": "30_Кузня",
+      "title": "Кузня",
+      "description": "Меза-1 — плавильный контур и машины узла.",
+      "materialNumbers": [
+        11,
+        20,
+        26
+      ],
+      "materialCount": 3,
+      "schemeCount": 8,
+      "conceptArtIds": [
+        "v-04"
+      ]
+    },
+    {
+      "code": "40",
+      "folder": "40_Сад",
+      "title": "Сад",
+      "description": "Меза-2 — вода, воздух и еда узла.",
+      "materialNumbers": [
+        10,
+        18,
+        31
+      ],
+      "materialCount": 3,
+      "schemeCount": 8,
+      "conceptArtIds": [
+        "v-03"
+      ]
+    },
+    {
+      "code": "50",
+      "folder": "50_Архив",
+      "title": "Архив",
+      "description": "Меза-3 — память узла.",
+      "materialNumbers": [
+        13,
+        22,
+        28
+      ],
+      "materialCount": 3,
+      "schemeCount": 8,
+      "conceptArtIds": [
+        "v-05"
+      ]
+    },
+    {
+      "code": "60",
+      "folder": "60_Щит",
+      "title": "Щит",
+      "description": "Меза-4 — защита узла.",
+      "materialNumbers": [
+        12,
+        21,
+        27
+      ],
+      "materialCount": 3,
+      "schemeCount": 8,
+      "conceptArtIds": [
+        "v-06"
+      ]
+    },
+    {
+      "code": "70",
+      "folder": "70_Предел",
+      "title": "Предел",
+      "description": "Меза-5 — край и герметизация.",
+      "materialNumbers": [
+        15,
+        23,
+        29
+      ],
+      "materialCount": 3,
+      "schemeCount": 8,
+      "conceptArtIds": [
+        "v-07"
+      ]
+    },
+    {
+      "code": "80",
+      "folder": "80_Тишина",
+      "title": "Тишина",
+      "description": "Меза-6 — последний резерв и его работа.",
+      "materialNumbers": [
+        16,
+        24,
+        30
+      ],
+      "materialCount": 3,
+      "schemeCount": 8,
+      "conceptArtIds": [
+        "v-08"
+      ]
+    },
+    {
+      "code": "90",
+      "folder": "90_Ветви_и_быт",
+      "title": "Ветви и быт",
+      "description": "Сектор «Ветвь», «Твердь», резиденции, отдых и стол.",
+      "materialNumbers": [
+        2,
+        14,
+        33,
+        34,
+        35
+      ],
+      "materialCount": 5,
+      "schemeCount": 14,
+      "conceptArtIds": []
+    },
+    {
+      "code": "100",
+      "folder": "100_История",
+      "title": "История",
+      "description": "История строительства узла.",
+      "materialNumbers": [
+        37
+      ],
+      "materialCount": 1,
+      "schemeCount": 0,
+      "conceptArtIds": []
+    }
+  ],
+  "materials": [
+    {
+      "number": 1,
+      "order": 0,
+      "title": "ОСЬ — глубинный узел Организации",
+      "subtitle": "Глубинный узел Организации · локальный оператор — Дом Арден",
+      "summary": "Основной концепт: планета Керн, Организация, устройство ОСИ, законы, Мезы, энергия, сектор «Ветвь» и «Тишина».",
+      "type": "концепт мира",
+      "status": "черновик v0.9",
+      "aliases": [
+        "ОСЬ",
+        "Глубина",
+        "Контур ОСЬ",
+        "Узел ОСЬ"
+      ],
+      "tags": [
+        "worldbuilding",
+        "подземелье",
+        "бункер",
+        "мегаструктура",
+        "организация",
+        "галактика"
+      ],
+      "volumeCode": "00",
+      "volumeTitle": "Ядро",
+      "sectionCount": 15,
+      "figureCount": 0,
+      "readingMinutes": 38,
+      "wordCount": 6777,
+      "conceptArtId": "v-01",
+      "previousNumber": null,
+      "nextNumber": 4,
+      "figureIds": [],
+      "sourceFile": "Тома/00_Ядро/001_ОСЬ_концепт.md"
+    },
+    {
+      "number": 4,
+      "order": 1,
+      "title": "Физика глубины ОСИ",
+      "subtitle": "Приложение к концепту «ОСЬ»",
+      "summary": "Физика глубины: Кокон, тепло и почему города заканчиваются на 247 км.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Физика глубины",
+        "Приложение: физика глубины"
+      ],
+      "tags": [
+        "ось",
+        "физика",
+        "инженерия",
+        "кокон"
+      ],
+      "volumeCode": "00",
+      "volumeTitle": "Ядро",
+      "sectionCount": 7,
+      "figureCount": 0,
+      "readingMinutes": 6,
+      "wordCount": 1069,
+      "conceptArtId": null,
+      "previousNumber": 1,
+      "nextNumber": 5,
+      "figureIds": [],
+      "sourceFile": "Тома/00_Ядро/004_ОСЬ_физика_глубины.md"
+    },
+    {
+      "number": 5,
+      "order": 2,
+      "title": "Карта Мез",
+      "subtitle": "Уровни, глубины, население и связи",
+      "summary": "Карта Мез: семь больших, сорок одна малая, глубины, связи, биосады, минимальные копии Вертикалей и сектора; таблицы собираются из data/*.json.",
+      "type": "детализация",
+      "status": "черновик v0.3",
+      "aliases": [
+        "Карта Мез",
+        "Мезы ОСИ"
+      ],
+      "tags": [
+        "ось",
+        "мезы",
+        "карта",
+        "глубина"
+      ],
+      "volumeCode": "00",
+      "volumeTitle": "Ядро",
+      "sectionCount": 10,
+      "figureCount": 2,
+      "readingMinutes": 11,
+      "wordCount": 1974,
+      "conceptArtId": null,
+      "previousNumber": 4,
+      "nextNumber": 17,
+      "figureIds": [
+        "scheme-ec79109d",
+        "scheme-9156e6e8"
+      ],
+      "sourceFile": "Тома/00_Ядро/005_ОСЬ_мезы.md"
+    },
+    {
+      "number": 17,
+      "order": 3,
+      "title": "Сорок одна малая Меза",
+      "subtitle": "Специализированные узлы, которые держат большие города",
+      "summary": "Сорок одна малая Меза по семи кластерам: рудники, госпитали, школы, склады, обсерватории, доки и аграрные станции.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Малые Мезы",
+        "41 малая Меза"
+      ],
+      "tags": [
+        "ось",
+        "малые-мезы",
+        "узлы",
+        "кластеры"
+      ],
+      "volumeCode": "00",
+      "volumeTitle": "Ядро",
+      "sectionCount": 12,
+      "figureCount": 1,
+      "readingMinutes": 17,
+      "wordCount": 2994,
+      "conceptArtId": null,
+      "previousNumber": 5,
+      "nextNumber": 3,
+      "figureIds": [
+        "scheme-ec79109d"
+      ],
+      "sourceFile": "Тома/00_Ядро/017_ОСЬ_малые_мезы.md"
+    },
+    {
+      "number": 3,
+      "order": 4,
+      "title": "Складская матрица",
+      "subtitle": "Каталог, объёмы, корабли и запчасти",
+      "summary": "Складская матрица: каталог, объёмы, корабли, запчасти, учёт, выдача и риски.",
+      "type": "детализация",
+      "status": "черновик v0.2",
+      "aliases": [
+        "Матрица запасов",
+        "Матрица"
+      ],
+      "tags": [
+        "ось",
+        "склад",
+        "логистика",
+        "флот"
+      ],
+      "volumeCode": "10",
+      "volumeTitle": "Оболочка и обмен",
+      "sectionCount": 10,
+      "figureCount": 0,
+      "readingMinutes": 12,
+      "wordCount": 2014,
+      "conceptArtId": null,
+      "previousNumber": 17,
+      "nextNumber": 6,
+      "figureIds": [],
+      "sourceFile": "Тома/10_Оболочка_и_обмен/003_Складская_матрица.md"
+    },
+    {
+      "number": 6,
+      "order": 5,
+      "title": "Венец — орбита, таможня и внешний обмен",
+      "subtitle": "Три контура, семь игл и ворота, через которые в ОСЬ попадает внешний мир",
+      "summary": "Венец: орбита, три контура, платформы, иглы, доки, Воротная служба, таможня, карантин и внешний обмен.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Венец",
+        "Орбита Венца",
+        "Ворота Венца"
+      ],
+      "tags": [
+        "ось",
+        "венец",
+        "орбита",
+        "таможня",
+        "карантин",
+        "внешний обмен"
+      ],
+      "volumeCode": "10",
+      "volumeTitle": "Оболочка и обмен",
+      "sectionCount": 15,
+      "figureCount": 2,
+      "readingMinutes": 17,
+      "wordCount": 3002,
+      "conceptArtId": "v-10",
+      "previousNumber": 3,
+      "nextNumber": 7,
+      "figureIds": [
+        "scheme-ade6b50b",
+        "scheme-daf8cd99"
+      ],
+      "sourceFile": "Тома/10_Оболочка_и_обмен/006_ОСЬ_венец.md"
+    },
+    {
+      "number": 7,
+      "order": 6,
+      "title": "Покров — поверхность, погода и складывание",
+      "subtitle": "Внешний слой планеты: порты, зеркала, гнёзда, ложные города и тринадцать минут",
+      "summary": "Покров: ярусы, порты, зеркальные леса, погодные поля, гнёзда, ложные города, «Слух» и складка за 13 минут.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Покров",
+        "Поверхность ОСИ",
+        "Покров Керна",
+        "Поверхность Керна"
+      ],
+      "tags": [
+        "ось",
+        "покров",
+        "поверхность",
+        "погода",
+        "складка",
+        "маскировка"
+      ],
+      "volumeCode": "10",
+      "volumeTitle": "Оболочка и обмен",
+      "sectionCount": 16,
+      "figureCount": 2,
+      "readingMinutes": 14,
+      "wordCount": 2423,
+      "conceptArtId": null,
+      "previousNumber": 6,
+      "nextNumber": 8,
+      "figureIds": [
+        "scheme-4f0ef26b",
+        "scheme-ef7d9bf8"
+      ],
+      "sourceFile": "Тома/10_Оболочка_и_обмен/007_ОСЬ_покров.md"
+    },
+    {
+      "number": 8,
+      "order": 7,
+      "title": "Межзвёздные перелёты — врата, матки и лоцманы",
+      "subtitle": "Общие врата, закрытые коридоры и корабль-матка, который несёт малые суда",
+      "summary": "Межзвёздные перелёты: врата, прыжки, матки, лоцманы, маяки и маршрут к Керну.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Межзвёздные перелёты",
+        "Врата и матки",
+        "Перелёты ОСИ"
+      ],
+      "tags": [
+        "ось",
+        "перелёты",
+        "врата",
+        "матки",
+        "лоцманы",
+        "галактика"
+      ],
+      "volumeCode": "10",
+      "volumeTitle": "Оболочка и обмен",
+      "sectionCount": 15,
+      "figureCount": 1,
+      "readingMinutes": 13,
+      "wordCount": 2338,
+      "conceptArtId": null,
+      "previousNumber": 7,
+      "nextNumber": 25,
+      "figureIds": [
+        "scheme-10e872f4"
+      ],
+      "sourceFile": "Тома/10_Оболочка_и_обмен/008_ОСЬ_перелёты.md"
+    },
+    {
+      "number": 25,
+      "order": 8,
+      "title": "Тензорный Кокон — десять слоёв и резерв",
+      "subtitle": "Четыре пояса, аварийная мембрана К-0 и пять активных контуров",
+      "summary": "Тензорный Кокон: десять защитных слоёв, четыре пояса, двенадцать станций и 48 каналов, мембрана К-0.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Кокон",
+        "Тензорный Кокон",
+        "К-0"
+      ],
+      "tags": [
+        "ось",
+        "кокон",
+        "тензорный-кокон",
+        "безопасность",
+        "резервирование"
+      ],
+      "volumeCode": "10",
+      "volumeTitle": "Оболочка и обмен",
+      "sectionCount": 12,
+      "figureCount": 3,
+      "readingMinutes": 8,
+      "wordCount": 1323,
+      "conceptArtId": null,
+      "previousNumber": 8,
+      "nextNumber": 36,
+      "figureIds": [
+        "scheme-ab725049",
+        "scheme-dcd7c089",
+        "scheme-dbe07fd4"
+      ],
+      "sourceFile": "Тома/10_Оболочка_и_обмен/025_ОСЬ_кокон.md"
+    },
+    {
+      "number": 36,
+      "order": 9,
+      "title": "Свет с Покрова — световые колодцы и Солнечные залы",
+      "subtitle": "Настоящий солнечный свет на глубине 22, 60 и 247 километров",
+      "summary": "Свет с Покрова: семь колодцев, путь луча, Солнечные залы, ветви «Ветвь» и «Твердь», режимы и безопасность.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Свет с Покрова",
+        "Световой колодец",
+        "Солнечный зал"
+      ],
+      "tags": [
+        "ось",
+        "свет",
+        "покров",
+        "колодец",
+        "солнце",
+        "ветвь"
+      ],
+      "volumeCode": "10",
+      "volumeTitle": "Оболочка и обмен",
+      "sectionCount": 10,
+      "figureCount": 4,
+      "readingMinutes": 6,
+      "wordCount": 912,
+      "conceptArtId": null,
+      "previousNumber": 25,
+      "nextNumber": 9,
+      "figureIds": [
+        "scheme-fbba33fc",
+        "scheme-31b6c75f",
+        "scheme-e477b39d",
+        "scheme-cf113d35"
+      ],
+      "sourceFile": "Тома/10_Оболочка_и_обмен/036_ОСЬ_свет_покрова.md"
+    },
+    {
+      "number": 9,
+      "order": 10,
+      "title": "Меза-0 «Сердце» — столица узла",
+      "subtitle": "Семь колец, семь копий Вертикалей и место, где лежат ключи",
+      "summary": "Меза-0 «Сердце»: семь колец, власть и ключи, архив, быт, аварийные режимы столицы.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Меза-0",
+        "Сердце",
+        "Столица ОСИ"
+      ],
+      "tags": [
+        "ось",
+        "меза-0",
+        "сердце",
+        "столица",
+        "мезы"
+      ],
+      "volumeCode": "20",
+      "volumeTitle": "Сердце",
+      "sectionCount": 19,
+      "figureCount": 1,
+      "readingMinutes": 15,
+      "wordCount": 2689,
+      "conceptArtId": "v-02",
+      "previousNumber": 36,
+      "nextNumber": 19,
+      "figureIds": [
+        "scheme-084f2873"
+      ],
+      "sourceFile": "Тома/20_Сердце/009_ОСЬ_сердце.md"
+    },
+    {
+      "number": 19,
+      "order": 11,
+      "title": "Меза-0 «Сердце» — инженерная анатомия",
+      "subtitle": "Семь колец, «Позвоночник» и город, который можно разрезать",
+      "summary": "Инженерная анатомия Сердца: «Позвоночник», секции, шлюз, потоки и автономия.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Сердце: анатомия",
+        "Инженерная анатомия Сердца"
+      ],
+      "tags": [
+        "ось",
+        "меза-0",
+        "сердце",
+        "инженерия",
+        "анатомия"
+      ],
+      "volumeCode": "20",
+      "volumeTitle": "Сердце",
+      "sectionCount": 17,
+      "figureCount": 3,
+      "readingMinutes": 13,
+      "wordCount": 2266,
+      "conceptArtId": null,
+      "previousNumber": 9,
+      "nextNumber": 32,
+      "figureIds": [
+        "scheme-f0f77978",
+        "scheme-aae68a04",
+        "scheme-e82a1e3c"
+      ],
+      "sourceFile": "Тома/20_Сердце/019_ОСЬ_сердце_анатомия.md"
+    },
+    {
+      "number": 32,
+      "order": 12,
+      "title": "Сердце — поток, автономия и резерв",
+      "subtitle": "Второй инженерный круг: 4 000 за 40 секунд и 30 суток на кольцо",
+      "summary": "Второй круг Сердца: поток, автономия, узкие места, аварии и резерв.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Сердце: второй инженерный круг",
+        "Сердце: поток и автономия"
+      ],
+      "tags": [
+        "ось",
+        "меза-0",
+        "сердце",
+        "поток",
+        "автономия",
+        "резерв",
+        "второй-круг"
+      ],
+      "volumeCode": "20",
+      "volumeTitle": "Сердце",
+      "sectionCount": 8,
+      "figureCount": 4,
+      "readingMinutes": 5,
+      "wordCount": 823,
+      "conceptArtId": null,
+      "previousNumber": 19,
+      "nextNumber": 11,
+      "figureIds": [
+        "scheme-fe26a8de",
+        "scheme-486c01b0",
+        "scheme-2e5c0314",
+        "scheme-4ad68e75"
+      ],
+      "sourceFile": "Тома/20_Сердце/032_ОСЬ_сердце_поток.md"
+    },
+    {
+      "number": 11,
+      "order": 13,
+      "title": "Меза-1 «Кузня» — молот узла",
+      "subtitle": "Шесть колец, плавильные печи и всё, что нельзя вырастить",
+      "summary": "Меза-1 «Кузня»: шесть колец, плавильные печи, «Горн», фабрики-матрицы и энергия.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Меза-1",
+        "Кузня",
+        "Плавильные кольца"
+      ],
+      "tags": [
+        "ось",
+        "меза-1",
+        "кузня",
+        "металл",
+        "энергия",
+        "производство"
+      ],
+      "volumeCode": "30",
+      "volumeTitle": "Кузня",
+      "sectionCount": 18,
+      "figureCount": 1,
+      "readingMinutes": 12,
+      "wordCount": 2054,
+      "conceptArtId": "v-04",
+      "previousNumber": 32,
+      "nextNumber": 20,
+      "figureIds": [
+        "scheme-6856d9b8"
+      ],
+      "sourceFile": "Тома/30_Кузня/011_ОСЬ_кузня.md"
+    },
+    {
+      "number": 20,
+      "order": 14,
+      "title": "Меза-1 «Кузня» — инженерная анатомия",
+      "subtitle": "Шесть колец, плавильный контур, энергия и масса",
+      "summary": "Инженерная анатомия Кузни: плавильный контур, потоки, отказы и резервы.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Кузня: анатомия",
+        "Инженерная анатомия Кузни"
+      ],
+      "tags": [
+        "ось",
+        "меза-1",
+        "кузня",
+        "инженерия",
+        "анатомия"
+      ],
+      "volumeCode": "30",
+      "volumeTitle": "Кузня",
+      "sectionCount": 13,
+      "figureCount": 3,
+      "readingMinutes": 6,
+      "wordCount": 1058,
+      "conceptArtId": null,
+      "previousNumber": 11,
+      "nextNumber": 26,
+      "figureIds": [
+        "scheme-7e494138",
+        "scheme-a5b51af6",
+        "scheme-b8a18ff6"
+      ],
+      "sourceFile": "Тома/30_Кузня/020_ОСЬ_кузня_анатомия.md"
+    },
+    {
+      "number": 26,
+      "order": 15,
+      "title": "Кузня — энергия, масса и печи",
+      "subtitle": "Второй инженерный круг: балансы, кольца и узкие места",
+      "summary": "Второй круг Кузни: энергия, масса, печи, логистика, узкие места и «Сон».",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Кузня: второй инженерный круг",
+        "Кузня: энергетический и массовый баланс"
+      ],
+      "tags": [
+        "ось",
+        "меза-1",
+        "кузня",
+        "энергия",
+        "масса",
+        "печи",
+        "второй-круг"
+      ],
+      "volumeCode": "30",
+      "volumeTitle": "Кузня",
+      "sectionCount": 11,
+      "figureCount": 4,
+      "readingMinutes": 8,
+      "wordCount": 1344,
+      "conceptArtId": null,
+      "previousNumber": 20,
+      "nextNumber": 10,
+      "figureIds": [
+        "scheme-5c6d1a66",
+        "scheme-db81cf29",
+        "scheme-7de7e6d1",
+        "scheme-74427a3e"
+      ],
+      "sourceFile": "Тома/30_Кузня/026_ОСЬ_кузня_энергия.md"
+    },
+    {
+      "number": 10,
+      "order": 16,
+      "title": "Меза-2 «Сад» — лёгкие узла",
+      "subtitle": "Двенадцать куполов, девять «Лёгких» и вода, которой дышит весь узел",
+      "summary": "Меза-2 «Сад»: пять колец, двенадцать куполов, «Лёгкие», «Водяное сердце» и Биоархив.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Меза-2",
+        "Сад",
+        "Главный Сад"
+      ],
+      "tags": [
+        "ось",
+        "меза-2",
+        "сад",
+        "биосфера",
+        "вода",
+        "еда"
+      ],
+      "volumeCode": "40",
+      "volumeTitle": "Сад",
+      "sectionCount": 19,
+      "figureCount": 1,
+      "readingMinutes": 13,
+      "wordCount": 2295,
+      "conceptArtId": "v-03",
+      "previousNumber": 26,
+      "nextNumber": 18,
+      "figureIds": [
+        "scheme-e1d970f7"
+      ],
+      "sourceFile": "Тома/40_Сад/010_ОСЬ_сад.md"
+    },
+    {
+      "number": 18,
+      "order": 17,
+      "title": "Меза-2 «Сад» — инженерная анатомия",
+      "subtitle": "Кольца, купола, «Лёгкие» и вода — на уровне инженерных контуров",
+      "summary": "Инженерная анатомия Сада: купола, потоки воды и воздуха, еда, энергия и отказы.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Сад: анатомия",
+        "Инженерная анатомия Сада",
+        "Меза-2: инженерия"
+      ],
+      "tags": [
+        "ось",
+        "меза-2",
+        "сад",
+        "инженерия",
+        "анатомия",
+        "вода",
+        "воздух"
+      ],
+      "volumeCode": "40",
+      "volumeTitle": "Сад",
+      "sectionCount": 16,
+      "figureCount": 3,
+      "readingMinutes": 14,
+      "wordCount": 2414,
+      "conceptArtId": null,
+      "previousNumber": 10,
+      "nextNumber": 31,
+      "figureIds": [
+        "scheme-45a87581",
+        "scheme-5b909dcf",
+        "scheme-ff0c6200"
+      ],
+      "sourceFile": "Тома/40_Сад/018_ОСЬ_сад_анатомия.md"
+    },
+    {
+      "number": 31,
+      "order": 18,
+      "title": "Сад — вода, воздух и еда",
+      "subtitle": "Второй инженерный круг: 40 км³, 36 км² и три года запаса",
+      "summary": "Второй круг Сада: вода, воздух, еда, буферы, аварии и запас на три года.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Сад: второй инженерный круг",
+        "Сад: водно-воздушный баланс"
+      ],
+      "tags": [
+        "ось",
+        "меза-2",
+        "сад",
+        "вода",
+        "воздух",
+        "еда",
+        "второй-круг"
+      ],
+      "volumeCode": "40",
+      "volumeTitle": "Сад",
+      "sectionCount": 8,
+      "figureCount": 4,
+      "readingMinutes": 5,
+      "wordCount": 809,
+      "conceptArtId": null,
+      "previousNumber": 18,
+      "nextNumber": 13,
+      "figureIds": [
+        "scheme-e7bac608",
+        "scheme-7966b724",
+        "scheme-6a2f3c95",
+        "scheme-ea42050d"
+      ],
+      "sourceFile": "Тома/40_Сад/031_ОСЬ_сад_баланс.md"
+    },
+    {
+      "number": 13,
+      "order": 19,
+      "title": "Меза-3 «Архив» — память, которая не голосует",
+      "subtitle": "Шесть колец, кварцевый океан и ИИ без исполнительных механизмов",
+      "summary": "Меза-3 «Архив»: «Кварцевый океан», «Память», Академия, Ключ Архива и Нулевой архив.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Меза-3",
+        "Архив",
+        "Кварцевый океан"
+      ],
+      "tags": [
+        "ось",
+        "меза-3",
+        "архив",
+        "память",
+        "знание",
+        "кварц"
+      ],
+      "volumeCode": "50",
+      "volumeTitle": "Архив",
+      "sectionCount": 18,
+      "figureCount": 1,
+      "readingMinutes": 12,
+      "wordCount": 1992,
+      "conceptArtId": "v-05",
+      "previousNumber": 31,
+      "nextNumber": 22,
+      "figureIds": [
+        "scheme-18bb12b1"
+      ],
+      "sourceFile": "Тома/50_Архив/013_ОСЬ_архив.md"
+    },
+    {
+      "number": 22,
+      "order": 20,
+      "title": "Меза-3 «Архив» — инженерная анатомия",
+      "subtitle": "Шесть колец, кварцевый океан, «Память» и сухой контур",
+      "summary": "Инженерная анатомия Архива: кольца, три памяти, сухой контур и отказы.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Архив: анатомия",
+        "Инженерная анатомия Архива"
+      ],
+      "tags": [
+        "ось",
+        "меза-3",
+        "архив",
+        "инженерия",
+        "анатомия"
+      ],
+      "volumeCode": "50",
+      "volumeTitle": "Архив",
+      "sectionCount": 13,
+      "figureCount": 3,
+      "readingMinutes": 7,
+      "wordCount": 1099,
+      "conceptArtId": null,
+      "previousNumber": 13,
+      "nextNumber": 28,
+      "figureIds": [
+        "scheme-89c0b326",
+        "scheme-48c8f6be",
+        "scheme-c901b415"
+      ],
+      "sourceFile": "Тома/50_Архив/022_ОСЬ_архив_анатомия.md"
+    },
+    {
+      "number": 28,
+      "order": 21,
+      "title": "Архив — данные, память и тепло",
+      "subtitle": "Второй инженерный круг: три памяти, восемь минут и холод кварца",
+      "summary": "Второй круг Архива: данные, три памяти, тепло, узкие места и восьмиминутный провал.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Архив: второй инженерный круг",
+        "Архив: целостность памяти"
+      ],
+      "tags": [
+        "ось",
+        "меза-3",
+        "архив",
+        "память",
+        "данные",
+        "тепло",
+        "второй-круг"
+      ],
+      "volumeCode": "50",
+      "volumeTitle": "Архив",
+      "sectionCount": 8,
+      "figureCount": 4,
+      "readingMinutes": 5,
+      "wordCount": 776,
+      "conceptArtId": null,
+      "previousNumber": 22,
+      "nextNumber": 12,
+      "figureIds": [
+        "scheme-af7375d9",
+        "scheme-c3f5fb82",
+        "scheme-c5ac4f1e",
+        "scheme-63a603bf"
+      ],
+      "sourceFile": "Тома/50_Архив/028_ОСЬ_архив_память.md"
+    },
+    {
+      "number": 12,
+      "order": 22,
+      "title": "Меза-4 «Щит» — город, который видит первым",
+      "subtitle": "Шесть колец, Караул Глубины и Ключ Щита",
+      "summary": "Меза-4 «Щит»: Караул Глубины, Дозор, Стража, Тихие, Гарнизон, Арсенал и Ключ Щита.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Меза-4",
+        "Щит",
+        "Караул Глубины"
+      ],
+      "tags": [
+        "ось",
+        "меза-4",
+        "щит",
+        "караул",
+        "оборона",
+        "разведка"
+      ],
+      "volumeCode": "60",
+      "volumeTitle": "Щит",
+      "sectionCount": 18,
+      "figureCount": 1,
+      "readingMinutes": 12,
+      "wordCount": 2030,
+      "conceptArtId": "v-06",
+      "previousNumber": 28,
+      "nextNumber": 21,
+      "figureIds": [
+        "scheme-bea4194e"
+      ],
+      "sourceFile": "Тома/60_Щит/012_ОСЬ_щит.md"
+    },
+    {
+      "number": 21,
+      "order": 23,
+      "title": "Меза-4 «Щит» — инженерная анатомия",
+      "subtitle": "Шесть колец, Кокон, убежища и контур тревоги",
+      "summary": "Инженерная анатомия Щита: Кокон, убежища, тревога, энергия и резервы.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Щит: анатомия",
+        "Инженерная анатомия Щита"
+      ],
+      "tags": [
+        "ось",
+        "меза-4",
+        "щит",
+        "инженерия",
+        "анатомия"
+      ],
+      "volumeCode": "60",
+      "volumeTitle": "Щит",
+      "sectionCount": 14,
+      "figureCount": 3,
+      "readingMinutes": 7,
+      "wordCount": 1206,
+      "conceptArtId": null,
+      "previousNumber": 12,
+      "nextNumber": 27,
+      "figureIds": [
+        "scheme-2a61cd05",
+        "scheme-1a62a32f",
+        "scheme-449e7211"
+      ],
+      "sourceFile": "Тома/60_Щит/021_ОСЬ_щит_анатомия.md"
+    },
+    {
+      "number": 27,
+      "order": 24,
+      "title": "Щит — время, Караул и убежища",
+      "subtitle": "Второй инженерный круг: 40 секунд, 90 секунд, 8 минут и 72 часа",
+      "summary": "Второй круг Щита: временной бюджет, Караул, убежища, узкие места и аварии.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Щит: второй инженерный круг",
+        "Щит: временной бюджет"
+      ],
+      "tags": [
+        "ось",
+        "меза-4",
+        "щит",
+        "время",
+        "убежища",
+        "караул",
+        "второй-круг"
+      ],
+      "volumeCode": "60",
+      "volumeTitle": "Щит",
+      "sectionCount": 9,
+      "figureCount": 4,
+      "readingMinutes": 6,
+      "wordCount": 906,
+      "conceptArtId": null,
+      "previousNumber": 21,
+      "nextNumber": 15,
+      "figureIds": [
+        "scheme-006bd04c",
+        "scheme-c511f33a",
+        "scheme-30a8d139",
+        "scheme-9c29b877"
+      ],
+      "sourceFile": "Тома/60_Щит/027_ОСЬ_щит_время.md"
+    },
+    {
+      "number": 15,
+      "order": 25,
+      "title": "Меза-5 «Предел» — белая спираль на краю",
+      "subtitle": "Шесть витков, Камера Ω, «Порог» и право остановиться",
+      "summary": "Меза-5 «Предел»: белая спираль, Камера Ω, полигоны «Тень», «Порог», «Герметизация» и «Ставка».",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Меза-5",
+        "Предел",
+        "Камера Ω"
+      ],
+      "tags": [
+        "ось",
+        "меза-5",
+        "предел",
+        "порог",
+        "наука",
+        "герметизация"
+      ],
+      "volumeCode": "70",
+      "volumeTitle": "Предел",
+      "sectionCount": 18,
+      "figureCount": 1,
+      "readingMinutes": 11,
+      "wordCount": 1930,
+      "conceptArtId": "v-07",
+      "previousNumber": 27,
+      "nextNumber": 23,
+      "figureIds": [
+        "scheme-7ab8f255"
+      ],
+      "sourceFile": "Тома/70_Предел/015_ОСЬ_предел.md"
+    },
+    {
+      "number": 23,
+      "order": 26,
+      "title": "Меза-5 «Предел» — инженерная анатомия",
+      "subtitle": "Шесть витков, Камера Ω, «Порог» и «Герметизация»",
+      "summary": "Инженерная анатомия Предела: спираль, Камера Ω, витки, Кокон и отказы.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Предел: анатомия",
+        "Инженерная анатомия Предела"
+      ],
+      "tags": [
+        "ось",
+        "меза-5",
+        "предел",
+        "инженерия",
+        "анатомия"
+      ],
+      "volumeCode": "70",
+      "volumeTitle": "Предел",
+      "sectionCount": 13,
+      "figureCount": 3,
+      "readingMinutes": 7,
+      "wordCount": 1166,
+      "conceptArtId": null,
+      "previousNumber": 15,
+      "nextNumber": 29,
+      "figureIds": [
+        "scheme-179e35f2",
+        "scheme-ff54005f",
+        "scheme-a1b5bb62"
+      ],
+      "sourceFile": "Тома/70_Предел/023_ОСЬ_предел_анатомия.md"
+    },
+    {
+      "number": 29,
+      "order": 27,
+      "title": "Предел — пуски, ключи и герметизация",
+      "subtitle": "Второй инженерный круг: 10 пустых камер, 11-й запуск и 90 секунд",
+      "summary": "Второй круг Предела: десять пусков, одиннадцатый, ключи и герметизация за 90 секунд.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Предел: второй инженерный круг",
+        "Предел: десять пусков"
+      ],
+      "tags": [
+        "ось",
+        "меза-5",
+        "предел",
+        "омега",
+        "порог",
+        "герметизация",
+        "второй-круг"
+      ],
+      "volumeCode": "70",
+      "volumeTitle": "Предел",
+      "sectionCount": 8,
+      "figureCount": 4,
+      "readingMinutes": 5,
+      "wordCount": 878,
+      "conceptArtId": null,
+      "previousNumber": 23,
+      "nextNumber": 16,
+      "figureIds": [
+        "scheme-234a0cf2",
+        "scheme-d328b373",
+        "scheme-dc188c4f",
+        "scheme-d52b2de9"
+      ],
+      "sourceFile": "Тома/70_Предел/029_ОСЬ_предел_пуски.md"
+    },
+    {
+      "number": 16,
+      "order": 28,
+      "title": "Меза-6 «Тишина» — последний резерв и его работа",
+      "subtitle": "Резерв-0, Нулевой архив, Колыбель, Тихий сад и штатный резервный режим",
+      "summary": "Меза-6 «Тишина»: дно, пять колец, Резерв-0, Колыбель, Резервный совет и штатный резервный режим.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Меза-6",
+        "Тишина",
+        "Резерв-0"
+      ],
+      "tags": [
+        "ось",
+        "меза-6",
+        "тишина",
+        "резерв",
+        "седьмой-ключ",
+        "ковчег"
+      ],
+      "volumeCode": "80",
+      "volumeTitle": "Тишина",
+      "sectionCount": 18,
+      "figureCount": 1,
+      "readingMinutes": 12,
+      "wordCount": 2036,
+      "conceptArtId": "v-08",
+      "previousNumber": 29,
+      "nextNumber": 24,
+      "figureIds": [
+        "scheme-362223b9"
+      ],
+      "sourceFile": "Тома/80_Тишина/016_ОСЬ_тишина.md"
+    },
+    {
+      "number": 24,
+      "order": 29,
+      "title": "Меза-6 «Тишина» — инженерная анатомия",
+      "subtitle": "Пять колец, замкнутый цикл на 300 лет и Седьмой ключ",
+      "summary": "Инженерная анатомия Тишины: замкнутый цикл на 300 лет, Колыбель, Нулевой архив и Седьмой ключ.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Тишина: анатомия",
+        "Инженерная анатомия Тишины"
+      ],
+      "tags": [
+        "ось",
+        "меза-6",
+        "тишина",
+        "инженерия",
+        "анатомия"
+      ],
+      "volumeCode": "80",
+      "volumeTitle": "Тишина",
+      "sectionCount": 13,
+      "figureCount": 3,
+      "readingMinutes": 7,
+      "wordCount": 1245,
+      "conceptArtId": null,
+      "previousNumber": 16,
+      "nextNumber": 30,
+      "figureIds": [
+        "scheme-061b126b",
+        "scheme-bb4d93ca",
+        "scheme-ea1d6d32"
+      ],
+      "sourceFile": "Тома/80_Тишина/024_ОСЬ_тишина_анатомия.md"
+    },
+    {
+      "number": 30,
+      "order": 30,
+      "title": "Тишина — триста лет",
+      "subtitle": "Второй инженерный круг: замкнутый цикл, 500 000 и Седьмой ключ",
+      "summary": "Второй круг Тишины: замкнутый цикл, совет 21, узкие места и аварии.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Тишина: второй инженерный круг",
+        "Тишина: замкнутый цикл на 300 лет"
+      ],
+      "tags": [
+        "ось",
+        "меза-6",
+        "тишина",
+        "резерв",
+        "замкнутый-цикл",
+        "второй-круг"
+      ],
+      "volumeCode": "80",
+      "volumeTitle": "Тишина",
+      "sectionCount": 8,
+      "figureCount": 4,
+      "readingMinutes": 5,
+      "wordCount": 891,
+      "conceptArtId": null,
+      "previousNumber": 24,
+      "nextNumber": 2,
+      "figureIds": [
+        "scheme-84074d8c",
+        "scheme-94cb49b2",
+        "scheme-55007c3f",
+        "scheme-5b9e29aa"
+      ],
+      "sourceFile": "Тома/80_Тишина/030_ОСЬ_тишина_века.md"
+    },
+    {
+      "number": 2,
+      "order": 31,
+      "title": "Сектор «Ветвь»",
+      "subtitle": "Закрытое убежище для высоких персон",
+      "summary": "Сектор «Ветвь»: место, гости, стража, протоколы и сценарии.",
+      "type": "детализация",
+      "status": "черновик v0.2",
+      "aliases": [
+        "Ветвь",
+        "Оранжерея № 0",
+        "VIP-сектор"
+      ],
+      "tags": [
+        "ось",
+        "ветвь",
+        "vip",
+        "убежище"
+      ],
+      "volumeCode": "90",
+      "volumeTitle": "Ветви и быт",
+      "sectionCount": 8,
+      "figureCount": 0,
+      "readingMinutes": 13,
+      "wordCount": 2166,
+      "conceptArtId": null,
+      "previousNumber": 30,
+      "nextNumber": 14,
+      "figureIds": [],
+      "sourceFile": "Тома/90_Ветви_и_быт/002_Сектор_Ветвь.md"
+    },
+    {
+      "number": 14,
+      "order": 32,
+      "title": "Твердь — убежище под Щитом",
+      "subtitle": "Вторая ветвь для высоких гостей — с садами, охраной и правом уйти",
+      "summary": "«Твердь»: тайная ветвь под Щитом, сады, гостевой дом, три ключа и право уйти.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Твердь",
+        "Ветвь Щита",
+        "Санаторий «Твердь»"
+      ],
+      "tags": [
+        "ось",
+        "твердь",
+        "щит",
+        "ветвь",
+        "вип",
+        "убежище"
+      ],
+      "volumeCode": "90",
+      "volumeTitle": "Ветви и быт",
+      "sectionCount": 14,
+      "figureCount": 1,
+      "readingMinutes": 10,
+      "wordCount": 1743,
+      "conceptArtId": null,
+      "previousNumber": 2,
+      "nextNumber": 33,
+      "figureIds": [
+        "scheme-ec7b0294"
+      ],
+      "sourceFile": "Тома/90_Ветви_и_быт/014_ОСЬ_твердь.md"
+    },
+    {
+      "number": 33,
+      "order": 33,
+      "title": "Ветви — резиденции, сады и тишина",
+      "subtitle": "Два закрытых санатория для особых гостей",
+      "summary": "Ветви как санатории для особых гостей: резиденции, сады, комната тишины, приватность и отдых.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Ветви: отдых",
+        "Ветви: резиденции",
+        "Санаторий для особых гостей"
+      ],
+      "tags": [
+        "ось",
+        "ветвь",
+        "твердь",
+        "резиденция",
+        "отдых",
+        "комната-тишины",
+        "vip"
+      ],
+      "volumeCode": "90",
+      "volumeTitle": "Ветви и быт",
+      "sectionCount": 10,
+      "figureCount": 4,
+      "readingMinutes": 8,
+      "wordCount": 1381,
+      "conceptArtId": null,
+      "previousNumber": 14,
+      "nextNumber": 34,
+      "figureIds": [
+        "scheme-f7856790",
+        "scheme-10d90a86",
+        "scheme-045afef6",
+        "scheme-303d68a9"
+      ],
+      "sourceFile": "Тома/90_Ветви_и_быт/033_ОСЬ_ветви_отдых.md"
+    },
+    {
+      "number": 34,
+      "order": 34,
+      "title": "Большая резиденция «Тихая»",
+      "subtitle": "Пятьдесят гостей, пир, ночь и возвращение в себя",
+      "summary": "Большая резиденция «Тихая» на 50 гостей: уровни, пир, ночь, тишина и цикл.",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Большая резиденция",
+        "Резиденция № 1",
+        "Тихая"
+      ],
+      "tags": [
+        "ось",
+        "твердь",
+        "резиденция",
+        "отдых",
+        "пир",
+        "тишина",
+        "vip"
+      ],
+      "volumeCode": "90",
+      "volumeTitle": "Ветви и быт",
+      "sectionCount": 11,
+      "figureCount": 5,
+      "readingMinutes": 9,
+      "wordCount": 1497,
+      "conceptArtId": null,
+      "previousNumber": 33,
+      "nextNumber": 35,
+      "figureIds": [
+        "scheme-5bf59ed3",
+        "scheme-d57d124d",
+        "scheme-90727437",
+        "scheme-d32f0d7c",
+        "scheme-b9336dda"
+      ],
+      "sourceFile": "Тома/90_Ветви_и_быт/034_ОСЬ_резиденция_тихая.md"
+    },
+    {
+      "number": 35,
+      "order": 35,
+      "title": "Стол «Тихой» — меню, напитки и стоп-лист",
+      "subtitle": "Набор возможностей, а не расписание",
+      "summary": "Стол «Тихой»: места, меню, напитки, запас, стоп-лист и «утро после».",
+      "type": "детализация",
+      "status": "черновик v0.1",
+      "aliases": [
+        "Стол Тихой",
+        "Кухня Тихой",
+        "Меню Тихой"
+      ],
+      "tags": [
+        "ось",
+        "твердь",
+        "стол",
+        "меню",
+        "напитки",
+        "кухня"
+      ],
+      "volumeCode": "90",
+      "volumeTitle": "Ветви и быт",
+      "sectionCount": 9,
+      "figureCount": 4,
+      "readingMinutes": 7,
+      "wordCount": 1192,
+      "conceptArtId": null,
+      "previousNumber": 34,
+      "nextNumber": 37,
+      "figureIds": [
+        "scheme-c9e7c344",
+        "scheme-1e31d650",
+        "scheme-fd19b68d",
+        "scheme-b43c1e15"
+      ],
+      "sourceFile": "Тома/90_Ветви_и_быт/035_ОСЬ_стол_тихой.md"
+    },
+    {
+      "number": 37,
+      "order": 36,
+      "title": "История строительства ОСИ",
+      "subtitle": null,
+      "summary": "История строительства ОСИ: каркас фаз и этапов, сроки и сущности; каркас собирается из data/history.json.",
+      "type": "история",
+      "status": "черновик v0.1",
+      "aliases": [
+        "История строительства",
+        "Строительство ОСИ"
+      ],
+      "tags": [
+        "ось",
+        "история",
+        "строительство"
+      ],
+      "volumeCode": "100",
+      "volumeTitle": "История",
+      "sectionCount": 11,
+      "figureCount": 0,
+      "readingMinutes": 59,
+      "wordCount": 10491,
+      "conceptArtId": null,
+      "previousNumber": 35,
+      "nextNumber": null,
+      "figureIds": [],
+      "sourceFile": "Тома/100_История/037_ОСЬ_история_строительства.md"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-1",
+      "title": "Быстро о мире",
+      "html": "(15–20 минут). <a href=\"#/material/1\">ОСЬ — глубинный узел Организации</a> — разделы 1.0–1.5, затем <a href=\"#/material/5\">Карта Мез</a> — разделы 5.1–5.4. Если нужен физический предел глубины — <a href=\"#/material/4\">Физика глубины ОСИ</a>."
+    },
+    {
+      "id": "route-2",
+      "title": "Оболочка и обмен",
+      "html": "<a href=\"#/material/7\">Покров — поверхность, погода и складывание</a> → <a href=\"#/material/6\">Венец — орбита, таможня и внешний обмен</a> → <a href=\"#/material/8\">Межзвёздные перелёты — врата, матки и лоцманы</a>, затем <a href=\"#/material/36\">Свет с Покрова — световые колодцы и Солнечные залы</a>, <a href=\"#/material/3\">Складская матрица</a> и <a href=\"#/material/25\">Тензорный Кокон — десять слоёв и резерв</a>."
+    },
+    {
+      "id": "route-3",
+      "title": "Устройство узла",
+      "html": "По каждой Мезе сначала обзор, затем инженерная анатомия, затем второй круг. Тома 20–80: Сердце, Кузня, Сад, Архив, Щит, Предел, Тишина."
+    },
+    {
+      "id": "route-4",
+      "title": "Жизнь, гости и быт",
+      "html": "<a href=\"#/material/2\">Сектор «Ветвь»</a> → <a href=\"#/material/14\">Твердь — убежище под Щитом</a> → <a href=\"#/material/33\">Ветви — резиденции, сады и тишина</a> → <a href=\"#/material/34\">Большая резиденция «Тихая»</a> → <a href=\"#/material/35\">Стол «Тихой» — меню, напитки и стоп-лист</a>."
+    },
+    {
+      "id": "route-5",
+      "title": "История строительства",
+      "html": "<a href=\"#/material/37\">История строительства ОСИ</a> — каркас фаз и этапов; канонические даты — в <a href=\"#/material/1\">ОСЬ — глубинный узел Организации</a>, правила — в ИСТОРИЯ.md."
+    }
+  ],
+  "schemes": [
+    {
+      "id": "scheme-9156e6e8",
+      "kind": "scheme",
+      "assetPath": "assets/00_Ядро/схема_мез_сверху.svg",
+      "mediaPath": "media/schemes/shema-mez-sverhu-9156e6e8.svg",
+      "caption": "Вид сверху с секторами",
+      "alt": "ОСЬ — набросок сверху: сектора, биосады, Венец и Покров",
+      "description": "Вид сверху: семь секторов, большие и малые Мезы, биосады, семь минимальных копий Вертикалей, кольцо главных жил, орбитальные сооружения Венца и постройки Покрова. Рабочая раскладка, не канон координат.",
+      "width": 2300,
+      "height": 1950,
+      "volumeCode": "00",
+      "sourceFile": "assets/00_Ядро/схема_мез_сверху.svg"
+    },
+    {
+      "id": "scheme-ec79109d",
+      "kind": "scheme",
+      "assetPath": "assets/00_Ядро/схема_мез.svg",
+      "mediaPath": "media/schemes/shema-mez-ec79109d.svg",
+      "caption": "Разрез Мез, стволов, игл и биосадов",
+      "alt": "ОСЬ — набросок разреза: Мезы, стволы, иглы и биосады",
+      "description": "Семь больших Мез на глубинах, сорок одна малая Меза, семь игл, двенадцать стволов, биосады и семь минимальных копий Вертикалей. Набросок, не канон координат.",
+      "width": 2460,
+      "height": 1500,
+      "volumeCode": "00",
+      "sourceFile": "assets/00_Ядро/схема_мез.svg"
+    },
+    {
+      "id": "scheme-daf8cd99",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_венца_ворота.svg",
+      "mediaPath": "media/schemes/shema-ventsa-vorota-daf8cd99.svg",
+      "caption": "Ворота Венца: таможня и карантин",
+      "alt": "Ворота Венца — таможня, карантин и допуск",
+      "description": "Схема маршрутов внешнего потока: опознание, коридор, Воротная служба, пять классов груза и людей, карантин, иглы, порты Покрова и обратный поток.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_венца_ворота.svg"
+    },
+    {
+      "id": "scheme-ade6b50b",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_венца.svg",
+      "mediaPath": "media/schemes/shema-ventsa-ade6b50b.svg",
+      "caption": "Архитектура Венца",
+      "alt": "Венец — орбитальная архитектура",
+      "description": "Схема Венца: низкий, средний и высокий контуры, 36 платформ, семь игл, семь доков, пять воротных терминалов, две луны и четырнадцать Теней. Визуально-схематическая раскладка, не визуальный контракт.",
+      "width": 2600,
+      "height": 1850,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_венца.svg"
+    },
+    {
+      "id": "scheme-dcd7c089",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_кокона_каналы.svg",
+      "mediaPath": "media/schemes/shema-kokona-kanaly-dcd7c089.svg",
+      "caption": "12 станций × 4 канала",
+      "alt": "Кокон: 12 станций × 4 канала",
+      "description": "48 независимых каналов · 4 пояса · 4 шины",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_кокона_каналы.svg"
+    },
+    {
+      "id": "scheme-dbe07fd4",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_кокона_отказы.svg",
+      "mediaPath": "media/schemes/shema-kokona-otkazy-dbe07fd4.svg",
+      "caption": "Состояния и отказы",
+      "alt": "Кокон: состояния и отказы",
+      "description": "N → N−1 → N−2 → N−3 → N−4 → К-0",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_кокона_отказы.svg"
+    },
+    {
+      "id": "scheme-ab725049",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_кокона_слои.svg",
+      "mediaPath": "media/schemes/shema-kokona-sloi-ab725049.svg",
+      "caption": "Десять слоёв",
+      "alt": "Тензорный Кокон: десять защитных слоёв",
+      "description": "Разрез оболочки · рабочие оценки · не в масштабе",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_кокона_слои.svg"
+    },
+    {
+      "id": "scheme-10e872f4",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_перелётов.svg",
+      "mediaPath": "media/schemes/shema-pereletov-10e872f4.svg",
+      "caption": "Маршрут межзвёздных перелётов",
+      "alt": "Межзвёздные перелёты: врата, матка и маршрут к Керну",
+      "description": "Схема: три способа перехода — общие врата, свои врата и прыжок матки; маршрут матка → лихтеры → Венец → карантин → игла → порт Покрова → Меза.",
+      "width": 2600,
+      "height": 1600,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_перелётов.svg"
+    },
+    {
+      "id": "scheme-ef7d9bf8",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_покрова_складка.svg",
+      "mediaPath": "media/schemes/shema-pokrova-skladka-ef7d9bf8.svg",
+      "caption": "Складка Покрова за 13 минут",
+      "alt": "Покров — складывание за 13 минут",
+      "description": "Хронология полной складки Покрова: створы, зеркала и иглы, гнёзда и вахты, плиты панциря. Показано время, цена и власть.",
+      "width": 2600,
+      "height": 1200,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_покрова_складка.svg"
+    },
+    {
+      "id": "scheme-4f0ef26b",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_покрова.svg",
+      "mediaPath": "media/schemes/shema-pokrova-4f0ef26b.svg",
+      "caption": "Разрез Покрова",
+      "alt": "Покров — разрез поверхности Керна",
+      "description": "Схематический разрез Покрова: атмосфера, атмосферные иглы, зеркальные леса, ложные города, гнёзда, порт с иглой, панцирь, кора, станции Слуха и тепловые контуры. Не в масштабе, не визуальный контракт.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_покрова.svg"
+    },
+    {
+      "id": "scheme-e477b39d",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_света_ветви.svg",
+      "mediaPath": "media/schemes/shema-sveta-vetvi-e477b39d.svg",
+      "caption": "Колодцы и ветви",
+      "alt": "Свет с Покрова: главные колодцы и ветви",
+      "description": "7 главных · 2 боковые ветви · 22 и 60 км",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_света_ветви.svg"
+    },
+    {
+      "id": "scheme-31b6c75f",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_света_колодец.svg",
+      "mediaPath": "media/schemes/shema-sveta-kolodets-31b6c75f.svg",
+      "caption": "Колодец",
+      "alt": "Свет с Покрова: колодец",
+      "description": "устье · зеркала · затворы · Солнечный зал",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_света_колодец.svg"
+    },
+    {
+      "id": "scheme-fbba33fc",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_света_путь.svg",
+      "mediaPath": "media/schemes/shema-sveta-put-fbba33fc.svg",
+      "caption": "Путь луча",
+      "alt": "Свет с Покрова: путь луча",
+      "description": "зеркала → устье → колодец → Солнечный зал → световоды",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_света_путь.svg"
+    },
+    {
+      "id": "scheme-cf113d35",
+      "kind": "scheme",
+      "assetPath": "assets/10_Оболочка_и_обмен/схема_света_режим.svg",
+      "mediaPath": "media/schemes/shema-sveta-rezhim-cf113d35.svg",
+      "caption": "Режимы",
+      "alt": "Свет с Покрова: режимы",
+      "description": "день · ночь · погода · Покров сложена",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "10",
+      "sourceFile": "assets/10_Оболочка_и_обмен/схема_света_режим.svg"
+    },
+    {
+      "id": "scheme-2e5c0314",
+      "kind": "scheme",
+      "assetPath": "assets/20_Сердце/схема_сердца_автономия.svg",
+      "mediaPath": "media/schemes/shema-serdtsa-avtonomiya-2e5c0314.svg",
+      "caption": "Автономия",
+      "alt": "Сердце: автономия",
+      "description": "30 суток · 72 часа · 24 часа · 5 лет",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "20",
+      "sourceFile": "assets/20_Сердце/схема_сердца_автономия.svg"
+    },
+    {
+      "id": "scheme-f0f77978",
+      "kind": "scheme",
+      "assetPath": "assets/20_Сердце/схема_сердца_анатомия.svg",
+      "mediaPath": "media/schemes/shema-serdtsa-anatomiya-f0f77978.svg",
+      "caption": "Инженерный разрез Сердца",
+      "alt": "Меза-0 «Сердце»: инженерная анатомия",
+      "description": "Разрез Сердца: семь колец, Позвоночник, Большой Шлюз, Игла-0, секция 75 км и резервный биосад.",
+      "width": 2600,
+      "height": 2000,
+      "volumeCode": "20",
+      "sourceFile": "assets/20_Сердце/схема_сердца_анатомия.svg"
+    },
+    {
+      "id": "scheme-4ad68e75",
+      "kind": "scheme",
+      "assetPath": "assets/20_Сердце/схема_сердца_отказы.svg",
+      "mediaPath": "media/schemes/shema-serdtsa-otkazy-4ad68e75.svg",
+      "caption": "Отказы",
+      "alt": "Сердце: отказы и автономия",
+      "description": "40 секунд · 90 секунд · 30 суток · 72 часа",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "20",
+      "sourceFile": "assets/20_Сердце/схема_сердца_отказы.svg"
+    },
+    {
+      "id": "scheme-aae68a04",
+      "kind": "scheme",
+      "assetPath": "assets/20_Сердце/схема_сердца_позвоночник.svg",
+      "mediaPath": "media/schemes/shema-serdtsa-pozvonochnik-aae68a04.svg",
+      "caption": "«Позвоночник»: секции и пробки",
+      "alt": "«Позвоночник»: секции 25 км, пробки и разрез города на 75 км",
+      "description": "Схема ствола Позвоночник с секциями 25 км, steel-пробками 90 секунд, городом 72–78.6 и секцией 75 на границе колец.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "20",
+      "sourceFile": "assets/20_Сердце/схема_сердца_позвоночник.svg"
+    },
+    {
+      "id": "scheme-e82a1e3c",
+      "kind": "scheme",
+      "assetPath": "assets/20_Сердце/схема_сердца_потоки.svg",
+      "mediaPath": "media/schemes/shema-serdtsa-potoki-e82a1e3c.svg",
+      "caption": "Потоки Сердца",
+      "alt": "Сердце: потоки, резервы и автономия",
+      "description": "Инженерная схема Сердца: энергия и тепло, вода и воздух, питание и биосад, координация и автономия.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "20",
+      "sourceFile": "assets/20_Сердце/схема_сердца_потоки.svg"
+    },
+    {
+      "id": "scheme-fe26a8de",
+      "kind": "scheme",
+      "assetPath": "assets/20_Сердце/схема_сердца_транспорт.svg",
+      "mediaPath": "media/schemes/shema-serdtsa-transport-fe26a8de.svg",
+      "caption": "Транспорт",
+      "alt": "Сердце: входы и внешние системы",
+      "description": "Игла-0 · жилы · Позвоночник · Большой Шлюз",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "20",
+      "sourceFile": "assets/20_Сердце/схема_сердца_транспорт.svg"
+    },
+    {
+      "id": "scheme-486c01b0",
+      "kind": "scheme",
+      "assetPath": "assets/20_Сердце/схема_сердца_шлюз.svg",
+      "mediaPath": "media/schemes/shema-serdtsa-shlyuz-486c01b0.svg",
+      "caption": "Шлюз",
+      "alt": "Сердце: Большой Шлюз и поток",
+      "description": "100 м · 4 000 · 40 с · 11,7 ч",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "20",
+      "sourceFile": "assets/20_Сердце/схема_сердца_шлюз.svg"
+    },
+    {
+      "id": "scheme-084f2873",
+      "kind": "scheme",
+      "assetPath": "assets/20_Сердце/схема_сердца.svg",
+      "mediaPath": "media/schemes/shema-serdtsa-084f2873.svg",
+      "caption": "Разрез Мезы-0 «Сердце»",
+      "alt": "Меза-0 «Сердце»: семь колец под 72 километрами",
+      "description": "Разрез Мезы-0: семь колец на «Позвоночнике», Большой Шлюз, Игла-0, жилы, Зал Ключей, Архив, резервный биосад; справа — оси власти.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "20",
+      "sourceFile": "assets/20_Сердце/схема_сердца.svg"
+    },
+    {
+      "id": "scheme-74427a3e",
+      "kind": "scheme",
+      "assetPath": "assets/30_Кузня/схема_кузни_аварии.svg",
+      "mediaPath": "media/schemes/shema-kuzni-avarii-74427a3e.svg",
+      "caption": "Аварии",
+      "alt": "Кузня: аварии и «Сон»",
+      "description": "две нити · кольца · охлаждение · сырьё",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "30",
+      "sourceFile": "assets/30_Кузня/схема_кузни_аварии.svg"
+    },
+    {
+      "id": "scheme-7e494138",
+      "kind": "scheme",
+      "assetPath": "assets/30_Кузня/схема_кузни_анатомия.svg",
+      "mediaPath": "media/schemes/shema-kuzni-anatomiya-7e494138.svg",
+      "caption": "Разрез",
+      "alt": "Меза-1 «Кузня»: инженерная анатомия",
+      "description": "Разрез Мезы с кольцами, стволом, населением и инженерными цифрами.",
+      "width": 2600,
+      "height": 1900,
+      "volumeCode": "30",
+      "sourceFile": "assets/30_Кузня/схема_кузни_анатомия.svg"
+    },
+    {
+      "id": "scheme-a5b51af6",
+      "kind": "scheme",
+      "assetPath": "assets/30_Кузня/схема_кузни_контур.svg",
+      "mediaPath": "media/schemes/shema-kuzni-kontur-a5b51af6.svg",
+      "caption": "Контур",
+      "alt": "«Кузня»: плавильный контур",
+      "description": "Системная схема: центральный контур и шесть узлов.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "30",
+      "sourceFile": "assets/30_Кузня/схема_кузни_контур.svg"
+    },
+    {
+      "id": "scheme-7de7e6d1",
+      "kind": "scheme",
+      "assetPath": "assets/30_Кузня/схема_кузни_масса.svg",
+      "mediaPath": "media/schemes/shema-kuzni-massa-7de7e6d1.svg",
+      "caption": "Масса",
+      "alt": "Кузня: массовый баланс",
+      "description": "60 млн т/год — рабочая оценка; 99,97 % замыкания",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "30",
+      "sourceFile": "assets/30_Кузня/схема_кузни_масса.svg"
+    },
+    {
+      "id": "scheme-db81cf29",
+      "kind": "scheme",
+      "assetPath": "assets/30_Кузня/схема_кузни_печи.svg",
+      "mediaPath": "media/schemes/shema-kuzni-pechi-db81cf29.svg",
+      "caption": "Печи",
+      "alt": "Кузня: плавильные кольца и кампания",
+      "description": "4 кольца · 18 месяцев · 21 день · 10–14 дней",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "30",
+      "sourceFile": "assets/30_Кузня/схема_кузни_печи.svg"
+    },
+    {
+      "id": "scheme-b8a18ff6",
+      "kind": "scheme",
+      "assetPath": "assets/30_Кузня/схема_кузни_потоки.svg",
+      "mediaPath": "media/schemes/shema-kuzni-potoki-b8a18ff6.svg",
+      "caption": "Потоки",
+      "alt": "«Кузня»: энергия, масса и тепло",
+      "description": "Четыре инженерных потока: шаги, связи и примечания.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "30",
+      "sourceFile": "assets/30_Кузня/схема_кузни_потоки.svg"
+    },
+    {
+      "id": "scheme-5c6d1a66",
+      "kind": "scheme",
+      "assetPath": "assets/30_Кузня/схема_кузни_энергия.svg",
+      "mediaPath": "media/schemes/shema-kuzni-energiya-5c6d1a66.svg",
+      "caption": "Энергия",
+      "alt": "Кузня: энергетический баланс",
+      "description": "четыре нити → «Горн» → кольца; рабочие оценки",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "30",
+      "sourceFile": "assets/30_Кузня/схема_кузни_энергия.svg"
+    },
+    {
+      "id": "scheme-6856d9b8",
+      "kind": "scheme",
+      "assetPath": "assets/30_Кузня/схема_кузни.svg",
+      "mediaPath": "media/schemes/shema-kuzni-6856d9b8.svg",
+      "caption": "Разрез Мезы-1 «Кузня»",
+      "alt": "Меза-1 «Кузня»: шесть колец, плавильные печи и «Горн»",
+      "description": "Разрез Мезы-1: кольца на «Наковальне», плавильные кольца, фабрики-матрицы, Горн, восемь малых Мез; справа — власть и цифры.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "30",
+      "sourceFile": "assets/30_Кузня/схема_кузни.svg"
+    },
+    {
+      "id": "scheme-45a87581",
+      "kind": "scheme",
+      "assetPath": "assets/40_Сад/схема_сада_анатомия.svg",
+      "mediaPath": "media/schemes/shema-sada-anatomiya-45a87581.svg",
+      "caption": "Инженерный разрез Сада",
+      "alt": "Меза-2 «Сад»: инженерная анатомия",
+      "description": "Разрез Сада: пять колец, 12 куполов, девять Лёгких, Водяное сердце, Терраса и Ветвь.",
+      "width": 2600,
+      "height": 1900,
+      "volumeCode": "40",
+      "sourceFile": "assets/40_Сад/схема_сада_анатомия.svg"
+    },
+    {
+      "id": "scheme-e7bac608",
+      "kind": "scheme",
+      "assetPath": "assets/40_Сад/схема_сада_вода.svg",
+      "mediaPath": "media/schemes/shema-sada-voda-e7bac608.svg",
+      "caption": "Вода",
+      "alt": "Сад: Водяное сердце",
+      "description": "40 км³ · 30 рабочих · 10 резерв",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "40",
+      "sourceFile": "assets/40_Сад/схема_сада_вода.svg"
+    },
+    {
+      "id": "scheme-7966b724",
+      "kind": "scheme",
+      "assetPath": "assets/40_Сад/схема_сада_воздух.svg",
+      "mediaPath": "media/schemes/shema-sada-vozduh-7966b724.svg",
+      "caption": "Воздух",
+      "alt": "Сад: девять «Лёгких»",
+      "description": "36 км² · три кластера · 100 % воздуха",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "40",
+      "sourceFile": "assets/40_Сад/схема_сада_воздух.svg"
+    },
+    {
+      "id": "scheme-6a2f3c95",
+      "kind": "scheme",
+      "assetPath": "assets/40_Сад/схема_сада_еда.svg",
+      "mediaPath": "media/schemes/shema-sada-eda-6a2f3c95.svg",
+      "caption": "Еда",
+      "alt": "Сад: еда и биомасса",
+      "description": "12 куполов · 7 секторов · 3 года · 27,5 млн",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "40",
+      "sourceFile": "assets/40_Сад/схема_сада_еда.svg"
+    },
+    {
+      "id": "scheme-5b909dcf",
+      "kind": "scheme",
+      "assetPath": "assets/40_Сад/схема_сада_кольцо.svg",
+      "mediaPath": "media/schemes/shema-sada-koltso-5b909dcf.svg",
+      "caption": "План кольца 1 «Оранжерея»",
+      "alt": "Кольцо 1 «Оранжерея»: 12 куполов и семь секторов",
+      "description": "План кольца 1 Сада: семь секторов, двенадцать куполов, водяные каналы, воздушные коллекторы, рельс и Лоза.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "40",
+      "sourceFile": "assets/40_Сад/схема_сада_кольцо.svg"
+    },
+    {
+      "id": "scheme-ea42050d",
+      "kind": "scheme",
+      "assetPath": "assets/40_Сад/схема_сада_отказы.svg",
+      "mediaPath": "media/schemes/shema-sada-otkazy-ea42050d.svg",
+      "caption": "Отказы",
+      "alt": "Сад: отказы среды",
+      "description": "вода · воздух · еда · биология",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "40",
+      "sourceFile": "assets/40_Сад/схема_сада_отказы.svg"
+    },
+    {
+      "id": "scheme-ff0c6200",
+      "kind": "scheme",
+      "assetPath": "assets/40_Сад/схема_сада_потоки.svg",
+      "mediaPath": "media/schemes/shema-sada-potoki-ff0c6200.svg",
+      "caption": "Потоки Сада",
+      "alt": "Сад: потоки воды, воздуха, еды и энергии",
+      "description": "Инженерная схема потоков Сада: вода, воздух, еда, биомасса, энергия и узкие места.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "40",
+      "sourceFile": "assets/40_Сад/схема_сада_потоки.svg"
+    },
+    {
+      "id": "scheme-e1d970f7",
+      "kind": "scheme",
+      "assetPath": "assets/40_Сад/схема_сада.svg",
+      "mediaPath": "media/schemes/shema-sada-e1d970f7.svg",
+      "caption": "Разрез Мезы-2 «Сад»",
+      "alt": "Меза-2 «Сад»: пять колец, двенадцать куполов и девять «Лёгких»",
+      "description": "Разрез Мезы-2: кольца на «Лозе», Большой Шлюз, Игла-2, Водяное сердце, Биоархив, купола и ветвь на 22 км; справа — власть и цифры.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "40",
+      "sourceFile": "assets/40_Сад/схема_сада.svg"
+    },
+    {
+      "id": "scheme-89c0b326",
+      "kind": "scheme",
+      "assetPath": "assets/50_Архив/схема_архива_анатомия.svg",
+      "mediaPath": "media/schemes/shema-arhiva-anatomiya-89c0b326.svg",
+      "caption": "Разрез",
+      "alt": "Меза-3 «Архив»: инженерная анатомия",
+      "description": "Разрез Мезы с кольцами, стволом, населением и инженерными цифрами.",
+      "width": 2600,
+      "height": 1900,
+      "volumeCode": "50",
+      "sourceFile": "assets/50_Архив/схема_архива_анатомия.svg"
+    },
+    {
+      "id": "scheme-c3f5fb82",
+      "kind": "scheme",
+      "assetPath": "assets/50_Архив/схема_архива_данные.svg",
+      "mediaPath": "media/schemes/shema-arhiva-dannye-c3f5fb82.svg",
+      "caption": "Данные",
+      "alt": "Архив: путь данных",
+      "description": "Створ → Кварц → Память → Нулевой архив",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "50",
+      "sourceFile": "assets/50_Архив/схема_архива_данные.svg"
+    },
+    {
+      "id": "scheme-48c8f6be",
+      "kind": "scheme",
+      "assetPath": "assets/50_Архив/схема_архива_контур.svg",
+      "mediaPath": "media/schemes/shema-arhiva-kontur-48c8f6be.svg",
+      "caption": "Контур",
+      "alt": "«Архив»: три памяти и сеть",
+      "description": "Системная схема: центральный контур и шесть узлов.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "50",
+      "sourceFile": "assets/50_Архив/схема_архива_контур.svg"
+    },
+    {
+      "id": "scheme-63a603bf",
+      "kind": "scheme",
+      "assetPath": "assets/50_Архив/схема_архива_отказы.svg",
+      "mediaPath": "media/schemes/shema-arhiva-otkazy-63a603bf.svg",
+      "caption": "Отказы",
+      "alt": "Архив: отказы и копии",
+      "description": "Кварц · сеть · Память · Ключ",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "50",
+      "sourceFile": "assets/50_Архив/схема_архива_отказы.svg"
+    },
+    {
+      "id": "scheme-af7375d9",
+      "kind": "scheme",
+      "assetPath": "assets/50_Архив/схема_архива_память.svg",
+      "mediaPath": "media/schemes/shema-arhiva-pamyat-af7375d9.svg",
+      "caption": "Память",
+      "alt": "Архив: три памяти и сухой контур",
+      "description": "Кварц · Архив Сердца · Нулевой архив",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "50",
+      "sourceFile": "assets/50_Архив/схема_архива_память.svg"
+    },
+    {
+      "id": "scheme-c901b415",
+      "kind": "scheme",
+      "assetPath": "assets/50_Архив/схема_архива_потоки.svg",
+      "mediaPath": "media/schemes/shema-arhiva-potoki-c901b415.svg",
+      "caption": "Потоки",
+      "alt": "«Архив»: данные, память и сеть",
+      "description": "Четыре инженерных потока: шаги, связи и примечания.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "50",
+      "sourceFile": "assets/50_Архив/схема_архива_потоки.svg"
+    },
+    {
+      "id": "scheme-c5ac4f1e",
+      "kind": "scheme",
+      "assetPath": "assets/50_Архив/схема_архива_тепло.svg",
+      "mediaPath": "media/schemes/shema-arhiva-teplo-c5ac4f1e.svg",
+      "caption": "Тепло",
+      "alt": "Архив: энергия, холод и сухость",
+      "description": "Кварц боится тепла и влаги",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "50",
+      "sourceFile": "assets/50_Архив/схема_архива_тепло.svg"
+    },
+    {
+      "id": "scheme-18bb12b1",
+      "kind": "scheme",
+      "assetPath": "assets/50_Архив/схема_архива.svg",
+      "mediaPath": "media/schemes/shema-arhiva-18bb12b1.svg",
+      "caption": "Разрез Мезы-3 «Архив»",
+      "alt": "Меза-3 «Архив»: шесть колец, Кварцевый океан и Память",
+      "description": "Разрез Мезы-3: кольца на «Кристалле», Кварцевый океан, ядро Памяти, Ключ Архива, образование и культура; справа — власть и цифры.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "50",
+      "sourceFile": "assets/50_Архив/схема_архива.svg"
+    },
+    {
+      "id": "scheme-2a61cd05",
+      "kind": "scheme",
+      "assetPath": "assets/60_Щит/схема_щита_анатомия.svg",
+      "mediaPath": "media/schemes/shema-schita-anatomiya-2a61cd05.svg",
+      "caption": "Разрез",
+      "alt": "Меза-4 «Щит»: инженерная анатомия",
+      "description": "Разрез Мезы с кольцами, стволом, населением и инженерными цифрами.",
+      "width": 2600,
+      "height": 1900,
+      "volumeCode": "60",
+      "sourceFile": "assets/60_Щит/схема_щита_анатомия.svg"
+    },
+    {
+      "id": "scheme-006bd04c",
+      "kind": "scheme",
+      "assetPath": "assets/60_Щит/схема_щита_время.svg",
+      "mediaPath": "media/schemes/shema-schita-vremya-006bd04c.svg",
+      "caption": "Время",
+      "alt": "Щит: временной бюджет",
+      "description": "40 секунд · 8 минут · 90 секунд · 72 часа",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "60",
+      "sourceFile": "assets/60_Щит/схема_щита_время.svg"
+    },
+    {
+      "id": "scheme-c511f33a",
+      "kind": "scheme",
+      "assetPath": "assets/60_Щит/схема_щита_караул.svg",
+      "mediaPath": "media/schemes/shema-schita-karaul-c511f33a.svg",
+      "caption": "Караул",
+      "alt": "Щит: Караул и ключ",
+      "description": "180 000 · три ветви · две половины ключа",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "60",
+      "sourceFile": "assets/60_Щит/схема_щита_караул.svg"
+    },
+    {
+      "id": "scheme-1a62a32f",
+      "kind": "scheme",
+      "assetPath": "assets/60_Щит/схема_щита_контур.svg",
+      "mediaPath": "media/schemes/shema-schita-kontur-1a62a32f.svg",
+      "caption": "Контур",
+      "alt": "«Щит»: контур тревоги и Кокона",
+      "description": "Системная схема: центральный контур и шесть узлов.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "60",
+      "sourceFile": "assets/60_Щит/схема_щита_контур.svg"
+    },
+    {
+      "id": "scheme-9c29b877",
+      "kind": "scheme",
+      "assetPath": "assets/60_Щит/схема_щита_отказы.svg",
+      "mediaPath": "media/schemes/shema-schita-otkazy-9c29b877.svg",
+      "caption": "Отказы",
+      "alt": "Щит: состояния и отказы",
+      "description": "Ключ · связь · Кокон · убежища",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "60",
+      "sourceFile": "assets/60_Щит/схема_щита_отказы.svg"
+    },
+    {
+      "id": "scheme-449e7211",
+      "kind": "scheme",
+      "assetPath": "assets/60_Щит/схема_щита_потоки.svg",
+      "mediaPath": "media/schemes/shema-schita-potoki-449e7211.svg",
+      "caption": "Потоки",
+      "alt": "«Щит»: наблюдение, Кокон и убежища",
+      "description": "Четыре инженерных потока: шаги, связи и примечания.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "60",
+      "sourceFile": "assets/60_Щит/схема_щита_потоки.svg"
+    },
+    {
+      "id": "scheme-30a8d139",
+      "kind": "scheme",
+      "assetPath": "assets/60_Щит/схема_щита_убежища.svg",
+      "mediaPath": "media/schemes/shema-schita-ubezhischa-30a8d139.svg",
+      "caption": "Убежища",
+      "alt": "Щит: убежища",
+      "description": "7 капсул · 50 000 · 72 часа · 5,5 млн",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "60",
+      "sourceFile": "assets/60_Щит/схема_щита_убежища.svg"
+    },
+    {
+      "id": "scheme-bea4194e",
+      "kind": "scheme",
+      "assetPath": "assets/60_Щит/схема_щита.svg",
+      "mediaPath": "media/schemes/shema-schita-bea4194e.svg",
+      "caption": "Разрез Мезы-4 «Щит»",
+      "alt": "Меза-4 «Щит»: шесть колец, Караул и Ключ",
+      "description": "Разрез Мезы-4: кольца на «Бастионе», Дозор, Стража, Тихие, Гарнизон, Арсенал, полигоны; справа — власть и цифры.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "60",
+      "sourceFile": "assets/60_Щит/схема_щита.svg"
+    },
+    {
+      "id": "scheme-179e35f2",
+      "kind": "scheme",
+      "assetPath": "assets/70_Предел/схема_предела_анатомия.svg",
+      "mediaPath": "media/schemes/shema-predela-anatomiya-179e35f2.svg",
+      "caption": "Разрез",
+      "alt": "Меза-5 «Предел»: инженерная анатомия",
+      "description": "Разрез Мезы с кольцами, стволом, населением и инженерными цифрами.",
+      "width": 2600,
+      "height": 1900,
+      "volumeCode": "70",
+      "sourceFile": "assets/70_Предел/схема_предела_анатомия.svg"
+    },
+    {
+      "id": "scheme-d328b373",
+      "kind": "scheme",
+      "assetPath": "assets/70_Предел/схема_предела_ключи.svg",
+      "mediaPath": "media/schemes/shema-predela-klyuchi-d328b373.svg",
+      "caption": "Ключи",
+      "alt": "Предел: ключи и Герметизация",
+      "description": "3 ключа + Центр · 3 подписи · 90 секунд",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "70",
+      "sourceFile": "assets/70_Предел/схема_предела_ключи.svg"
+    },
+    {
+      "id": "scheme-ff54005f",
+      "kind": "scheme",
+      "assetPath": "assets/70_Предел/схема_предела_контур.svg",
+      "mediaPath": "media/schemes/shema-predela-kontur-ff54005f.svg",
+      "caption": "Контур",
+      "alt": "«Предел»: Ω, Порог и Герметизация",
+      "description": "Системная схема: центральный контур и шесть узлов.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "70",
+      "sourceFile": "assets/70_Предел/схема_предела_контур.svg"
+    },
+    {
+      "id": "scheme-dc188c4f",
+      "kind": "scheme",
+      "assetPath": "assets/70_Предел/схема_предела_омега.svg",
+      "mediaPath": "media/schemes/shema-predela-omega-dc188c4f.svg",
+      "caption": "Ω",
+      "alt": "Предел: Камера Ω и «Тень»",
+      "description": "6 ГПа · 700–900 °C · нулевой осциллятор",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "70",
+      "sourceFile": "assets/70_Предел/схема_предела_омега.svg"
+    },
+    {
+      "id": "scheme-d52b2de9",
+      "kind": "scheme",
+      "assetPath": "assets/70_Предел/схема_предела_отказы.svg",
+      "mediaPath": "media/schemes/shema-predela-otkazy-d52b2de9.svg",
+      "caption": "Отказы",
+      "alt": "Предел: отказы и остановка",
+      "description": "медленная аномалия · Kокон · Герметизация",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "70",
+      "sourceFile": "assets/70_Предел/схема_предела_отказы.svg"
+    },
+    {
+      "id": "scheme-a1b5bb62",
+      "kind": "scheme",
+      "assetPath": "assets/70_Предел/схема_предела_потоки.svg",
+      "mediaPath": "media/schemes/shema-predela-potoki-a1b5bb62.svg",
+      "caption": "Потоки",
+      "alt": "«Предел»: Ω, Порог и Герметизация",
+      "description": "Четыре инженерных потока: шаги, связи и примечания.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "70",
+      "sourceFile": "assets/70_Предел/схема_предела_потоки.svg"
+    },
+    {
+      "id": "scheme-234a0cf2",
+      "kind": "scheme",
+      "assetPath": "assets/70_Предел/схема_предела_пуски.svg",
+      "mediaPath": "media/schemes/shema-predela-puski-234a0cf2.svg",
+      "caption": "Пуски",
+      "alt": "Предел: десять пусков и одиннадцатый",
+      "description": "пустые камеры · три ключа · Центр",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "70",
+      "sourceFile": "assets/70_Предел/схема_предела_пуски.svg"
+    },
+    {
+      "id": "scheme-7ab8f255",
+      "kind": "scheme",
+      "assetPath": "assets/70_Предел/схема_предела.svg",
+      "mediaPath": "media/schemes/shema-predela-7ab8f255.svg",
+      "caption": "Разрез Мезы-5 «Предел»",
+      "alt": "Меза-5 «Предел»: белая спираль, шесть витков и Камера Ω",
+      "description": "Разрез Мезы-5: витки на «Острие», Камера Ω, полигоны Тень, Порог, Герметизация, Ставка; справа — власть и цифры.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "70",
+      "sourceFile": "assets/70_Предел/схема_предела.svg"
+    },
+    {
+      "id": "scheme-061b126b",
+      "kind": "scheme",
+      "assetPath": "assets/80_Тишина/схема_тишины_анатомия.svg",
+      "mediaPath": "media/schemes/shema-tishiny-anatomiya-061b126b.svg",
+      "caption": "Разрез",
+      "alt": "Меза-6 «Тишина»: инженерная анатомия",
+      "description": "Разрез Мезы с кольцами, стволом, населением и инженерными цифрами.",
+      "width": 2600,
+      "height": 1900,
+      "volumeCode": "80",
+      "sourceFile": "assets/80_Тишина/схема_тишины_анатомия.svg"
+    },
+    {
+      "id": "scheme-94cb49b2",
+      "kind": "scheme",
+      "assetPath": "assets/80_Тишина/схема_тишины_века.svg",
+      "mediaPath": "media/schemes/shema-tishiny-veka-94cb49b2.svg",
+      "caption": "Века",
+      "alt": "Тишина: штатный резерв и триста лет",
+      "description": "штатный резерв · 300 лет · Седьмой ключ",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "80",
+      "sourceFile": "assets/80_Тишина/схема_тишины_века.svg"
+    },
+    {
+      "id": "scheme-bb4d93ca",
+      "kind": "scheme",
+      "assetPath": "assets/80_Тишина/схема_тишины_контур.svg",
+      "mediaPath": "media/schemes/shema-tishiny-kontur-bb4d93ca.svg",
+      "caption": "Контур",
+      "alt": "«Тишина»: Резерв-0 и Седьмой ключ",
+      "description": "Системная схема: центральный контур и шесть узлов.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "80",
+      "sourceFile": "assets/80_Тишина/схема_тишины_контур.svg"
+    },
+    {
+      "id": "scheme-5b9e29aa",
+      "kind": "scheme",
+      "assetPath": "assets/80_Тишина/схема_тишины_отказы.svg",
+      "mediaPath": "media/schemes/shema-tishiny-otkazy-5b9e29aa.svg",
+      "caption": "Отказы",
+      "alt": "Тишина: отказы и доверие",
+      "description": "сад · энергия · связь · Кокон",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "80",
+      "sourceFile": "assets/80_Тишина/схема_тишины_отказы.svg"
+    },
+    {
+      "id": "scheme-ea1d6d32",
+      "kind": "scheme",
+      "assetPath": "assets/80_Тишина/схема_тишины_потоки.svg",
+      "mediaPath": "media/schemes/shema-tishiny-potoki-ea1d6d32.svg",
+      "caption": "Потоки",
+      "alt": "«Тишина»: замкнутый цикл и резерв",
+      "description": "Четыре инженерных потока: шаги, связи и примечания.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "80",
+      "sourceFile": "assets/80_Тишина/схема_тишины_потоки.svg"
+    },
+    {
+      "id": "scheme-55007c3f",
+      "kind": "scheme",
+      "assetPath": "assets/80_Тишина/схема_тишины_совет.svg",
+      "mediaPath": "media/schemes/shema-tishiny-sovet-55007c3f.svg",
+      "caption": "Совет",
+      "alt": "Тишина: Резервный совет и Седьмой ключ",
+      "description": "21 человек · 7 / 7 / 7 · 10 минут",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "80",
+      "sourceFile": "assets/80_Тишина/схема_тишины_совет.svg"
+    },
+    {
+      "id": "scheme-84074d8c",
+      "kind": "scheme",
+      "assetPath": "assets/80_Тишина/схема_тишины_цикл.svg",
+      "mediaPath": "media/schemes/shema-tishiny-tsikl-84074d8c.svg",
+      "caption": "Цикл",
+      "alt": "Тишина: замкнутый цикл",
+      "description": "500 000 · 300 лет · без внешних поставок",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "80",
+      "sourceFile": "assets/80_Тишина/схема_тишины_цикл.svg"
+    },
+    {
+      "id": "scheme-362223b9",
+      "kind": "scheme",
+      "assetPath": "assets/80_Тишина/схема_тишины.svg",
+      "mediaPath": "media/schemes/shema-tishiny-362223b9.svg",
+      "caption": "Разрез Мезы-6 «Тишина»",
+      "alt": "Меза-6 «Тишина»: последний резерв и штатный режим",
+      "description": "Разрез Мезы-6: пять колец на «Ноле», Нулевой архив, Колыбель, Тихий сад, Резерв, Седьмой ключ и штатный резервный режим.",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "80",
+      "sourceFile": "assets/80_Тишина/схема_тишины.svg"
+    },
+    {
+      "id": "scheme-10d90a86",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_ветвей_резиденции.svg",
+      "mediaPath": "media/schemes/shema-vetvey-rezidentsii-10d90a86.svg",
+      "caption": "Резиденции",
+      "alt": "Ветви: резиденции",
+      "description": "большие и малые · личная резиденция · одна резиденция — один гость",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_ветвей_резиденции.svg"
+    },
+    {
+      "id": "scheme-303d68a9",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_ветвей_сады.svg",
+      "mediaPath": "media/schemes/shema-vetvey-sady-303d68a9.svg",
+      "caption": "Сады",
+      "alt": "Ветви: сады и отдых",
+      "description": "три сада «Тверди» · атриум «Ветви» · ничего обязательного",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_ветвей_сады.svg"
+    },
+    {
+      "id": "scheme-f7856790",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_ветвей_сравнение.svg",
+      "mediaPath": "media/schemes/shema-vetvey-sravnenie-f7856790.svg",
+      "caption": "Сравнение",
+      "alt": "Две ветви: сравнение",
+      "description": "«Ветвь» · «Твердь» · один стандарт",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_ветвей_сравнение.svg"
+    },
+    {
+      "id": "scheme-045afef6",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_ветвей_тишина.svg",
+      "mediaPath": "media/schemes/shema-vetvey-tishina-045afef6.svg",
+      "caption": "Комната тишины",
+      "alt": "Ветви: комната тишины",
+      "description": "четыре зоны · две личные · четыре гостевые",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_ветвей_тишина.svg"
+    },
+    {
+      "id": "scheme-90727437",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_резиденции_личный.svg",
+      "mediaPath": "media/schemes/shema-rezidentsii-lichnyy-90727437.svg",
+      "caption": "Личный этаж",
+      "alt": "Резиденция «Тихая»: личный этаж",
+      "description": "только гость и два помощника · 6 санузлов",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_резиденции_личный.svg"
+    },
+    {
+      "id": "scheme-d57d124d",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_резиденции_пир.svg",
+      "mediaPath": "media/schemes/shema-rezidentsii-pir-d57d124d.svg",
+      "caption": "Пир",
+      "alt": "Резиденция «Тихая»: пир",
+      "description": "большой зал · тёмный зал · вино · приватные комнаты",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_резиденции_пир.svg"
+    },
+    {
+      "id": "scheme-d32f0d7c",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_резиденции_тишина.svg",
+      "mediaPath": "media/schemes/shema-rezidentsii-tishina-d32f0d7c.svg",
+      "caption": "Тишина",
+      "alt": "Резиденция «Тихая»: тишина",
+      "description": "A/B · C–N · 20 кресел · 4 койки",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_резиденции_тишина.svg"
+    },
+    {
+      "id": "scheme-5bf59ed3",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_резиденции_уровни.svg",
+      "mediaPath": "media/schemes/shema-rezidentsii-urovni-5bf59ed3.svg",
+      "caption": "Уровни",
+      "alt": "Резиденция «Тихая»: уровни",
+      "description": "5 гостевых уровней + служба · 3 000 м²",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_резиденции_уровни.svg"
+    },
+    {
+      "id": "scheme-b9336dda",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_резиденции_цикл.svg",
+      "mediaPath": "media/schemes/shema-rezidentsii-tsikl-b9336dda.svg",
+      "caption": "Цикл",
+      "alt": "Резиденция «Тихая»: цикл",
+      "description": "приём → пир → ночь → тишина → новый круг",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_резиденции_цикл.svg"
+    },
+    {
+      "id": "scheme-1e31d650",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_стола_день.svg",
+      "mediaPath": "media/schemes/shema-stola-den-1e31d650.svg",
+      "caption": "День",
+      "alt": "Стол «Тихой»: день",
+      "description": "завтрак → обед → ужин → поздний стол",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_стола_день.svg"
+    },
+    {
+      "id": "scheme-c9e7c344",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_стола_места.svg",
+      "mediaPath": "media/schemes/shema-stola-mesta-c9e7c344.svg",
+      "caption": "Где едим",
+      "alt": "Стол «Тихой»: где едим",
+      "description": "спальня · личная столовая · терраса · зал · бар",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_стола_места.svg"
+    },
+    {
+      "id": "scheme-b43c1e15",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_стола_напитки.svg",
+      "mediaPath": "media/schemes/shema-stola-napitki-b43c1e15.svg",
+      "caption": "Напитки",
+      "alt": "Стол «Тихой»: напитки",
+      "description": "своё — в приоритете · 6 000 бутылок · бар 5–10",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_стола_напитки.svg"
+    },
+    {
+      "id": "scheme-fd19b68d",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_стола_стоп.svg",
+      "mediaPath": "media/schemes/shema-stola-stop-fd19b68d.svg",
+      "caption": "Стоп-лист",
+      "alt": "Стол «Тихой»: стоп-лист",
+      "description": "рыба · морепродукты · чужое мясо · грибы",
+      "width": 2600,
+      "height": 1800,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_стола_стоп.svg"
+    },
+    {
+      "id": "scheme-ec7b0294",
+      "kind": "scheme",
+      "assetPath": "assets/90_Ветви_и_быт/схема_тверди.svg",
+      "mediaPath": "media/schemes/shema-tverdi-ec7b0294.svg",
+      "caption": "Схема «Тверди»",
+      "alt": "Твердь: убежище под Щитом",
+      "description": "Схема второй ветви: город-гарнизон Щит, один лифт, гостевой дом, три сада, Стража Тверди и три ключа.",
+      "width": 2600,
+      "height": 1600,
+      "volumeCode": "90",
+      "sourceFile": "assets/90_Ветви_и_быт/схема_тверди.svg"
+    }
+  ],
+  "conceptArt": [
+    {
+      "id": "v-01",
+      "scene": "V-01",
+      "title": "Общий разрез ОСИ",
+      "alt": "Общий разрез ОСИ — концепт-арт, не канон",
+      "materialNumber": 1,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-01_общий_разрез_ОСИ.png",
+      "src": "media/concept/v-01-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-01-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-01-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-01-1344.webp"
+        }
+      ]
+    },
+    {
+      "id": "v-02",
+      "scene": "V-02",
+      "title": "Меза-0 «Сердце»",
+      "alt": "Меза-0 «Сердце» — концепт-арт, не канон",
+      "materialNumber": 9,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-02_Меза-0_Сердце_v8.png",
+      "src": "media/concept/v-02-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-02-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-02-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-02-1344.webp"
+        }
+      ]
+    },
+    {
+      "id": "v-03",
+      "scene": "V-03",
+      "title": "Меза-2 «Сад»",
+      "alt": "Меза-2 «Сад» — концепт-арт, не канон",
+      "materialNumber": 10,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-03_Меза-2_Сад.png",
+      "src": "media/concept/v-03-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-03-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-03-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-03-1344.webp"
+        }
+      ]
+    },
+    {
+      "id": "v-04",
+      "scene": "V-04",
+      "title": "Меза-1 «Кузня»",
+      "alt": "Меза-1 «Кузня» — концепт-арт, не канон",
+      "materialNumber": 11,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-04_Меза-1_Кузня.png",
+      "src": "media/concept/v-04-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-04-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-04-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-04-1344.webp"
+        }
+      ]
+    },
+    {
+      "id": "v-05",
+      "scene": "V-05",
+      "title": "Меза-3 «Архив»",
+      "alt": "Меза-3 «Архив» — концепт-арт, не канон",
+      "materialNumber": 13,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-05_Меза-3_Архив.png",
+      "src": "media/concept/v-05-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-05-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-05-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-05-1344.webp"
+        }
+      ]
+    },
+    {
+      "id": "v-06",
+      "scene": "V-06",
+      "title": "Меза-4 «Щит»",
+      "alt": "Меза-4 «Щит» — концепт-арт, не канон",
+      "materialNumber": 12,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-06_Меза-4_Щит_v3.png",
+      "src": "media/concept/v-06-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-06-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-06-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-06-1344.webp"
+        }
+      ]
+    },
+    {
+      "id": "v-07",
+      "scene": "V-07",
+      "title": "Меза-5 «Предел»",
+      "alt": "Меза-5 «Предел» — концепт-арт, не канон",
+      "materialNumber": 15,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-07_Меза-5_Предел.png",
+      "src": "media/concept/v-07-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-07-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-07-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-07-1344.webp"
+        }
+      ]
+    },
+    {
+      "id": "v-08",
+      "scene": "V-08",
+      "title": "Меза-6 «Тишина»",
+      "alt": "Меза-6 «Тишина» — концепт-арт, не канон",
+      "materialNumber": 16,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-08_Меза-6_Тишина.png",
+      "src": "media/concept/v-08-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-08-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-08-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-08-1344.webp"
+        }
+      ]
+    },
+    {
+      "id": "v-10",
+      "scene": "V-10",
+      "title": "Венец",
+      "alt": "Венец — концепт-арт, не канон",
+      "materialNumber": 6,
+      "width": 1344,
+      "height": 768,
+      "sourceFile": "assets/Концепт-арты/V-10_Венец.png",
+      "src": "media/concept/v-10-960.webp",
+      "sources": [
+        {
+          "width": 480,
+          "src": "media/concept/v-10-480.webp"
+        },
+        {
+          "width": 960,
+          "src": "media/concept/v-10-960.webp"
+        },
+        {
+          "width": 1344,
+          "src": "media/concept/v-10-1344.webp"
+        }
+      ]
+    }
+  ]
+}

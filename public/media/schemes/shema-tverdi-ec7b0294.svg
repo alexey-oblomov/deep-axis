@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1600" viewBox="0 0 2600 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Твердь: убежище под Щитом</title>
+  <desc id="desc">Схема второй ветви: город-гарнизон Щит, один лифт, гостевой дом, три сада, Стража Тверди и три ключа.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7e9bb8"/>
+    </marker>
+  </defs>
+  <rect width="2600" height="1600" fill="#081321"/>
+  <text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Твердь: убежище под Щитом</text>
+  <text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Вторая ветвь для высоких гостей · разрез · не в масштабе</text>
+
+<rect x="80" y="130" width="1560" height="1400" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="112" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Щит и Твердь</text>
+<text x="112" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">один город-крепость, одна ветвь, один вход</text>
+<rect x="180" y="235" width="1320" height="250" rx="16" fill="#0c1b2d" stroke="#8fb8ff" />
+<text x="210" y="282" font-size="24" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">МЕЗА-4 «ЩИТ» · 54 км</text>
+<text x="210" y="314" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">город-гарнизон: 1_900_000 жителей · 180_000 Караула · 6 колец</text>
+<text x="210" y="346" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">кластер Щита целиком — около 3_140_000 человек</text>
+<text x="210" y="406" font-size="17" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">кольцо «Гарнизон»</text>
+<text x="210" y="438" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">служебный лифт вниз — единственный путь</text>
+<circle cx="1260" cy="360" r="74" fill="#081321" stroke="#8fb8ff" stroke-width="2"/>
+<text x="1260" y="352" font-size="16" fill="#8fb8ff" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ЩИТ</text>
+<text x="1260" y="378" font-size="13" fill="#9eb3cc" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">6 колец</text>
+<line x1="1260" y1="485" x2="1260" y2="960" stroke="#8fb8ff" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="1260" y1="880" x2="1260" y2="982" stroke="#8fb8ff" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1290" y="520" font-size="15" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">один служебный лифт</text>
+<text x="1290" y="548" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">два тамбурных периметра</text>
+<text x="180" y="940" font-size="24" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ТВЕРДЬ · 60 км</text>
+<rect x="180" y="965" width="1320" height="380" rx="18" fill="#0a1a22" stroke="#67d897" />
+<text x="210" y="1002" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Официально: санаторий «Твердь» · секретная ветвь</text>
+<rect x="1110" y="1020" width="360" height="130" rx="12" fill="#161a2d" stroke="#ff9b6b" />
+<text x="1140" y="1060" font-size="19" fill="#ff9b6b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">СТРАЖА ТВЕРДИ</text>
+<text x="1140" y="1092" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">до 400 бойцов · вход и периметр</text>
+<text x="1140" y="1122" font-size="13" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">в садах и доме — без оружия</text>
+<text x="1260" y="974" font-size="13" fill="#8fb8ff" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ВХОД</text>
+<rect x="210" y="1045" width="440" height="260" rx="14" fill="#0d1e32" stroke="#c7a4ff" />
+<text x="240" y="1092" font-size="20" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ГОСТЕВОЙ ДОМ</text>
+<text x="240" y="1128" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">до 200 гостей</text>
+<text x="240" y="1160" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">до 800 сотрудников</text>
+<text x="240" y="1200" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">апартаменты · клиника · библиотека</text>
+<text x="240" y="1232" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">бассейн · кухня · музыка · тишина</text>
+<text x="240" y="1272" font-size="14" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">двери открываются изнутри</text>
+<text x="700" y="1048" font-size="17" fill="#67d897" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ТРИ САДА</text>
+<circle cx="760" cy="1180" r="62" fill="#0f2a26" stroke="#77c98f" stroke-width="3"/>
+<text x="760" y="1178" font-size="15" fill="#77c98f" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Сосновый</text>
+<text x="760" y="1202" font-size="12" fill="#9eb3cc" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">растения</text>
+<circle cx="910" cy="1140" r="62" fill="#0f2a26" stroke="#a7d96a" stroke-width="3"/>
+<text x="910" y="1138" font-size="15" fill="#a7d96a" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Плодовый</text>
+<text x="910" y="1162" font-size="12" fill="#9eb3cc" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">растения</text>
+<circle cx="1030" cy="1210" r="62" fill="#0f2a26" stroke="#6ee7b7" stroke-width="3"/>
+<text x="1030" y="1208" font-size="15" fill="#6ee7b7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Водный</text>
+<text x="1030" y="1232" font-size="12" fill="#9eb3cc" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">растения</text>
+<text x="180" y="1385" font-size="16" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Не тюрьма: гость приходит добровольно и может уйти. Это убежище с охраной, а не изолятор.</text>
+<text x="180" y="1425" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Три ключа: фрагмент Куратора · фрагмент Хранителя Клятвы · фрагмент начальника Караула.</text>
+<text x="180" y="1465" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Капитан Щита не имеет фрагмента; он знает только официальную версию — «медицинский санаторий».</text>
+<text x="180" y="1505" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Вокруг — 1,9 млн Щита, 180 тыс. Караула и кластер на 3,14 млн; в гостевой зоне — сады, а не клетки.</text>
+<rect x="1680" y="130" width="840" height="1400" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="1712" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Твердь в цифрах</text>
+<text x="1712" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">убежище, а не тюрьма</text>
+<rect x="1712" y="245" width="776" height="200" rx="12" fill="#0d1e32" stroke="#67d897" />
+<text x="1740" y="289" font-size="19" fill="#67d897" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">НЕ ТЮРЬМА</text>
+<text x="1740" y="327" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Гость приходит добровольно; двери открываются изнутри; нет статуса «изолированный».</text>
+<rect x="1712" y="470" width="776" height="200" rx="12" fill="#0d1e32" stroke="#c7a4ff" />
+<text x="1740" y="514" font-size="19" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОМФОРТ</text>
+<text x="1740" y="552" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">200 гостей, 800 сотрудников. Апартаменты, клиника, библиотека, бассейн, кухня, три сада.</text>
+<rect x="1712" y="695" width="776" height="200" rx="12" fill="#0d1e32" stroke="#8fe3a6" />
+<text x="1740" y="739" font-size="19" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">САДЫ</text>
+<text x="1740" y="777" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Сосновый, Плодовый, Водный. Настоящие растения; охраны внутри нет.</text>
+<rect x="1712" y="920" width="776" height="200" rx="12" fill="#0d1e32" stroke="#ff9b6b" />
+<text x="1740" y="964" font-size="19" fill="#ff9b6b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОХРАНА</text>
+<text x="1740" y="1002" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Стража Тверди до 400. Один вход, два периметра. Сверху — 1,9 млн Щита и 180 тыс. Караула.</text>
+<rect x="1712" y="1145" width="776" height="200" rx="12" fill="#0d1e32" stroke="#8fb8ff" />
+<text x="1740" y="1189" font-size="19" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КЛЮЧИ И СЕКРЕТ</text>
+<text x="1740" y="1227" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Три фрагмента: Куратор, Хранитель Клятвы, начальник Караула. Официально — санаторий «Твердь».</text>
+<text x="1712" y="1410" font-size="15" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Охрана смотрит наружу. В гостевой зоне — не конвой, а сады.</text>
+<text x="1712" y="1445" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Выход — тот же лифт, с сопровождением; гость не заперт.</text>
+<text x="60" y="1568" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. Твердь — не кольцо и не малая Меза; это боковая ветвь Щита.</text>
+</svg>

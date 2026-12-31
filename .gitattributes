@@ -1,0 +1,11 @@
+# Единые переводы строк: LF и в репозитории, и в рабочей копии.
+# Для производных SVG это важно: build-content --check сравнивает байты.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.zip binary

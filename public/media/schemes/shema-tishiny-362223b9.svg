@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800" role="img" aria-labelledby="title desc">
+  <title id="title">Меза-6 «Тишина»: последний резерв и штатный режим</title>
+  <desc id="desc">Разрез Мезы-6: пять колец на «Ноле», Нулевой архив, Колыбель, Тихий сад, Резерв, Седьмой ключ и штатный резервный режим.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7e9bb8"/>
+    </marker>
+  </defs>
+  <rect width="2600" height="1800" fill="#081321"/>
+  <text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Меза-6 «Тишина»: Резерв-0 и штатный резерв</text>
+  <text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Разрез · не в масштабе · 247 км · снаружи 9 ГПа и 1 100 °C</text>
+
+<rect x="80" y="130" width="1560" height="1580" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="112" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Разрез</text>
+<text x="112" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">пять колец на стволе «Ноль»</text>
+<line x1="120" y1="250" x2="1600" y2="250" stroke="#6f8aa6" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="120" y="235" font-size="14" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Покров, 0 км</text>
+<line x1="1250" y1="170" x2="1250" y2="360" stroke="#6f8aa6" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="1270" y="200" font-size="16" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Игла-6</text>
+<text x="1270" y="226" font-size="14" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">работает</text>
+<text x="1270" y="252" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">в общей сети</text>
+<line x1="150" y1="430" x2="255" y2="430" stroke="#8fb8ff" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="120" y="412" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">жилы</text>
+<text x="120" y="462" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">к Пределу</text>
+<text x="120" y="486" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">и Сердцу</text>
+<text x="120" y="540" font-size="14" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">5 малых Мез</text>
+<text x="120" y="564" font-size="14" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">кластера</text>
+<text x="700" y="300" font-size="16" fill="#d9e8ff" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Ноль</text>
+<text x="820" y="300" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">главный ствол</text>
+<rect x="250" y="380" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#a8bdd5" />
+<text x="278" y="428" font-size="20" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 0 «СТВОР»</text>
+<text x="278" y="462" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">40_000</text>
+<text x="278" y="492" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="448" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">контролируемый вход · штатный режим</text>
+<circle cx="1360" cy="450" r="5" fill="#a8bdd5"/>
+<rect x="250" y="570" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#8fb8ff" />
+<text x="278" y="618" font-size="20" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 1 «АРХИВ»</text>
+<text x="278" y="652" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">80_000</text>
+<text x="278" y="682" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="638" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Нулевой архив · Ключ Архива</text>
+<circle cx="1360" cy="640" r="5" fill="#8fb8ff"/>
+<rect x="250" y="760" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#c7a4ff" />
+<text x="278" y="808" font-size="20" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 2 «КОЛЫБЕЛЬ»</text>
+<text x="278" y="842" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">70_000</text>
+<text x="278" y="872" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="828" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">10 млн линий · семенные банки</text>
+<circle cx="1360" cy="830" r="5" fill="#c7a4ff"/>
+<rect x="250" y="950" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#8fe3a6" />
+<text x="278" y="998" font-size="20" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 3 «ТИХИЙ САД»</text>
+<text x="278" y="1032" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">100_000</text>
+<text x="278" y="1062" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="1018" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">500 000 на 300 лет · еда, вода, воздух</text>
+<circle cx="1360" cy="1020" r="5" fill="#8fe3a6"/>
+<rect x="250" y="1140" width="1110" height="140" rx="14" fill="#0d1e32" stroke="#ffd166" />
+<text x="278" y="1188" font-size="20" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 4 «РЕЗЕРВ»</text>
+<text x="278" y="1222" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">110_000</text>
+<text x="278" y="1252" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="820" y="1208" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Резервный совет · Седьмой ключ</text>
+<circle cx="1360" cy="1210" r="5" fill="#ffd166"/>
+<rect x="756" y="250" width="32" height="1170" rx="4" fill="#6b6f8a" stroke="#d9e8ff" />
+<rect x="1110" y="328" width="280" height="36" rx="8" fill="#081321" stroke="#6f8aa6" />
+<text x="1250" y="352" font-size="14" fill="#a8bdd5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Большой Шлюз · штатный режим</text>
+<text x="250" y="344" font-size="22" fill="#d9e8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">247 км</text>
+<text x="250" y="368" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">предместье</text>
+<text x="112" y="1480" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Внешний шлюз открыт · Игла-6 работает · сводки и копии идут к Куратору и в «Память»</text>
+<text x="112" y="1520" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Память» считает контур рабочим; 400 000 живут, 500 000 — проектная ёмкость на 300 лет</text>
+<text x="112" y="1560" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Седьмой ключ: автоматически, если Дом, Совет и Палата погибли и 10 минут нет ответа Центра</text>
+<text x="112" y="1600" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Резервный совет: 21 человек — по семь от Дома, Совета Семи и Палаты Сот</text>
+<rect x="1680" y="130" width="840" height="1580" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="1712" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Тишина в цифрах</text>
+<text x="1712" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Резерв-0 · штатный резервный режим</text>
+<rect x="1712" y="245" width="776" height="176" rx="12" fill="#0d1e32" stroke="#ffd166" />
+<text x="1740" y="287" font-size="19" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КАПИТАН ТИШИНЫ</text>
+<text x="1740" y="321" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Пять кольцевых советов, 7 лет. Входит в Совет Семи; власть ограничена Хартией, Резервным советом и «Памятью».</text>
+<rect x="1712" y="443" width="776" height="176" rx="12" fill="#0d1e32" stroke="#8fb8ff" />
+<text x="1740" y="485" font-size="19" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">РЕЗЕРВНЫЙ СОВЕТ</text>
+<text x="1740" y="519" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">21 человек: 7 от Дома, 7 от Совета, 7 от Палаты. Не правит, пока живы действующие институты.</text>
+<rect x="1712" y="641" width="776" height="176" rx="12" fill="#0d1e32" stroke="#ff6f61" />
+<text x="1740" y="683" font-size="19" fill="#ff6f61" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">СЕДЬМОЙ КЛЮЧ</text>
+<text x="1740" y="717" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Право полного перезапуска. Не человек и не вещь; срабатывает при гибели Дома, Совета и Палаты.</text>
+<rect x="1712" y="839" width="776" height="176" rx="12" fill="#0d1e32" stroke="#c7a4ff" />
+<text x="1740" y="881" font-size="19" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">НУЛЕВОЙ АРХИВ</text>
+<text x="1740" y="915" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Полная копия всего, что знает ОСЬ. Доступ только через Ключ Архива; Колыбель — 10 млн линий.</text>
+<rect x="1712" y="1037" width="776" height="176" rx="12" fill="#0d1e32" stroke="#8fe3a6" />
+<text x="1740" y="1079" font-size="19" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ТИХИЙ САД</text>
+<text x="1740" y="1113" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Уменьшенная биосфера: 500 000 человек на 300 лет. Не Главный Сад и не один из пяти биосадов.</text>
+<rect x="1712" y="1235" width="776" height="176" rx="12" fill="#0d1e32" stroke="#69c9e8" />
+<text x="1740" y="1277" font-size="19" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ШТАТНЫЙ РЕЗЕРВ</text>
+<text x="1740" y="1311" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Сводки и копии идут в Память и Куратору; контур рабочий.</text>
+<text x="1712" y="1460" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Что известно</text>
+<text x="1712" y="1492" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">400 000 человек · 5 колец · 300 лет · 500 000 ёмкость · 247 км</text>
+<text x="1712" y="1522" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Снаружи 9 ГПа и 1 100 °C; Кокон; 7 укрытий по 50 000 на 72 часа</text>
+<text x="1712" y="1552" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Нулевой архив и Колыбель сверяются с Архивом и Сердцем; «Тихий сад» работает</text>
+<text x="1712" y="1588" font-size="14" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Открытые вопросы: сценарий «Тишина молчит», состав Резервного совета,</text>
+<text x="1712" y="1615" font-size="14" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">границы полномочий Седьмого ключа и его протокол.</text>
+<text x="60" y="1770" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. Пять колец — внутренние районы Тишины; 5 малых Мез считаются отдельно.</text>
+</svg>

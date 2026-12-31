@@ -1,0 +1,51 @@
+{
+  "name": "deep-axis-reader",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "ОСЬ — читатель корпуса мира: материалы, схемы и концепт-арты",
+  "engines": {
+    "node": ">=26"
+  },
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "pnpm typecheck && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint --type-aware",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:content": "node --test --test-isolation=none \"tests/content/*.test.mjs\"",
+    "test:types": "tsc -p tsconfig.tests.json",
+    "check:content": "node scripts/check-content.mjs",
+    "sync:content": "node scripts/build-content.mjs",
+    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test && pnpm test:content && pnpm check:content && pnpm test:types"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "jsdom": "^31.3.0",
+    "markdown-it": "^14.1.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "prettier": "^3.10.3",
+    "sharp": "^0.34.5",
+    "typescript": "^7.1.2",
+    "vite": "^6.4.6",
+    "vitest": "^5.1.2",
+    "yaml": "^2.8.1"
+  }
+}

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1900" viewBox="0 0 2600 1900" role="img" aria-labelledby="title desc">
+<title id="title">Меза-2 «Сад»: инженерная анатомия</title>
+<desc id="desc">Разрез Сада: пять колец, 12 куполов, девять Лёгких, Водяное сердце, Терраса и Ветвь.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#7e9bb8"/></marker></defs>
+<rect width="2600" height="1900" fill="#081321"/>
+<text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Меза-2 «Сад»: инженерная анатомия</text>
+<text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Разрез · рабочие оценки · не в масштабе</text>
+
+<rect x="80" y="130" width="1560" height="1680" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="112" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Разрез</text>
+<text x="112" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">18,0–22,1 км · 5 колец · 3 100 000 человек</text>
+<line x1="120" y1="244" x2="1590" y2="244" stroke="#6f8aa6" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="120" y="230" font-size="14" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Покров, 0 км</text>
+<line x1="1260" y1="160" x2="1260" y2="300" stroke="#8fb8ff" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="1260" y1="280" x2="1260" y2="305" stroke="#8fb8ff" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1280" y="190" font-size="16" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Игла-2</text>
+<text x="1280" y="216" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">к Венцу</text>
+<rect x="300" y="300" width="1120" height="154" rx="12" fill="#0d1e32" stroke="#a8bdd5"/>
+<text x="322" y="338" font-size="21" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 0 «Росток»</text>
+<text x="322" y="366" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">250_000</text>
+<text x="430" y="366" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="396" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Большой Шлюз · Игла-2 · карантин · вокзал</text>
+<text x="100" y="342" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">18,0–18,7</text>
+<text x="100" y="366" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="454" width="1120" height="242" rx="12" fill="#0d1e32" stroke="#8fe3a6"/>
+<text x="322" y="492" font-size="21" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 1 «Оранжерея»</text>
+<text x="322" y="520" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">700_000</text>
+<text x="430" y="520" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="550" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12 куполов · 7 секторов · вертикальные фермы «Лоза»</text>
+<text x="100" y="496" font-size="15" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">18,7–19,8</text>
+<text x="100" y="520" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="696" width="1120" height="176" rx="12" fill="#0d1e32" stroke="#69c9e8"/>
+<text x="322" y="734" font-size="21" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 2 «Вода»</text>
+<text x="322" y="762" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">450_000</text>
+<text x="430" y="762" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="792" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Водяное сердце» 40 км³ · фильтрация · насосные</text>
+<text x="100" y="738" font-size="15" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">19,8–20,6</text>
+<text x="100" y="762" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="872" width="1120" height="198" rx="12" fill="#0d1e32" stroke="#8fb8ff"/>
+<text x="322" y="910" font-size="21" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 3 «Лёгкие»</text>
+<text x="322" y="938" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">900_000</text>
+<text x="430" y="938" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="968" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">9 «Лёгких» · 36 км² · Клиника · Биоархив</text>
+<text x="100" y="914" font-size="15" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">20,6–21,5</text>
+<text x="100" y="938" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="1070" width="1120" height="132" rx="12" fill="#0d1e32" stroke="#c7a4ff"/>
+<text x="322" y="1108" font-size="21" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 4 «Терраса»</text>
+<text x="322" y="1136" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">800_000</text>
+<text x="430" y="1136" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="1166" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">жильё · световые колодцы · сады</text>
+<text x="100" y="1112" font-size="15" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">21,5–22,1</text>
+<text x="100" y="1136" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="830" y="300" width="60" height="902" rx="4" fill="#6b6f8a" stroke="#d9e8ff"/>
+<text x="910" y="286" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">ствол «Лоза»</text>
+<rect x="400" y="405" width="250" height="30" rx="6" fill="#081321" stroke="#a8bdd5"/>
+<text x="525" y="426" font-size="14" fill="#a8bdd5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Большой Шлюз · 40 с</text>
+<circle cx="360" cy="590" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="360" y="595" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<circle cx="430" cy="590" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="430" y="595" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2</text>
+<circle cx="500" cy="590" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="500" y="595" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">3</text>
+<circle cx="570" cy="590" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="570" y="595" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">4</text>
+<circle cx="640" cy="590" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="640" y="595" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5</text>
+<circle cx="710" cy="590" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="710" y="595" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">6</text>
+<circle cx="360" cy="636" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="360" y="641" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">7</text>
+<circle cx="430" cy="636" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="430" y="641" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">8</text>
+<circle cx="500" cy="636" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="500" y="641" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">9</text>
+<circle cx="570" cy="636" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="570" y="641" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">10</text>
+<circle cx="640" cy="636" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="640" y="641" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">11</text>
+<circle cx="710" cy="636" r="17" fill="#102d21" stroke="#8fe3a6" stroke-width="2"/>
+<text x="710" y="641" font-size="13" fill="#e7eef8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">12</text>
+<text x="740" y="594" font-size="13" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12 куполов</text>
+<text x="740" y="618" font-size="13" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 секторов</text>
+<rect x="400" y="806" width="330" height="42" rx="12" fill="#0d2b3a" stroke="#69c9e8"/>
+<text x="565" y="833" font-size="14" fill="#69c9e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Водяное сердце · 40 км³</text>
+<rect x="360" y="990" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="387" y="1005" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л1</text>
+<rect x="434" y="990" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="461" y="1005" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л2</text>
+<rect x="508" y="990" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="535" y="1005" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л3</text>
+<rect x="360" y="1017" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="387" y="1032" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л4</text>
+<rect x="434" y="1017" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="461" y="1032" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л5</text>
+<rect x="508" y="1017" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="535" y="1032" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л6</text>
+<rect x="360" y="1044" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="387" y="1059" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л7</text>
+<rect x="434" y="1044" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="461" y="1059" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л8</text>
+<rect x="508" y="1044" width="54" height="20" rx="4" fill="#0d2540" stroke="#8fb8ff"/>
+<text x="535" y="1059" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Л9</text>
+<text x="620" y="992" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">9 «Лёгких»</text>
+<text x="620" y="1018" font-size="13" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">3 кластера × 3</text>
+<line x1="1150" y1="1112" x2="1150" y2="1176" stroke="#ffd166" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="1150" y="1100" font-size="13" fill="#ffd166" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">С</text>
+<line x1="1196" y1="1112" x2="1196" y2="1176" stroke="#ffd166" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="1196" y="1100" font-size="13" fill="#ffd166" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">З</text>
+<line x1="1242" y1="1112" x2="1242" y2="1176" stroke="#ffd166" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="1242" y="1100" font-size="13" fill="#ffd166" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Ю</text>
+<line x1="1420" y1="1184" x2="1480" y2="1184" stroke="#c7a4ff" stroke-width="3"/>
+<rect x="1480" y="1150" width="150" height="68" rx="10" fill="#1a1230" stroke="#c7a4ff"/>
+<text x="1496" y="1178" font-size="14" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ВЕТВЬ · 22,0</text>
+<text x="1496" y="1202" font-size="12" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Оранжерея № 0»</text>
+<text x="180" y="286" font-size="14" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">верх 18,0</text>
+<text x="180" y="1228" font-size="14" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">низ 22,1</text>
+<text x="150" y="1280" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">жилы: Кузня, Архив</text>
+<text x="150" y="1310" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">6 малых Мез:</text>
+<text x="150" y="1336" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Пашня · Теплица · Луга</text>
+<text x="150" y="1358" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Урожай · Ландыш · Кладовая</text>
+<text x="112" y="1430" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Рабочие оценки: отметки 18,0–22,1; радиус кольца 1 — 7,2 км; купола — 8,5 км².</text>
+<text x="112" y="1462" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Вода 30 рабочих + 10 аварийных км³; 6 фильтрационных линий; 8 насосных групп.</text>
+<text x="112" y="1494" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Ветвь на 22,0 км в кольца не входит; 6 малых Мез кластера считаются отдельно.</text>
+<rect x="1680" y="130" width="840" height="1680" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="1712" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Инженерные цифры</text>
+<text x="1712" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">канон и рабочие оценки</text>
+<rect x="1712" y="235" width="776" height="166" rx="12" fill="#0d1e32" stroke="#a8bdd5"/>
+<text x="1740" y="275" font-size="18" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦА</text>
+<text x="1740" y="307" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">18,0–22,1 км; 5 колец; 3 100 000 человек. Сверху — Покров, снизу — порода.</text>
+<rect x="1712" y="421" width="776" height="166" rx="12" fill="#0d1e32" stroke="#8fe3a6"/>
+<text x="1740" y="461" font-size="18" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КУПОЛА</text>
+<text x="1740" y="493" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12 куполов; 8,5 км²; 7 секторов. От «Хлеба» до «Опыта».</text>
+<rect x="1712" y="607" width="776" height="166" rx="12" fill="#0d1e32" stroke="#8fb8ff"/>
+<text x="1740" y="647" font-size="18" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ЛЁГКИЕ</text>
+<text x="1740" y="679" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">9 × 4 км² = 36 км². Все в кольце 3; три кластера по три модуля.</text>
+<rect x="1712" y="793" width="776" height="166" rx="12" fill="#0d1e32" stroke="#69c9e8"/>
+<text x="1740" y="833" font-size="18" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ВОДЯНОЕ СЕРДЦЕ</text>
+<text x="1740" y="865" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">40 км³: 30 рабочих и 10 аварийных. Стратегический резерв, а не 4-суточный бак.</text>
+<rect x="1712" y="979" width="776" height="166" rx="12" fill="#0d1e32" stroke="#69c9e8"/>
+<text x="1740" y="1019" font-size="18" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ВОДА</text>
+<text x="1740" y="1051" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">99,995 % замкнута; 4 суток — кольцо; 72 часа — сота.</text>
+<rect x="1712" y="1165" width="776" height="166" rx="12" fill="#0d1e32" stroke="#8fb8ff"/>
+<text x="1740" y="1205" font-size="18" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ВОЗДУХ</text>
+<text x="1740" y="1237" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">100 % замкнут; резерв — плазменные конвертеры и сжатый O₂.</text>
+<rect x="1712" y="1351" width="776" height="166" rx="12" fill="#0d1e32" stroke="#8fe3a6"/>
+<text x="1740" y="1391" font-size="18" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ЕДА</text>
+<text x="1740" y="1423" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">86 % растение/грибы, 10 % белок, 4 % жиры; 3 года сухих; 27,5 млн биосады.</text>
+<rect x="1712" y="1537" width="776" height="166" rx="12" fill="#0d1e32" stroke="#c7a4ff"/>
+<text x="1740" y="1577" font-size="18" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ВЕТВЬ</text>
+<text x="1740" y="1609" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">22,0 км; официально «Оранжерея № 0»; в кольца не входит.</text>
+<text x="1712" y="1745" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Рабочие оценки помечены; канон — материал 10.</text>
+<text x="60" y="1858" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. Разрез не в масштабе; внутренние размеры — рабочие оценки.</text>
+</svg>

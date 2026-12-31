@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1200" viewBox="0 0 2600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Покров — складывание за 13 минут</title>
+  <desc id="desc">Хронология полной складки Покрова: створы, зеркала и иглы, гнёзда и вахты, плиты панциря. Показано время, цена и власть.</desc>
+  <rect width="2600" height="1200" fill="#081321"/>
+  <text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Покров: тринадцать минут</text>
+  <text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">От тревоги до пустой поверхности · полная складка · не путать с «Пологом» Венца (90 секунд)</text>
+
+<rect x="184" y="150" width="336.61538461538464" height="230" rx="14" fill="#0c1d31" stroke="#ff7a7a" opacity="0.97"/>
+<text x="202" y="186" font-size="18" fill="#ff7a7a" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">0–2 мин · створы</text>
+<text x="202" y="226" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Ткач» стопорит иглы.</text>
+<text x="202" y="264" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Порты и устья закрываются.</text>
+<text x="202" y="302" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Венец держит трафик на орбите.</text>
+<rect x="528.6153846153846" y="150" width="508.9230769230769" height="230" rx="14" fill="#0c1d31" stroke="#69c9e8" opacity="0.97"/>
+<text x="546.6153846153846" y="186" font-size="18" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2–5 мин · свет и погода</text>
+<text x="546.6153846153846" y="226" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Зеркальные леса и иглы —</text>
+<text x="546.6153846153846" y="264" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">в панцирь.</text>
+<text x="546.6153846153846" y="302" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Ложные города гаснут.</text>
+<rect x="1045.5384615384614" y="150" width="681.2307692307693" height="230" rx="14" fill="#0c1d31" stroke="#c7a4ff" opacity="0.97"/>
+<text x="1063.5384615384614" y="186" font-size="18" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5–9 мин · гнёзда и вахты</text>
+<text x="1063.5384615384614" y="226" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4_000 гнёзд маскируются.</text>
+<text x="1063.5384615384614" y="264" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Вахты уходят в убежища.</text>
+<text x="1063.5384615384614" y="302" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Служба Покрова подтверждает.</text>
+<rect x="1734.7692307692307" y="150" width="681.2307692307693" height="230" rx="14" fill="#0c1d31" stroke="#9fb3cc" opacity="0.97"/>
+<text x="1752.7692307692307" y="186" font-size="18" fill="#9fb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">9–13 мин · плиты</text>
+<text x="1752.7692307692307" y="226" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Панцирь смыкается.</text>
+<text x="1752.7692307692307" y="264" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Поверхность пуста и тиха.</text>
+<text x="1752.7692307692307" y="302" font-size="14.5" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Остаются «Слух» и якоря.</text>
+<rect x="180" y="430" width="2240" height="50" rx="25" fill="#0e2238" stroke="#3a5978" />
+<rect x="182" y="435" width="340.61538461538464" height="40" rx="20" fill="#ff7a7a" stroke="none" opacity="0.82"/>
+<rect x="526.6153846153846" y="435" width="512.9230769230769" height="40" rx="20" fill="#69c9e8" stroke="none" opacity="0.82"/>
+<rect x="1043.5384615384614" y="435" width="685.2307692307693" height="40" rx="20" fill="#c7a4ff" stroke="none" opacity="0.82"/>
+<rect x="1732.7692307692307" y="435" width="685.2307692307693" height="40" rx="20" fill="#9fb3cc" stroke="none" opacity="0.82"/>
+<line x1="180.0" y1="420" x2="180.0" y2="500" stroke="#dce8f7" stroke-width="2"/>
+<text x="180" y="530" font-size="15" fill="#a8bdd5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">0</text>
+<line x1="524.6" y1="420" x2="524.6" y2="500" stroke="#dce8f7" stroke-width="2"/>
+<text x="524.6153846153846" y="530" font-size="15" fill="#a8bdd5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">2</text>
+<line x1="1041.5" y1="420" x2="1041.5" y2="500" stroke="#dce8f7" stroke-width="2"/>
+<text x="1041.5384615384614" y="530" font-size="15" fill="#a8bdd5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">5</text>
+<line x1="1730.8" y1="420" x2="1730.8" y2="500" stroke="#dce8f7" stroke-width="2"/>
+<text x="1730.7692307692307" y="530" font-size="15" fill="#a8bdd5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">9</text>
+<line x1="2420.0" y1="420" x2="2420.0" y2="500" stroke="#dce8f7" stroke-width="2"/>
+<text x="2420" y="530" font-size="15" fill="#a8bdd5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">13 мин</text>
+<rect x="180" y="600" width="1100" height="300" rx="16" fill="#0a1829" stroke="#2d4863" />
+<text x="210" y="648" font-size="22" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Что остаётся</text>
+<text x="210" y="700" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Слух» — 4_000 станций в коре — продолжает слушать.</text>
+<text x="210" y="746" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Панцирь, якоря, кабели и стволы остаются на месте.</text>
+<text x="210" y="792" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Порт 6 «Тишина» работает в штатном режиме и закрывается при складке как остальные.</text>
+<text x="210" y="838" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Поверхность становится пустой и тихой.</text>
+<rect x="1320" y="600" width="1100" height="300" rx="16" fill="#0a1829" stroke="#2d4863" />
+<text x="1350" y="648" font-size="22" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Цена</text>
+<text x="1350" y="700" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Световые колодцы гаснут; Мезы живут на «ложных небесах» и био-свете.</text>
+<text x="1350" y="746" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Погода перестаёт управляться: над пустой поверхностью — что угодно.</text>
+<text x="1350" y="792" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">72 часа теплового буфера, затем — остановка производства или раскрытие.</text>
+<text x="1350" y="838" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Полная складка — 13 минут; «Полог» Венца — 90 секунд.</text>
+<text x="180" y="985" font-size="22" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Власть</text>
+<text x="330" y="985" font-size="16" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Полная складка — Совет Семи; в непосредственной угрозе «Ткач» исполняет протокол «Панцирь».</text>
+<text x="330" y="1018" font-size="16" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Щит» и Смотритель Покрова могут запросить складку, но не объявить её вдвоём.</text>
+<text x="330" y="1055" font-size="15" fill="#b6cbe1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Локальное закрытие одного порта или поля — дело Смотрителя и автоматики, без Совета.</text>
+<text x="60" y="1160" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. 7 портов, 4_000 гнёзд, 48 атмосферных игл.</text>
+</svg>

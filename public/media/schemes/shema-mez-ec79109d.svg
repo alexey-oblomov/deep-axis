@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2460" height="1500" viewBox="0 0 2460 1500" role="img" aria-labelledby="title desc">
+  <title id="title">ОСЬ — набросок разреза: Мезы, стволы, иглы и биосады</title>
+  <desc id="desc">Семь больших Мез на глубинах, сорок одна малая Меза, семь игл, двенадцать стволов, биосады и семь минимальных копий Вертикалей. Набросок, не канон координат.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1627"/>
+      <stop offset="55%" stop-color="#0d1b2f"/>
+      <stop offset="100%" stop-color="#101b2c"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="2460" height="1500" fill="url(#bg)"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#e7eef8">
+    <text x="60" y="48" font-size="32" font-weight="700" fill="#e7eef8">ОСЬ · разрез по глубине: Мезы, стволы, иглы, биосады</text>
+    <text x="60" y="75" font-size="14" fill="#9eb3cc">Набросок для разговора · не в масштабе · горизонтальные позиции условны · источник: data/mesas.json</text>
+  </g>
+<line x1="80" y1="200" x2="80" y2="1130" stroke="#6d86a4" stroke-width="2"/>
+<text x="60" y="188" font-size="13" fill="#9eb3cc" text-anchor="end">0 км</text>
+<line x1="70" y1="264.8" x2="86" y2="264.8" stroke="#6d86a4" stroke-width="2"/>
+<text x="60" y="268.8" font-size="12" fill="#9eb3cc" text-anchor="end">18 км</text>
+<line x1="70" y1="329.6" x2="86" y2="329.6" stroke="#6d86a4" stroke-width="2"/>
+<text x="60" y="333.6" font-size="12" fill="#9eb3cc" text-anchor="end">36 км</text>
+<line x1="70" y1="394.4" x2="86" y2="394.4" stroke="#6d86a4" stroke-width="2"/>
+<text x="60" y="398.4" font-size="12" fill="#9eb3cc" text-anchor="end">54 км</text>
+<line x1="70" y1="459.2" x2="86" y2="459.2" stroke="#6d86a4" stroke-width="2"/>
+<text x="60" y="463.2" font-size="12" fill="#9eb3cc" text-anchor="end">72 км</text>
+<line x1="70" y1="588.8" x2="86" y2="588.8" stroke="#6d86a4" stroke-width="2"/>
+<text x="60" y="592.8" font-size="12" fill="#9eb3cc" text-anchor="end">108 км</text>
+<line x1="70" y1="869.6" x2="86" y2="869.6" stroke="#6d86a4" stroke-width="2"/>
+<text x="60" y="873.6" font-size="12" fill="#9eb3cc" text-anchor="end">186 км</text>
+<line x1="70" y1="1089.2" x2="86" y2="1089.2" stroke="#6d86a4" stroke-width="2"/>
+<text x="60" y="1093.2" font-size="12" fill="#9eb3cc" text-anchor="end">247 км</text>
+<text x="38" y="690" font-size="13" fill="#9eb3cc" text-anchor="middle" transform="rotate(-90 38 690)">глубина</text>
+<rect x="160" y="100" width="1690" height="50" rx="12" fill="#1b2d45" stroke="#3e5e7f" stroke-width="1.5"/>
+<text x="1005" y="121" font-size="17" font-weight="600" text-anchor="middle" fill="#d9e8f8">Венец · 3 контура</text>
+<text x="1005" y="140" font-size="12" text-anchor="middle" fill="#b6cbe1">36 платформ «Лепесток» · 14 «Теней» · 7 верфей · 7 игл · «Полог» · «Молот»</text>
+<line x1="150" y1="200" x2="1860" y2="200" stroke="#52708f" stroke-width="2"/>
+<text x="170" y="190" font-size="12" fill="#9eb3cc">Покров · 7 портов-горловин · 4 000 гнёзд · зеркальные леса · ложные города · атмосферные иглы · «сложиться» за 13 минут</text>
+<line x1="320" y1="200" x2="320" y2="264.8" stroke="#7fda91" stroke-width="3" opacity="0.8"/>
+<line x1="340" y1="264.8" x2="340" y2="150" stroke="#ffb86b" stroke-width="1.7" stroke-dasharray="6 6" opacity="0.9"/>
+<circle cx="330" cy="264.8" r="37.61899263162139" fill="#0c1c30" stroke="#7fda91" stroke-width="4" filter="url(#glow)"/>
+<text x="330" y="270.8" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="330" y="327.4189926316214" font-size="18" font-weight="700" text-anchor="middle" fill="#e7eef8">Меза-2 «Сад»</text>
+<text x="330" y="346.4189926316214" font-size="13" text-anchor="middle" fill="#b8c9dd">18 км · 3_100_000</text>
+<text x="330" y="363.4189926316214" font-size="12" text-anchor="middle" fill="#7fda91">ствол «Лоза»</text>
+<text x="330" y="382.4189926316214" font-size="12.5" text-anchor="middle" fill="#5be39a">главный Сад</text>
+<circle cx="278" cy="398.4189926316214" r="2.2" fill="#ffb86b"/>
+<circle cx="285" cy="398.4189926316214" r="2.2" fill="#4ade80"/>
+<circle cx="292" cy="398.4189926316214" r="2.2" fill="#6ea8ff"/>
+<circle cx="299" cy="398.4189926316214" r="2.2" fill="#ff7a7a"/>
+<circle cx="306" cy="398.4189926316214" r="2.2" fill="#c084fc"/>
+<circle cx="313" cy="398.4189926316214" r="2.2" fill="#f0d264"/>
+<circle cx="320" cy="398.4189926316214" r="2.2" fill="#d7dce5"/>
+<text x="332" y="402.4189926316214" font-size="11.5" text-anchor="start" fill="#a9bdd6">7 копий</text>
+<rect x="226" y="419.4189926316214" width="208" height="146" rx="10" fill="#0d1d32" stroke="#2a4564" stroke-width="1.2"/>
+<text x="238" y="438.4189926316214" font-size="11" fill="#8fa8c4" letter-spacing="0.4">МАЛЫЕ МЕЗЫ · 6</text>
+<circle cx="241" cy="455.4189926316214" r="3.2" fill="#48c6ef"/>
+<text x="251" y="459.4189926316214" font-size="12.5" fill="#e7eef8">21 Пашня</text>
+<text x="422" y="459.4189926316214" font-size="11.5" fill="#8fa8c4" text-anchor="end">19 км</text>
+<circle cx="241" cy="473.4189926316214" r="3.2" fill="#48c6ef"/>
+<text x="251" y="477.4189926316214" font-size="12.5" fill="#e7eef8">22 Теплица</text>
+<text x="422" y="477.4189926316214" font-size="11.5" fill="#8fa8c4" text-anchor="end">21 км</text>
+<circle cx="241" cy="491.4189926316214" r="3.2" fill="#48c6ef"/>
+<text x="251" y="495.4189926316214" font-size="12.5" fill="#e7eef8">23 Луга</text>
+<text x="422" y="495.4189926316214" font-size="11.5" fill="#8fa8c4" text-anchor="end">23 км</text>
+<circle cx="241" cy="509.41899263162145" r="3.2" fill="#48c6ef"/>
+<text x="251" y="513.4189926316214" font-size="12.5" fill="#e7eef8">24 Урожай</text>
+<text x="422" y="513.4189926316214" font-size="11.5" fill="#8fa8c4" text-anchor="end">25 км</text>
+<circle cx="241" cy="527.4189926316214" r="3.2" fill="#7fda91"/>
+<text x="251" y="531.4189926316214" font-size="12.5" fill="#e7eef8">25 Ландыш</text>
+<text x="422" y="531.4189926316214" font-size="11.5" fill="#8fa8c4" text-anchor="end">27 км</text>
+<circle cx="241" cy="545.4189926316214" r="3.2" fill="#7fda91"/>
+<text x="251" y="549.4189926316214" font-size="12.5" fill="#e7eef8">26 Кладовая</text>
+<text x="422" y="549.4189926316214" font-size="11.5" fill="#8fa8c4" text-anchor="end">29 км</text>
+<line x1="555" y1="200" x2="555" y2="329.6" stroke="#5bd3c5" stroke-width="3" opacity="0.8"/>
+<line x1="575" y1="329.6" x2="575" y2="150" stroke="#ffb86b" stroke-width="1.7" stroke-dasharray="6 6" opacity="0.9"/>
+<circle cx="565" cy="329.6" r="36.9427752761316" fill="#0c1c30" stroke="#5bd3c5" stroke-width="4" filter="url(#glow)"/>
+<text x="565" y="335.6" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="565" y="391.54277527613164" font-size="18" font-weight="700" text-anchor="middle" fill="#e7eef8">Меза-1 «Кузня»</text>
+<text x="565" y="410.54277527613164" font-size="13" text-anchor="middle" fill="#b8c9dd">36 км · 2_900_000</text>
+<text x="565" y="427.54277527613164" font-size="12" text-anchor="middle" fill="#5bd3c5">ствол «Наковальня»</text>
+<text x="565" y="446.54277527613164" font-size="12.5" text-anchor="middle" fill="#37b77d">резервный биосад</text>
+<circle cx="513" cy="462.54277527613164" r="2.2" fill="#ffb86b"/>
+<circle cx="520" cy="462.54277527613164" r="2.2" fill="#4ade80"/>
+<circle cx="527" cy="462.54277527613164" r="2.2" fill="#6ea8ff"/>
+<circle cx="534" cy="462.54277527613164" r="2.2" fill="#ff7a7a"/>
+<circle cx="541" cy="462.54277527613164" r="2.2" fill="#c084fc"/>
+<circle cx="548" cy="462.54277527613164" r="2.2" fill="#f0d264"/>
+<circle cx="555" cy="462.54277527613164" r="2.2" fill="#d7dce5"/>
+<text x="567" y="466.54277527613164" font-size="11.5" text-anchor="start" fill="#a9bdd6">7 копий</text>
+<rect x="461" y="483.54277527613164" width="208" height="182" rx="10" fill="#0d1d32" stroke="#2a4564" stroke-width="1.2"/>
+<text x="473" y="502.54277527613164" font-size="11" fill="#8fa8c4" letter-spacing="0.4">МАЛЫЕ МЕЗЫ · 8</text>
+<circle cx="476" cy="519.5427752761316" r="3.2" fill="#d6a36b"/>
+<text x="486" y="523.5427752761316" font-size="12.5" fill="#e7eef8">13 Гранит</text>
+<text x="657" y="523.5427752761316" font-size="11.5" fill="#8fa8c4" text-anchor="end">30 км</text>
+<circle cx="476" cy="537.5427752761316" r="3.2" fill="#d6a36b"/>
+<text x="486" y="541.5427752761316" font-size="12.5" fill="#e7eef8">14 Базальт</text>
+<text x="657" y="541.5427752761316" font-size="11.5" fill="#8fa8c4" text-anchor="end">34 км</text>
+<circle cx="476" cy="555.5427752761316" r="3.2" fill="#5bd3c5"/>
+<text x="486" y="559.5427752761316" font-size="12.5" fill="#e7eef8">18 Смена</text>
+<text x="657" y="559.5427752761316" font-size="11.5" fill="#8fa8c4" text-anchor="end">36 км</text>
+<circle cx="476" cy="573.5427752761316" r="3.2" fill="#d6a36b"/>
+<text x="486" y="577.5427752761316" font-size="12.5" fill="#e7eef8">15 Магнетит</text>
+<text x="657" y="577.5427752761316" font-size="11.5" fill="#8fa8c4" text-anchor="end">38 км</text>
+<circle cx="476" cy="591.5427752761316" r="3.2" fill="#d6a36b"/>
+<text x="486" y="595.5427752761316" font-size="12.5" fill="#e7eef8">16 Кварцит</text>
+<text x="657" y="595.5427752761316" font-size="11.5" fill="#8fa8c4" text-anchor="end">42 км</text>
+<circle cx="476" cy="609.5427752761316" r="3.2" fill="#5bd3c5"/>
+<text x="486" y="613.5427752761316" font-size="12.5" fill="#e7eef8">19 Пакгауз</text>
+<text x="657" y="613.5427752761316" font-size="11.5" fill="#8fa8c4" text-anchor="end">44 км</text>
+<circle cx="476" cy="627.5427752761316" r="3.2" fill="#d6a36b"/>
+<text x="486" y="631.5427752761316" font-size="12.5" fill="#e7eef8">17 Кремень</text>
+<text x="657" y="631.5427752761316" font-size="11.5" fill="#8fa8c4" text-anchor="end">46 км</text>
+<circle cx="476" cy="645.5427752761316" r="3.2" fill="#5bd3c5"/>
+<text x="486" y="649.5427752761316" font-size="12.5" fill="#e7eef8">20 Стапель</text>
+<text x="657" y="649.5427752761316" font-size="11.5" fill="#8fa8c4" text-anchor="end">50 км</text>
+<line x1="790" y1="200" x2="790" y2="394.4" stroke="#ff927d" stroke-width="3" opacity="0.8"/>
+<line x1="810" y1="394.4" x2="810" y2="150" stroke="#ffb86b" stroke-width="1.7" stroke-dasharray="6 6" opacity="0.9"/>
+<circle cx="800" cy="394.4" r="33.14222501922919" fill="#0c1c30" stroke="#ff927d" stroke-width="4" filter="url(#glow)"/>
+<text x="800" y="400.4" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="800" y="452.54222501922914" font-size="18" font-weight="700" text-anchor="middle" fill="#e7eef8">Меза-4 «Щит»</text>
+<text x="800" y="471.54222501922914" font-size="13" text-anchor="middle" fill="#b8c9dd">54 км · 1_900_000</text>
+<text x="800" y="488.54222501922914" font-size="12" text-anchor="middle" fill="#ff927d">ствол «Бастион»</text>
+<text x="800" y="507.54222501922914" font-size="12.5" text-anchor="middle" fill="#37b77d">резервный биосад</text>
+<circle cx="748" cy="523.5422250192291" r="2.2" fill="#ffb86b"/>
+<circle cx="755" cy="523.5422250192291" r="2.2" fill="#4ade80"/>
+<circle cx="762" cy="523.5422250192291" r="2.2" fill="#6ea8ff"/>
+<circle cx="769" cy="523.5422250192291" r="2.2" fill="#ff7a7a"/>
+<circle cx="776" cy="523.5422250192291" r="2.2" fill="#c084fc"/>
+<circle cx="783" cy="523.5422250192291" r="2.2" fill="#f0d264"/>
+<circle cx="790" cy="523.5422250192291" r="2.2" fill="#d7dce5"/>
+<text x="802" y="527.5422250192291" font-size="11.5" text-anchor="start" fill="#a9bdd6">7 копий</text>
+<rect x="696" y="544.5422250192291" width="208" height="146" rx="10" fill="#0d1d32" stroke="#2a4564" stroke-width="1.2"/>
+<text x="708" y="563.5422250192291" font-size="11" fill="#8fa8c4" letter-spacing="0.4">МАЛЫЕ МЕЗЫ · 6</text>
+<circle cx="711" cy="580.5422250192291" r="3.2" fill="#d6a36b"/>
+<text x="721" y="584.5422250192291" font-size="12.5" fill="#e7eef8">32 Порода</text>
+<text x="892" y="584.5422250192291" font-size="11.5" fill="#8fa8c4" text-anchor="end">52 км</text>
+<circle cx="711" cy="598.5422250192291" r="3.2" fill="#ff7fa9"/>
+<text x="721" y="602.5422250192291" font-size="12.5" fill="#e7eef8">33 Лазарет</text>
+<text x="892" y="602.5422250192291" font-size="11.5" fill="#8fa8c4" text-anchor="end">56 км</text>
+<circle cx="711" cy="616.5422250192291" r="3.2" fill="#ff7fa9"/>
+<text x="721" y="620.5422250192291" font-size="12.5" fill="#e7eef8">34 Живица</text>
+<text x="892" y="620.5422250192291" font-size="11.5" fill="#8fa8c4" text-anchor="end">60 км</text>
+<circle cx="711" cy="634.5422250192291" r="3.2" fill="#ff927d"/>
+<text x="721" y="638.5422250192291" font-size="12.5" fill="#e7eef8">35 Мастерская</text>
+<text x="892" y="638.5422250192291" font-size="11.5" fill="#8fa8c4" text-anchor="end">62 км</text>
+<circle cx="711" cy="652.5422250192291" r="3.2" fill="#ff927d"/>
+<text x="721" y="656.5422250192291" font-size="12.5" fill="#e7eef8">36 Кран</text>
+<text x="892" y="656.5422250192291" font-size="11.5" fill="#8fa8c4" text-anchor="end">66 км</text>
+<circle cx="711" cy="670.5422250192291" r="3.2" fill="#ff927d"/>
+<text x="721" y="674.5422250192291" font-size="12.5" fill="#e7eef8">37 Арсенал</text>
+<text x="892" y="674.5422250192291" font-size="11.5" fill="#8fa8c4" text-anchor="end">70 км</text>
+<line x1="1025" y1="200" x2="1025" y2="459.2" stroke="#6ea8ff" stroke-width="3" opacity="0.8"/>
+<line x1="1045" y1="459.2" x2="1045" y2="150" stroke="#ffb86b" stroke-width="1.7" stroke-dasharray="6 6" opacity="0.9"/>
+<circle cx="1035" cy="459.2" r="41" fill="#0c1c30" stroke="#6ea8ff" stroke-width="4" filter="url(#glow)"/>
+<text x="1035" y="465.2" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">0</text>
+<text x="1035" y="525.2" font-size="18" font-weight="700" text-anchor="middle" fill="#e7eef8">Меза-0 «Сердце»</text>
+<text x="1035" y="544.2" font-size="13" text-anchor="middle" fill="#b8c9dd">72 км · 4_200_000</text>
+<text x="1035" y="561.2" font-size="12" text-anchor="middle" fill="#6ea8ff">ствол «Позвоночник»</text>
+<text x="1035" y="580.2" font-size="12.5" text-anchor="middle" fill="#37b77d">резервный биосад</text>
+<circle cx="983" cy="596.2" r="2.2" fill="#ffb86b"/>
+<circle cx="990" cy="596.2" r="2.2" fill="#4ade80"/>
+<circle cx="997" cy="596.2" r="2.2" fill="#6ea8ff"/>
+<circle cx="1004" cy="596.2" r="2.2" fill="#ff7a7a"/>
+<circle cx="1011" cy="596.2" r="2.2" fill="#c084fc"/>
+<circle cx="1018" cy="596.2" r="2.2" fill="#f0d264"/>
+<circle cx="1025" cy="596.2" r="2.2" fill="#d7dce5"/>
+<text x="1037" y="600.2" font-size="11.5" text-anchor="start" fill="#a9bdd6">7 копий</text>
+<rect x="931" y="617.2" width="208" height="146" rx="10" fill="#0d1d32" stroke="#2a4564" stroke-width="1.2"/>
+<text x="943" y="636.2" font-size="11" fill="#8fa8c4" letter-spacing="0.4">МАЛЫЕ МЕЗЫ · 6</text>
+<circle cx="946" cy="653.2" r="3.2" fill="#6ea8ff"/>
+<text x="956" y="657.2" font-size="12.5" fill="#e7eef8">7 Светоч</text>
+<text x="1127" y="657.2" font-size="11.5" fill="#8fa8c4" text-anchor="end">64 км</text>
+<circle cx="946" cy="671.2" r="3.2" fill="#6ea8ff"/>
+<text x="956" y="675.2" font-size="12.5" fill="#e7eef8">8 Стрежень</text>
+<text x="1127" y="675.2" font-size="11.5" fill="#8fa8c4" text-anchor="end">68 км</text>
+<circle cx="946" cy="689.2" r="3.2" fill="#6ea8ff"/>
+<text x="956" y="693.2" font-size="12.5" fill="#e7eef8">9 Пульс</text>
+<text x="1127" y="693.2" font-size="11.5" fill="#8fa8c4" text-anchor="end">76 км</text>
+<circle cx="946" cy="707.2" r="3.2" fill="#6ea8ff"/>
+<text x="956" y="711.2" font-size="12.5" fill="#e7eef8">10 Запас</text>
+<text x="1127" y="711.2" font-size="11.5" fill="#8fa8c4" text-anchor="end">80 км</text>
+<circle cx="946" cy="725.2" r="3.2" fill="#6ea8ff"/>
+<text x="956" y="729.2" font-size="12.5" fill="#e7eef8">11 Ледник</text>
+<text x="1127" y="729.2" font-size="11.5" fill="#8fa8c4" text-anchor="end">84 км</text>
+<circle cx="946" cy="743.2" r="3.2" fill="#6ea8ff"/>
+<text x="956" y="747.2" font-size="12.5" fill="#e7eef8">12 Верстак</text>
+<text x="1127" y="747.2" font-size="11.5" fill="#8fa8c4" text-anchor="end">88 км</text>
+<line x1="1260" y1="200" x2="1260" y2="588.8" stroke="#b391ff" stroke-width="3" opacity="0.8"/>
+<line x1="1280" y1="588.8" x2="1280" y2="150" stroke="#ffb86b" stroke-width="1.7" stroke-dasharray="6 6" opacity="0.9"/>
+<circle cx="1270" cy="588.8" r="33.97056274847714" fill="#0c1c30" stroke="#b391ff" stroke-width="4" filter="url(#glow)"/>
+<text x="1270" y="594.8" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="1270" y="647.7705627484771" font-size="18" font-weight="700" text-anchor="middle" fill="#e7eef8">Меза-3 «Архив»</text>
+<text x="1270" y="666.7705627484771" font-size="13" text-anchor="middle" fill="#b8c9dd">108 км · 2_100_000</text>
+<text x="1270" y="683.7705627484771" font-size="12" text-anchor="middle" fill="#b391ff">ствол «Кристалл»</text>
+<text x="1270" y="702.7705627484771" font-size="12.5" text-anchor="middle" fill="#37b77d">резервный биосад</text>
+<circle cx="1218" cy="718.7705627484771" r="2.2" fill="#ffb86b"/>
+<circle cx="1225" cy="718.7705627484771" r="2.2" fill="#4ade80"/>
+<circle cx="1232" cy="718.7705627484771" r="2.2" fill="#6ea8ff"/>
+<circle cx="1239" cy="718.7705627484771" r="2.2" fill="#ff7a7a"/>
+<circle cx="1246" cy="718.7705627484771" r="2.2" fill="#c084fc"/>
+<circle cx="1253" cy="718.7705627484771" r="2.2" fill="#f0d264"/>
+<circle cx="1260" cy="718.7705627484771" r="2.2" fill="#d7dce5"/>
+<text x="1272" y="722.7705627484771" font-size="11.5" text-anchor="start" fill="#a9bdd6">7 копий</text>
+<rect x="1166" y="739.7705627484771" width="208" height="128" rx="10" fill="#0d1d32" stroke="#2a4564" stroke-width="1.2"/>
+<text x="1178" y="758.7705627484771" font-size="11" fill="#8fa8c4" letter-spacing="0.4">МАЛЫЕ МЕЗЫ · 5</text>
+<circle cx="1181" cy="775.7705627484771" r="3.2" fill="#b391ff"/>
+<text x="1191" y="779.7705627484771" font-size="12.5" fill="#e7eef8">27 Кафедра</text>
+<text x="1362" y="779.7705627484771" font-size="11.5" fill="#8fa8c4" text-anchor="end">100 км</text>
+<circle cx="1181" cy="793.7705627484771" r="3.2" fill="#b391ff"/>
+<text x="1191" y="797.7705627484771" font-size="12.5" fill="#e7eef8">28 Белый Камень</text>
+<text x="1362" y="797.7705627484771" font-size="11.5" fill="#8fa8c4" text-anchor="end">104 км</text>
+<circle cx="1181" cy="811.7705627484771" r="3.2" fill="#b391ff"/>
+<text x="1191" y="815.7705627484771" font-size="12.5" fill="#e7eef8">29 Фонд</text>
+<text x="1362" y="815.7705627484771" font-size="11.5" fill="#8fa8c4" text-anchor="end">112 км</text>
+<circle cx="1181" cy="829.7705627484771" r="3.2" fill="#c8d16e"/>
+<text x="1191" y="833.7705627484771" font-size="12.5" fill="#e7eef8">30 Око</text>
+<text x="1362" y="833.7705627484771" font-size="11.5" fill="#8fa8c4" text-anchor="end">116 км</text>
+<circle cx="1181" cy="847.7705627484771" r="3.2" fill="#c8d16e"/>
+<text x="1191" y="851.7705627484771" font-size="12.5" fill="#e7eef8">31 Зенит</text>
+<text x="1362" y="851.7705627484771" font-size="11.5" fill="#8fa8c4" text-anchor="end">120 км</text>
+<line x1="1495" y1="200" x2="1495" y2="869.6" stroke="#ffd166" stroke-width="3" opacity="0.8"/>
+<line x1="1515" y1="869.6" x2="1515" y2="150" stroke="#ffb86b" stroke-width="1.7" stroke-dasharray="6 6" opacity="0.9"/>
+<circle cx="1505" cy="869.6" r="28.10984119727062" fill="#0c1c30" stroke="#ffd166" stroke-width="4" filter="url(#glow)"/>
+<text x="1505" y="875.6" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="1505" y="922.7098411972706" font-size="18" font-weight="700" text-anchor="middle" fill="#e7eef8">Меза-5 «Предел»</text>
+<text x="1505" y="941.7098411972706" font-size="13" text-anchor="middle" fill="#b8c9dd">186 км · 900_000</text>
+<text x="1505" y="958.7098411972706" font-size="12" text-anchor="middle" fill="#ffd166">ствол «Остриё»</text>
+<text x="1505" y="977.7098411972706" font-size="12.5" text-anchor="middle" fill="#37b77d">резервный биосад</text>
+<circle cx="1453" cy="993.7098411972706" r="2.2" fill="#ffb86b"/>
+<circle cx="1460" cy="993.7098411972706" r="2.2" fill="#4ade80"/>
+<circle cx="1467" cy="993.7098411972706" r="2.2" fill="#6ea8ff"/>
+<circle cx="1474" cy="993.7098411972706" r="2.2" fill="#ff7a7a"/>
+<circle cx="1481" cy="993.7098411972706" r="2.2" fill="#c084fc"/>
+<circle cx="1488" cy="993.7098411972706" r="2.2" fill="#f0d264"/>
+<circle cx="1495" cy="993.7098411972706" r="2.2" fill="#d7dce5"/>
+<text x="1507" y="997.7098411972706" font-size="11.5" text-anchor="start" fill="#a9bdd6">7 копий</text>
+<rect x="1401" y="1014.7098411972706" width="208" height="128" rx="10" fill="#0d1d32" stroke="#2a4564" stroke-width="1.2"/>
+<text x="1413" y="1033.7098411972706" font-size="11" fill="#8fa8c4" letter-spacing="0.4">МАЛЫЕ МЕЗЫ · 5</text>
+<circle cx="1416" cy="1050.7098411972706" r="3.2" fill="#d6a36b"/>
+<text x="1426" y="1054.7098411972706" font-size="12.5" fill="#e7eef8">38 Сланец</text>
+<text x="1597" y="1054.7098411972706" font-size="11.5" fill="#8fa8c4" text-anchor="end">176 км</text>
+<circle cx="1416" cy="1068.7098411972706" r="3.2" fill="#d6a36b"/>
+<text x="1426" y="1072.7098411972706" font-size="12.5" fill="#e7eef8">39 Турмалин</text>
+<text x="1597" y="1072.7098411972706" font-size="11.5" fill="#8fa8c4" text-anchor="end">182 км</text>
+<circle cx="1416" cy="1086.7098411972706" r="3.2" fill="#ff7fa9"/>
+<text x="1426" y="1090.7098411972706" font-size="12.5" fill="#e7eef8">40 Дыхание</text>
+<text x="1597" y="1090.7098411972706" font-size="11.5" fill="#8fa8c4" text-anchor="end">188 км</text>
+<circle cx="1416" cy="1104.7098411972706" r="3.2" fill="#c8d16e"/>
+<text x="1426" y="1108.7098411972706" font-size="12.5" fill="#e7eef8">41 Горизонт</text>
+<text x="1597" y="1108.7098411972706" font-size="11.5" fill="#8fa8c4" text-anchor="end">192 км</text>
+<circle cx="1416" cy="1122.7098411972706" r="3.2" fill="#ffd166"/>
+<text x="1426" y="1126.7098411972706" font-size="12.5" fill="#e7eef8">42 Просвет</text>
+<text x="1597" y="1126.7098411972706" font-size="11.5" fill="#8fa8c4" text-anchor="end">196 км</text>
+<line x1="1730" y1="200" x2="1730" y2="1089.2" stroke="#d4dce7" stroke-width="3" opacity="0.8"/>
+<line x1="1750" y1="1089.2" x2="1750" y2="150" stroke="#ffb86b" stroke-width="1.7" stroke-dasharray="6 6" opacity="0.9"/>
+<circle cx="1740" cy="1089.2" r="24.40656079818041" fill="#0c1c30" stroke="#d4dce7" stroke-width="4" filter="url(#glow)"/>
+<text x="1740" y="1095.2" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<text x="1740" y="1138.6065607981805" font-size="18" font-weight="700" text-anchor="middle" fill="#e7eef8">Меза-6 «Тишина»</text>
+<text x="1740" y="1157.6065607981805" font-size="13" text-anchor="middle" fill="#b8c9dd">247 км · 400_000</text>
+<text x="1740" y="1174.6065607981805" font-size="12" text-anchor="middle" fill="#d4dce7">ствол «Ноль»</text>
+<text x="1740" y="1193.6065607981805" font-size="12.5" text-anchor="middle" fill="#579c88">«Тихий сад»</text>
+<circle cx="1688" cy="1209.6065607981805" r="2.2" fill="#ffb86b"/>
+<circle cx="1695" cy="1209.6065607981805" r="2.2" fill="#4ade80"/>
+<circle cx="1702" cy="1209.6065607981805" r="2.2" fill="#6ea8ff"/>
+<circle cx="1709" cy="1209.6065607981805" r="2.2" fill="#ff7a7a"/>
+<circle cx="1716" cy="1209.6065607981805" r="2.2" fill="#c084fc"/>
+<circle cx="1723" cy="1209.6065607981805" r="2.2" fill="#f0d264"/>
+<circle cx="1730" cy="1209.6065607981805" r="2.2" fill="#d7dce5"/>
+<text x="1742" y="1213.6065607981805" font-size="11.5" text-anchor="start" fill="#a9bdd6">7 копий</text>
+<rect x="1636" y="1230.6065607981805" width="208" height="128" rx="10" fill="#0d1d32" stroke="#2a4564" stroke-width="1.2"/>
+<text x="1648" y="1249.6065607981805" font-size="11" fill="#8fa8c4" letter-spacing="0.4">МАЛЫЕ МЕЗЫ · 5</text>
+<circle cx="1651" cy="1266.6065607981805" r="3.2" fill="#d6a36b"/>
+<text x="1661" y="1270.6065607981805" font-size="12.5" fill="#e7eef8">43 Гнейс</text>
+<text x="1832" y="1270.6065607981805" font-size="11.5" fill="#8fa8c4" text-anchor="end">226 км</text>
+<circle cx="1651" cy="1284.6065607981805" r="3.2" fill="#d6a36b"/>
+<text x="1661" y="1288.6065607981805" font-size="12.5" fill="#e7eef8">44 Соль</text>
+<text x="1832" y="1288.6065607981805" font-size="11.5" fill="#8fa8c4" text-anchor="end">232 км</text>
+<circle cx="1651" cy="1302.6065607981805" r="3.2" fill="#a7e8ff"/>
+<text x="1661" y="1306.6065607981805" font-size="12.5" fill="#e7eef8">45 Хранилище</text>
+<text x="1832" y="1306.6065607981805" font-size="11.5" fill="#8fa8c4" text-anchor="end">238 км</text>
+<circle cx="1651" cy="1320.6065607981805" r="3.2" fill="#d4dce7"/>
+<text x="1661" y="1324.6065607981805" font-size="12.5" fill="#e7eef8">46 Док</text>
+<text x="1832" y="1324.6065607981805" font-size="11.5" fill="#8fa8c4" text-anchor="end">243 км</text>
+<circle cx="1651" cy="1338.6065607981805" r="3.2" fill="#c8d16e"/>
+<text x="1661" y="1342.6065607981805" font-size="12.5" fill="#e7eef8">47 Даль</text>
+<text x="1832" y="1342.6065607981805" font-size="11.5" fill="#8fa8c4" text-anchor="end">247 км</text>
+<line x1="1880" y1="92" x2="1880" y2="1440" stroke="#28415e" stroke-width="1.5"/>
+<text x="1910" y="120" font-size="21" font-weight="700" fill="#e7eef8">Главные жилы</text>
+<text x="1910" y="143" font-size="13" fill="#9eb3cc">кольцо больших Мез · 7 жил</text>
+<line x1="2160.0" y1="200.0" x2="2277.3" y2="256.5" stroke="#62b6e8" stroke-width="2.2" opacity="0.7"/>
+<line x1="2277.3" y1="256.5" x2="2306.2" y2="383.4" stroke="#62b6e8" stroke-width="2.2" opacity="0.7"/>
+<line x1="2306.2" y1="383.4" x2="2225.1" y2="485.1" stroke="#62b6e8" stroke-width="2.2" opacity="0.7"/>
+<line x1="2225.1" y1="485.1" x2="2094.9" y2="485.1" stroke="#62b6e8" stroke-width="2.2" opacity="0.7"/>
+<line x1="2094.9" y1="485.1" x2="2013.8" y2="383.4" stroke="#62b6e8" stroke-width="2.2" opacity="0.7"/>
+<line x1="2013.8" y1="383.4" x2="2042.7" y2="256.5" stroke="#62b6e8" stroke-width="2.2" opacity="0.7"/>
+<line x1="2042.7" y1="256.5" x2="2160.0" y2="200.0" stroke="#62b6e8" stroke-width="2.2" opacity="0.7"/>
+<circle cx="2160.0" cy="200.0" r="23" fill="#0c1c30" stroke="#6ea8ff" stroke-width="3"/>
+<text x="2160.0" y="205.0" font-size="15" font-weight="700" text-anchor="middle" fill="#e7eef8">0</text>
+<text x="2160.0" y="162.0" font-size="12.5" text-anchor="middle" fill="#dce8f7">0 Сердце</text>
+<circle cx="2277.3" cy="256.5" r="23" fill="#0c1c30" stroke="#5bd3c5" stroke-width="3"/>
+<text x="2277.3" y="261.5" font-size="15" font-weight="700" text-anchor="middle" fill="#e7eef8">1</text>
+<text x="2310.1" y="234.3" font-size="12.5" text-anchor="start" fill="#dce8f7">1 Кузня</text>
+<circle cx="2306.2" cy="383.4" r="23" fill="#0c1c30" stroke="#7fda91" stroke-width="3"/>
+<text x="2306.2" y="388.4" font-size="15" font-weight="700" text-anchor="middle" fill="#e7eef8">2</text>
+<text x="2347.2" y="396.7" font-size="12.5" text-anchor="start" fill="#dce8f7">2 Сад</text>
+<circle cx="2225.1" cy="485.1" r="23" fill="#0c1c30" stroke="#b391ff" stroke-width="3"/>
+<text x="2225.1" y="490.1" font-size="15" font-weight="700" text-anchor="middle" fill="#e7eef8">3</text>
+<text x="2243.3" y="527.0" font-size="12.5" text-anchor="start" fill="#dce8f7">3 Архив</text>
+<circle cx="2094.9" cy="485.1" r="23" fill="#0c1c30" stroke="#ff927d" stroke-width="3"/>
+<text x="2094.9" y="490.1" font-size="15" font-weight="700" text-anchor="middle" fill="#e7eef8">4</text>
+<text x="2076.7" y="527.0" font-size="12.5" text-anchor="end" fill="#dce8f7">4 Щит</text>
+<circle cx="2013.8" cy="383.4" r="23" fill="#0c1c30" stroke="#ffd166" stroke-width="3"/>
+<text x="2013.8" y="388.4" font-size="15" font-weight="700" text-anchor="middle" fill="#e7eef8">5</text>
+<text x="1972.8" y="396.7" font-size="12.5" text-anchor="end" fill="#dce8f7">5 Предел</text>
+<circle cx="2042.7" cy="256.5" r="23" fill="#0c1c30" stroke="#d4dce7" stroke-width="3"/>
+<text x="2042.7" y="261.5" font-size="15" font-weight="700" text-anchor="middle" fill="#e7eef8">6</text>
+<text x="2009.9" y="234.3" font-size="12.5" text-anchor="end" fill="#dce8f7">6 Тишина</text>
+<text x="1910" y="604" font-size="18" font-weight="700" fill="#e7eef8">Стволы · 12</text>
+<circle cx="1920" cy="628" r="4" fill="#7fda91"/>
+<text x="1934" y="632" font-size="12.5" fill="#dce8f7">«Лоза» → Меза-2</text>
+<circle cx="1920" cy="650" r="4" fill="#5bd3c5"/>
+<text x="1934" y="654" font-size="12.5" fill="#dce8f7">«Наковальня» → Меза-1</text>
+<circle cx="1920" cy="672" r="4" fill="#ff927d"/>
+<text x="1934" y="676" font-size="12.5" fill="#dce8f7">«Бастион» → Меза-4</text>
+<circle cx="1920" cy="694" r="4" fill="#6ea8ff"/>
+<text x="1934" y="698" font-size="12.5" fill="#dce8f7">«Позвоночник» → Меза-0</text>
+<circle cx="1920" cy="716" r="4" fill="#b391ff"/>
+<text x="1934" y="720" font-size="12.5" fill="#dce8f7">«Кристалл» → Меза-3</text>
+<circle cx="1920" cy="738" r="4" fill="#ffd166"/>
+<text x="1934" y="742" font-size="12.5" fill="#dce8f7">«Остриё» → Меза-5</text>
+<circle cx="1920" cy="760" r="4" fill="#d4dce7"/>
+<text x="1934" y="764" font-size="12.5" fill="#dce8f7">«Ноль» → Меза-6</text>
+<text x="1910" y="798" font-size="13" fill="#9eb3cc">Кластерные стволы:</text>
+<circle cx="1920" cy="818" r="4" fill="#d6a36b"/>
+<text x="1934" y="822" font-size="12.5" fill="#dce8f7">«Рудный» · рудные малые Мезы</text>
+<circle cx="1920" cy="840" r="4" fill="#48c6ef"/>
+<text x="1934" y="844" font-size="12.5" fill="#dce8f7">«Водный» · аграрные малые Мезы</text>
+<circle cx="1920" cy="862" r="4" fill="#a7e8ff"/>
+<text x="1934" y="866" font-size="12.5" fill="#dce8f7">«Ледовый» · холодный склад в кластере Мезы-6</text>
+<circle cx="1920" cy="884" r="4" fill="#ff7fa9"/>
+<text x="1934" y="888" font-size="12.5" fill="#dce8f7">«Аварийный» · госпитали и аварийный резерв</text>
+<circle cx="1920" cy="906" r="4" fill="#c8d16e"/>
+<text x="1934" y="910" font-size="12.5" fill="#dce8f7">«Дальний» · обсерватории</text>
+<line x1="1914" y1="952" x2="1950" y2="952" stroke="#ffb86b" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="1960" y="956" font-size="12.5" fill="#ffd3a1">иглы · по одной на большую Мезу</text>
+<text x="1910" y="990" font-size="12.5" fill="#9eb3cc">Крупнее круг — больше население.</text>
+<text x="1910" y="1011" font-size="12.5" fill="#9eb3cc">Цвет точки в карточке — ствол малой Мезы.</text>
+<text x="1910" y="1032" font-size="12.5" fill="#9eb3cc">Пять кластерных стволов показаны цветом и легендой,</text>
+<text x="1910" y="1050" font-size="12.5" fill="#9eb3cc">чтобы не смешивать их с семью узловыми линиями.</text>
+<text x="1910" y="1078" font-size="12" fill="#7f98b5">Малые жилы (380) не показаны; их имена не заданы.</text>
+<text x="1910" y="1098" font-size="12" fill="#7f98b5">Это набросок, не визуальный контракт и не канон координат.</text>
+<text x="1910" y="1140" font-size="14" font-weight="700" fill="#e7eef8">7 минимальных копий Вертикалей</text>
+<circle cx="1916" cy="1160" r="3.4" fill="#ffb86b"/>
+<text x="1925" y="1164" font-size="11" fill="#dce8f7">Горн</text>
+<circle cx="1986" cy="1160" r="3.4" fill="#4ade80"/>
+<text x="1995" y="1164" font-size="11" fill="#dce8f7">Исток</text>
+<circle cx="2056" cy="1160" r="3.4" fill="#6ea8ff"/>
+<text x="2065" y="1164" font-size="11" fill="#dce8f7">Нить</text>
+<circle cx="2126" cy="1160" r="3.4" fill="#ff7a7a"/>
+<text x="2135" y="1164" font-size="11" fill="#dce8f7">Щит</text>
+<circle cx="2196" cy="1160" r="3.4" fill="#c084fc"/>
+<text x="2205" y="1164" font-size="11" fill="#dce8f7">Предел</text>
+<circle cx="2266" cy="1160" r="3.4" fill="#f0d264"/>
+<text x="2275" y="1164" font-size="11" fill="#dce8f7">Память</text>
+<circle cx="2336" cy="1160" r="3.4" fill="#d7dce5"/>
+<text x="2345" y="1164" font-size="11" fill="#dce8f7">Ключ</text>
+<text x="1910" y="1198" font-size="12.5" fill="#9eb3cc">Биосады: главный Сад (2); резервные — 0,1,3,4,5;</text>
+<text x="1910" y="1216" font-size="12.5" fill="#9eb3cc">«Тихий сад» (6).</text>
+<text x="1910" y="1244" font-size="12" fill="#7f98b5">Биосад — модуль в большой Мезе, не новая Меза.</text>
+</svg>

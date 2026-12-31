@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800" role="img" aria-labelledby="title desc">
+<title id="title">Сердце: потоки, резервы и автономия</title>
+<desc id="desc">Инженерная схема Сердца: энергия и тепло, вода и воздух, питание и биосад, координация и автономия.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#7e9bb8"/></marker></defs>
+<rect width="2600" height="1800" fill="#081321"/>
+<text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · «Сердце»: потоки, резервы и автономия</text>
+<text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Инженерная схема · рабочие оценки · не в масштабе</text>
+
+<rect x="80" y="130" width="1200" height="700" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="112" y="178" font-size="25" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ЭНЕРГИЯ И ТЕПЛО</text>
+<text x="112" y="206" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Корни → «Горн» → кольца; 600 000 человек в «Горне»</text>
+<rect x="120" y="260" width="250" height="85" rx="12" fill="#1e2a3a" stroke="#ffb86b"/>
+<text x="138" y="292" font-size="17" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОРНИ</text>
+<text x="138" y="318" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">тепло и энергия</text>
+<line x1="372" y1="302" x2="420" y2="302" stroke="#ffb86b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="420" y="260" width="280" height="85" rx="12" fill="#1e2a3a" stroke="#ffb86b"/>
+<text x="438" y="292" font-size="17" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">«ГОРН»</text>
+<text x="438" y="318" font-size="12" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">подстанции · насосы · тепло</text>
+<line x1="702" y1="302" x2="750" y2="302" stroke="#ffb86b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="750" y="260" width="240" height="85" rx="12" fill="#1e2a3a" stroke="#ffb86b"/>
+<text x="768" y="292" font-size="17" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦА</text>
+<text x="768" y="318" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0–6</text>
+<rect x="420" y="420" width="280" height="85" rx="12" fill="#1e2a3a" stroke="#ffb86b"/>
+<text x="438" y="452" font-size="17" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ТЕПЛООБМЕН</text>
+<text x="438" y="478" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">избыток тепла</text>
+<rect x="750" y="420" width="240" height="85" rx="12" fill="#1e2a3a" stroke="#ffb86b"/>
+<text x="768" y="452" font-size="16" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЛЕГИЯ ИКС</text>
+<text x="768" y="478" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">40 мастеров · вето 40 дней</text>
+<text x="120" y="580" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Полный уровень города — 5 лет; дальше суженый режим.</text>
+<text x="120" y="610" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Горн» — не Кузня: он держит город, а не плавильные кольца.</text>
+<text x="120" y="640" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Кольцо может жить 30 суток; сота — 72 часа; ячейка — 24 часа.</text>
+<text x="120" y="680" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">При потере энерговвода кольца переходят на резервные режимы.</text>
+<rect x="1320" y="130" width="1200" height="700" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="1352" y="178" font-size="25" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ВОДА И ВОЗДУХ</text>
+<text x="1352" y="206" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Сад — основной источник; резервный биосад — буфер</text>
+<rect x="1360" y="260" width="260" height="85" rx="12" fill="#0d2b3a" stroke="#69c9e8"/>
+<text x="1378" y="292" font-size="17" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">САД</text>
+<text x="1378" y="318" font-size="12" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">вода · воздух · питание</text>
+<line x1="1622" y1="302" x2="1670" y2="302" stroke="#69c9e8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1670" y="260" width="300" height="85" rx="12" fill="#0d2b3a" stroke="#69c9e8"/>
+<text x="1688" y="292" font-size="17" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦА</text>
+<text x="1688" y="318" font-size="12" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4 200 000 человек</text>
+<rect x="1360" y="420" width="310" height="85" rx="12" fill="#102d21" stroke="#8fe3a6"/>
+<text x="1378" y="452" font-size="16" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">РЕЗЕРВНЫЙ БИОСАД</text>
+<text x="1378" y="478" font-size="12" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">свой воздух · вода · энергия</text>
+<rect x="1710" y="420" width="330" height="85" rx="12" fill="#0d2b3a" stroke="#69c9e8"/>
+<text x="1728" y="452" font-size="17" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5,5 МЛН</text>
+<text x="1728" y="478" font-size="12" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">аварийная ёмкость биосада</text>
+<text x="1360" y="580" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Кольцо — 30 суток автономии; сота — 72 часа; ячейка — 24 часа.</text>
+<text x="1360" y="610" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Биосад «Лёгких» — буфер, а не постоянная замена Саду.</text>
+<text x="1360" y="640" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Полный уровень 4,2 млн на одном биосаде не держится навсегда.</text>
+<text x="1360" y="680" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Вода и воздух идут по кольцам и сотам, а не через одну точку.</text>
+<rect x="80" y="870" width="1200" height="620" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="112" y="918" font-size="25" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ПИТАНИЕ И БИОСАД</text>
+<text x="112" y="946" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Сад → город; резервный биосад — переходный запас</text>
+<rect x="120" y="990" width="300" height="85" rx="12" fill="#102d21" stroke="#8fe3a6"/>
+<text x="138" y="1022" font-size="17" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">САД</text>
+<text x="138" y="1048" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">еда · вода · воздух</text>
+<line x1="422" y1="1032" x2="470" y2="1032" stroke="#8fe3a6" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="470" y="990" width="300" height="85" rx="12" fill="#102d21" stroke="#8fe3a6"/>
+<text x="488" y="1022" font-size="17" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">СЕРДЦЕ</text>
+<text x="488" y="1048" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4,2 млн человек</text>
+<rect x="120" y="1120" width="300" height="85" rx="12" fill="#102d21" stroke="#8fe3a6"/>
+<text x="138" y="1152" font-size="17" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5 ЛЕТ</text>
+<text x="138" y="1178" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">полного уровня</text>
+<rect x="470" y="1120" width="380" height="85" rx="12" fill="#102d21" stroke="#8fe3a6"/>
+<text x="488" y="1152" font-size="16" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">РЕЗЕРВНЫЙ БИОСАД</text>
+<text x="488" y="1178" font-size="12" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">5,5 млн · копия семенного и генного ядра</text>
+<text x="120" y="1270" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Пять резервных биосадов узла: 0, 1, 3, 4 и 5; «Сердце» — один из них.</text>
+<text x="120" y="1300" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">После пяти лет — суженый режим неопределённой длительности.</text>
+<text x="120" y="1330" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Стальные запасы и копии не заменяют производство Сада.</text>
+<rect x="1320" y="870" width="1200" height="620" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="1352" y="918" font-size="25" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КООРДИНАЦИЯ И АВТОНОМИЯ</text>
+<text x="1352" y="946" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">нет единого выключателя города</text>
+<rect x="1360" y="990" width="300" height="85" rx="12" fill="#171a30" stroke="#c7a4ff"/>
+<text x="1378" y="1022" font-size="17" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ПАМЯТЬ</text>
+<text x="1378" y="1048" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Архив Сердца · данные</text>
+<rect x="1740" y="990" width="300" height="85" rx="12" fill="#171a30" stroke="#ff9b6b"/>
+<text x="1758" y="1022" font-size="17" fill="#ff9b6b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КЛЮЧИ</text>
+<text x="1758" y="1048" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">допуски · двери · контуры</text>
+<rect x="1360" y="1120" width="300" height="85" rx="12" fill="#171a30" stroke="#ffd166"/>
+<text x="1378" y="1152" font-size="15" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">РЕЗЕРВНЫЕ ПОСТЫ</text>
+<text x="1378" y="1178" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">капитан · Палата · связь</text>
+<rect x="1740" y="1120" width="300" height="85" rx="12" fill="#171a30" stroke="#ffb86b"/>
+<text x="1758" y="1152" font-size="17" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ПРОБКА 75</text>
+<text x="1758" y="1178" font-size="13" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">90 с · 0–3 / 4–6</text>
+<text x="1360" y="1270" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Большой Шлюз — 40 с; секция «Позвоночника» — 90 с.</text>
+<text x="1360" y="1300" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Кольцо — 30 суток; сота — 72 часа; ячейка — 24 часа.</text>
+<text x="1360" y="1330" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Город можно разрезать, но нельзя оставить без решения.</text>
+<rect x="80" y="1540" width="2440" height="180" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="112" y="1580" font-size="22" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Главные цифры</text>
+<text x="112" y="1620" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4 200 000 человек · 7 колец · 72,0–78,6 км · «Очаг» 1,3 млн.</text>
+<text x="112" y="1652" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Кольцо 30 суток · сота 72 часа · ячейка 24 часа.</text>
+<text x="112" y="1684" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Резервный биосад 5,5 млн · полный уровень 5 лет.</text>
+<text x="1320" y="1620" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Большой Шлюз 100 м · тамбур 4 000 · 40 с.</text>
+<text x="1320" y="1652" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Позвоночник: секции 25 км · пробка 90 с.</text>
+<text x="1320" y="1684" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Три внешние системы: Игла-0, жилы, Позвоночник.</text>
+<text x="60" y="1768" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. Рабочие оценки: 72,0–78,6 и привязка секции 75.</text>
+</svg>

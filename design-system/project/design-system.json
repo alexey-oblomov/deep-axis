@@ -1,0 +1,19 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": { "v": 1, "at": "2026-12-31T11:00:00Z" },
+  "title": "ОСЬ — Глубинный журнал",
+  "namespace": "Os",
+  "libraries": [],
+  "sections": {},
+  "groups": [],
+  "assetGroups": {},
+  "blobs": {},
+  "docs": { "readme": "project/README.md", "sections": [] },
+  "lastChange": {
+    "by": "Агент",
+    "at": "2026-12-31T11:00:00Z",
+    "via": "DeepSeek Harness",
+    "note": "первый срез: дизайн-система 1.1, токены, типографика, brand book, превью"
+  }
+}

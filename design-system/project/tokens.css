@@ -1,0 +1,197 @@
+/* ОСЬ — Глубинный журнал. Версия 1.1.
+   Это витрина и переносимый артефакт; приложение читает src/index.css.
+   Значения совпадают с рабочими токенами и проверяются tests/app/css.test.ts. */
+:root,
+[data-theme='dark'] {
+  --ink-0: #07090c;
+  --ink-1: #0b1014;
+  --ink-2: #0f161b;
+  --ink-3: #151f26;
+
+  --line: rgba(168, 184, 178, 0.14);
+  --line-strong: rgba(168, 184, 178, 0.28);
+  --text: #e7ebe6;
+  --text-soft: #c3cbc4;
+  --muted: #94a19b;
+  --faint: #7e8c86;
+
+  --gold: #d6a55c;
+  --gold-deep: #b78847;
+  --gold-soft: rgba(214, 165, 92, 0.13);
+
+  --ok: #64b89d;
+  --warn: #d18e4f;
+  --alert: #cc7072;
+  --ok-text: #8edcc5;
+  --warn-text: #edbd86;
+  --alert-text: #f0a5a6;
+  --ok-bg: rgba(100, 184, 157, 0.12);
+  --warn-bg: rgba(209, 142, 79, 0.12);
+  --alert-bg: rgba(204, 112, 114, 0.14);
+
+  --shadow: 0 30px 70px -40px rgba(0, 0, 0, 0.9);
+  --shadow-overlay: 0 22px 48px -18px rgba(0, 0, 0, 0.85);
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+
+  --text-meta: 11px;
+  --text-small: 13px;
+  --text-body: 15px;
+  --text-title: 18px;
+  --text-display: 24px;
+  --text-hero: clamp(56px, 9vw, 96px);
+
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-mono: 'Cascadia Mono', 'Cascadia Code', Consolas, ui-monospace, monospace;
+}
+
+.hero {
+  font-family: var(--font-serif);
+  font-size: var(--text-hero);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+.display {
+  font-family: var(--font-serif);
+  font-size: var(--text-display);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.title {
+  font-family: var(--font-sans);
+  font-size: var(--text-title);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+.small {
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.label {
+  font-family: var(--font-sans);
+  font-size: var(--text-meta);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* Мини-набор состояний для превью и переноса. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 8px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--text-soft);
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.button--primary {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--ink-0);
+}
+
+.button--ghost {
+  background: var(--ink-1);
+}
+
+.chip {
+  display: inline-flex;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--ink-1);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: var(--text-meta);
+  line-height: 1.35;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+}
+
+.status::before {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  content: '';
+}
+
+.status--ok {
+  color: var(--ok);
+}
+
+.status--warn {
+  color: var(--warn);
+}
+
+.status--alert {
+  color: var(--alert);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

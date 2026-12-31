@@ -1,0 +1,10 @@
+nodeLinker: hoisted
+
+# Не переустанавливать зависимости молча: при расхождении `node_modules`
+# с lock-файлом скрипт падает, а установка — отдельный шаг.
+verifyDepsBeforeRun: error
+
+# Vite и конвертация иллюстраций в WebP требуют своих установочных скриптов.
+allowBuilds:
+  esbuild: true
+  sharp: true

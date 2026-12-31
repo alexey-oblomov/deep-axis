@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800" role="img" aria-labelledby="title desc">
+<title id="title">Кольцо 1 «Оранжерея»: 12 куполов и семь секторов</title>
+<desc id="desc">План кольца 1 Сада: семь секторов, двенадцать куполов, водяные каналы, воздушные коллекторы, рельс и Лоза.</desc>
+<rect width="2600" height="1800" fill="#081321"/>
+<text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · «Сад»: кольцо 1 «Оранжерея»</text>
+<text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">План куполов · рабочие оценки · не в масштабе</text>
+
+<rect x="80" y="130" width="1560" height="1600" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="112" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">План кольца 1</text>
+<text x="112" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 секторов · 12 куполов · 8,5 км² · 700 000 человек</text>
+<path d="M 800 950 L 800.0 450.0 A 500 500 0 0 1 1190.9 638.3 Z" fill="#263a2a" opacity="0.8"/>
+<path d="M 800 950 L 1190.9 638.3 A 500 500 0 0 1 1287.5 1061.3 Z" fill="#1d3326" opacity="0.8"/>
+<path d="M 800 950 L 1287.5 1061.3 A 500 500 0 0 1 1016.9 1400.5 Z" fill="#24352a" opacity="0.8"/>
+<path d="M 800 950 L 1016.9 1400.5 A 500 500 0 0 1 583.1 1400.5 Z" fill="#233328" opacity="0.8"/>
+<path d="M 800 950 L 583.1 1400.5 A 500 500 0 0 1 312.5 1061.3 Z" fill="#203427" opacity="0.8"/>
+<path d="M 800 950 L 312.5 1061.3 A 500 500 0 0 1 409.1 638.3 Z" fill="#1c3027" opacity="0.8"/>
+<path d="M 800 950 L 409.1 638.3 A 500 500 0 0 1 800.0 450.0 Z" fill="#2a3428" opacity="0.8"/>
+<circle cx="800" cy="950" r="500" fill="none" stroke="#8fb8ff" stroke-width="2"/>
+<circle cx="800" cy="950" r="525" fill="none" stroke="#69c9e8" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="800" cy="950" r="557" fill="none" stroke="#a8bdd5" stroke-width="2" stroke-dasharray="3 8"/>
+<line x1="800" y1="815" x2="800" y2="450" stroke="#7e9bb8" stroke-width="2"/>
+<line x1="803.2460750819204" y1="795.033994061399" x2="810.1570736434281" y2="465.1063685146999" stroke="#69c9e8" stroke-width="1.5" stroke-dasharray="3 7"/>
+<line x1="905.5472921064062" y1="865.8289293818538" x2="1190.9158966903933" y2="638.2552940068658" stroke="#7e9bb8" stroke-width="2"/>
+<line x1="923.1812437801239" y1="855.9182207822275" x2="1185.4380853765167" y2="655.615077931486" stroke="#69c9e8" stroke-width="1.5" stroke-dasharray="3 7"/>
+<line x1="931.6152906146208" y1="980.0402276361036" x2="1287.46403931341" y2="1061.2601023559396" stroke="#7e9bb8" stroke-width="2"/>
+<line x1="950.3583931304537" y1="987.6477571075347" x2="1270.4762623759357" y2="1067.801046433254" stroke="#69c9e8" stroke-width="1.5" stroke-dasharray="3 7"/>
+<line x1="858.5743351074098" y1="1071.6307825623303" x2="1016.9419818792953" y2="1400.4843798604825" stroke="#7e9bb8" stroke-width="2"/>
+<line x1="864.3126526639586" y1="1091.0279500926147" x2="1001.2363647872254" y2="1391.281005128504" stroke="#69c9e8" stroke-width="1.5" stroke-dasharray="3 7"/>
+<line x1="741.4256648925902" y1="1071.6307825623303" x2="583.0580181207048" y2="1400.4843798604825" stroke="#7e9bb8" stroke-width="2"/>
+<line x1="729.8381228550036" y1="1088.2111102462115" x2="580.4612231269468" y2="1382.467022383307" stroke="#69c9e8" stroke-width="1.5" stroke-dasharray="3 7"/>
+<line x1="668.3847093853792" y1="980.0402276361037" x2="312.53596068658993" y2="1061.2601023559396" stroke="#7e9bb8" stroke-width="2"/>
+<line x1="648.1969722860682" y1="981.3183776221449" x2="325.00342941124575" y2="1047.9962138499372" stroke="#69c9e8" stroke-width="1.5" stroke-dasharray="3 7"/>
+<line x1="694.4527078935937" y1="865.8289293818539" x2="409.08410330960646" y2="638.255294006866" stroke="#7e9bb8" stroke-width="2"/>
+<line x1="680.8665431080557" y1="850.8424513767346" x2="427.22757037036774" y2="639.7328317272018" stroke="#69c9e8" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="1064.66921789274" y="405.4090565702113" font-size="15" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1 Зерно</text>
+<text x="1394.706009508972" y="819.2621561468047" font-size="15" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2 Белок</text>
+<text x="1276.9173939622801" y="1335.3285413116237" font-size="15" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">3 Зелень</text>
+<text x="800.0000000000001" y="1565" font-size="15" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">4 Плоды</text>
+<text x="323.08260603772" y="1335.3285413116237" font-size="15" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5 Луг и лес</text>
+<text x="205.2939904910279" y="819.2621561468048" font-size="15" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">6 Влага и семя</text>
+<text x="535.3307821072599" y="405.4090565702113" font-size="15" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">7 Лекарь и опыт</text>
+<circle cx="946.9" cy="648.9" r="68" fill="#0d1e32" stroke="#8fe3a6" stroke-width="3"/>
+<text x="946.8543341743409" y="644.903994489779" font-size="18" fill="#8fe3a6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<text x="946.8543341743409" y="666.903994489779" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Хлеб</text>
+<circle cx="1069.6" cy="818.5" r="68" fill="#0d1e32" stroke="#69c9e8" stroke-width="3"/>
+<text x="1069.6382138897502" y="814.4886559632768" font-size="18" fill="#69c9e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2</text>
+<text x="1069.6382138897502" y="836.4886559632768" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Водоросли</text>
+<circle cx="1224.9" cy="942.6" r="68" fill="#0d1e32" stroke="#c7a4ff" stroke-width="3"/>
+<text x="1224.9352704414664" y="938.5827272641545" font-size="18" fill="#c7a4ff" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">3</text>
+<text x="1224.9352704414664" y="960.5827272641545" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Грибы</text>
+<circle cx="1069.6" cy="1081.5" r="68" fill="#0d1e32" stroke="#8fe3a6" stroke-width="3"/>
+<text x="1069.6382138897502" y="1077.5113440367231" font-size="18" fill="#8fe3a6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">4</text>
+<text x="1069.6382138897502" y="1099.5113440367231" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Огород</text>
+<circle cx="1078.8" cy="1270.8" r="68" fill="#0d1e32" stroke="#a7d96a" stroke-width="3"/>
+<text x="1078.8250873209656" y="1266.7515715946781" font-size="18" fill="#a7d96a" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">6</text>
+<text x="1078.8250873209656" y="1288.7515715946781" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Травы</text>
+<circle cx="800.0" cy="1300.0" r="68" fill="#0d1e32" stroke="#ffd166" stroke-width="3"/>
+<text x="800" y="1296" font-size="18" fill="#ffd166" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5</text>
+<text x="800" y="1318" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Плоды</text>
+<circle cx="607.2" cy="1179.8" r="68" fill="#0d1e32" stroke="#a7d96a" stroke-width="3"/>
+<text x="607.1637170940382" y="1175.8133329356933" font-size="18" fill="#a7d96a" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">7</text>
+<text x="607.1637170940382" y="1197.8133329356933" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Луг</text>
+<circle cx="424.7" cy="1149.5" r="68" fill="#0d1e32" stroke="#8fe3a6" stroke-width="3"/>
+<text x="424.74727303495604" y="1145.5254141840037" font-size="18" fill="#8fe3a6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">8</text>
+<text x="424.74727303495604" y="1167.5254141840037" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Лес</text>
+<circle cx="500.2" cy="939.5" r="68" fill="#0d1e32" stroke="#69c9e8" stroke-width="3"/>
+<text x="500.1827518942713" y="935.5301509892496" font-size="18" fill="#69c9e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">9</text>
+<text x="500.1827518942713" y="957.5301509892496" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Топь</text>
+<circle cx="411.7" cy="777.1" r="68" fill="#0d1e32" stroke="#c7a4ff" stroke-width="3"/>
+<text x="411.7431805018947" y="773.1369266927848" font-size="18" fill="#c7a4ff" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">10</text>
+<text x="411.7431805018947" y="795.1369266927848" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Семя</text>
+<circle cx="623.7" cy="707.3" r="68" fill="#0d1e32" stroke="#ffb86b" stroke-width="3"/>
+<text x="623.664424312258" y="703.2949016875158" font-size="18" fill="#ffb86b" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">11</text>
+<text x="623.664424312258" y="725.2949016875158" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Лекарь</text>
+<circle cx="697.2" cy="537.6" r="68" fill="#0d1e32" stroke="#ff6f61" stroke-width="3"/>
+<text x="697.1831943701411" y="533.6243163327015" font-size="18" fill="#ff6f61" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">12</text>
+<text x="697.1831943701411" y="555.6243163327015" font-size="11" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Опыт</text>
+<circle cx="800" cy="950" r="88" fill="#0d1e32" stroke="#ffd166" stroke-width="3"/>
+<text x="800" y="942" font-size="17" fill="#ffd166" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ЛОЗА</text>
+<text x="800" y="965" font-size="12" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">ствол</text>
+<rect x="670" y="1610" width="260" height="36" rx="8" fill="#0a1829" stroke="#a8bdd5"/>
+<text x="800" y="1634" font-size="14" fill="#c7d7e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">рельс · станция «Оранжерея»</text>
+<rect x="1680" y="130" width="840" height="1600" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="1712" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Сектора и купола</text>
+<text x="1712" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">кольцо 1 · «Оранжерея»</text>
+<text x="1712" y="252" font-size="18" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">СЕКТОРА</text>
+<rect x="1712" y="260" width="776" height="30" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1730" y="282" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">1 Зерно</text>
+<text x="2220" y="282" font-size="14" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<rect x="1712" y="294" width="776" height="30" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1730" y="316" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">2 Белок</text>
+<text x="2220" y="316" font-size="14" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2, 3</text>
+<rect x="1712" y="328" width="776" height="30" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1730" y="350" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">3 Зелень</text>
+<text x="2220" y="350" font-size="14" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">4, 6</text>
+<rect x="1712" y="362" width="776" height="30" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1730" y="384" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4 Плоды</text>
+<text x="2220" y="384" font-size="14" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5</text>
+<rect x="1712" y="396" width="776" height="30" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1730" y="418" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">5 Луг и лес</text>
+<text x="2220" y="418" font-size="14" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">7, 8</text>
+<rect x="1712" y="430" width="776" height="30" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1730" y="452" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">6 Влага и семя</text>
+<text x="2220" y="452" font-size="14" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">9, 10</text>
+<rect x="1712" y="464" width="776" height="30" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1730" y="486" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 Лекарь и опыт</text>
+<text x="2220" y="486" font-size="14" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">11, 12</text>
+<text x="1712" y="558" font-size="18" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КУПОЛА</text>
+<rect x="1712" y="567" width="776" height="34" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1732" y="592" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">01</text>
+<text x="1790" y="592" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Хлеб</text>
+<text x="2340" y="592" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">1,0</text>
+<text x="2490" y="592" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="605" width="776" height="34" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1732" y="630" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">02</text>
+<text x="1790" y="630" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Водоросли</text>
+<text x="2340" y="630" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,6</text>
+<text x="2490" y="630" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="643" width="776" height="34" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1732" y="668" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">03</text>
+<text x="1790" y="668" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Грибы</text>
+<text x="2340" y="668" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,7</text>
+<text x="2490" y="668" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="681" width="776" height="34" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1732" y="706" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">04</text>
+<text x="1790" y="706" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Огород</text>
+<text x="2340" y="706" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,8</text>
+<text x="2490" y="706" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="719" width="776" height="34" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1732" y="744" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">05</text>
+<text x="1790" y="744" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Плоды</text>
+<text x="2340" y="744" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,9</text>
+<text x="2490" y="744" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="757" width="776" height="34" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1732" y="782" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">06</text>
+<text x="1790" y="782" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Травы</text>
+<text x="2340" y="782" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,5</text>
+<text x="2490" y="782" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="795" width="776" height="34" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1732" y="820" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">07</text>
+<text x="1790" y="820" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Луг</text>
+<text x="2340" y="820" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,6</text>
+<text x="2490" y="820" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="833" width="776" height="34" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1732" y="858" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">08</text>
+<text x="1790" y="858" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Лес</text>
+<text x="2340" y="858" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">1,2</text>
+<text x="2490" y="858" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="871" width="776" height="34" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1732" y="896" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">09</text>
+<text x="1790" y="896" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Топь</text>
+<text x="2340" y="896" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,7</text>
+<text x="2490" y="896" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="909" width="776" height="34" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1732" y="934" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">10</text>
+<text x="1790" y="934" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Семя</text>
+<text x="2340" y="934" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,5</text>
+<text x="2490" y="934" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="947" width="776" height="34" rx="6" fill="#0d1e32" stroke="none"/>
+<text x="1732" y="972" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">11</text>
+<text x="1790" y="972" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Лекарь</text>
+<text x="2340" y="972" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,4</text>
+<text x="2490" y="972" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<rect x="1712" y="985" width="776" height="34" rx="6" fill="#0b1a2c" stroke="none"/>
+<text x="1732" y="1010" font-size="14" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">12</text>
+<text x="1790" y="1010" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Опыт</text>
+<text x="2340" y="1010" font-size="14" fill="#9eb3cc" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">0,6</text>
+<text x="2490" y="1010" font-size="12" fill="#6f8aa6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">км²</text>
+<text x="1712" y="1085" font-size="16" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Итого 12 куполов · 8,5 км²</text>
+<text x="1712" y="1120" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Центральный ствол «Лоза»; вокруг него — семь секторов.</text>
+<text x="1712" y="1150" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Вода: внешний кольцевой канал; воздух: радиальные коллекторы.</text>
+<text x="1712" y="1180" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Карантин: купол 12 «Опыт» — отдельный тамбур.</text>
+<text x="1712" y="1235" font-size="18" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Рабочие оценки</text>
+<text x="1712" y="1268" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Площади куполов, радиус 7,2 км и семь секторов — рабочие оценки.</text>
+<text x="1712" y="1298" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">План не заменяет схему колец и не является каноном координат.</text>
+<text x="1712" y="1380" font-size="18" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОБОЗНАЧЕНИЯ</text>
+<line x1="1712" y1="1420" x2="1790" y2="1420" stroke="#69c9e8" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="1810" y="1426" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">водяной канал</text>
+<line x1="1712" y1="1460" x2="1790" y2="1460" stroke="#69c9e8" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="1810" y="1466" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">воздушный коллектор</text>
+<line x1="1712" y1="1500" x2="1790" y2="1500" stroke="#a8bdd5" stroke-width="2" stroke-dasharray="3 8"/>
+<text x="1810" y="1506" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">рельс</text>
+<text x="1712" y="1548" font-size="14" fill="#ff6f61" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12 — «Опыт», карантин</text>
+<text x="1712" y="1588" font-size="14" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Все размеры — рабочие оценки.</text>
+<text x="60" y="1768" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. Внутренние размеры — рабочие оценки; не в масштабе.</text>
+</svg>

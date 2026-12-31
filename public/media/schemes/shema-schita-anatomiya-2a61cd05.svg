@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1900" viewBox="0 0 2600 1900" role="img" aria-labelledby="title desc">
+<title id="title">Меза-4 «Щит»: инженерная анатомия</title>
+<desc id="desc">Разрез Мезы с кольцами, стволом, населением и инженерными цифрами.</desc>
+<rect width="2600" height="1900" fill="#081321"/>
+<text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Меза-4 «Щит»: инженерная анатомия</text>
+<text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Разрез · рабочие оценки · не в масштабе</text>
+
+<rect x="80" y="130" width="1560" height="1680" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="112" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Разрез</text>
+<text x="112" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">54,0–59,8 км · 6 колец · 1 900 000 человек</text>
+<line x1="120" y1="244" x2="1590" y2="244" stroke="#6f8aa6" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="120" y="230" font-size="14" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Покров, 0 км</text>
+<line x1="1260" y1="160" x2="1260" y2="300" stroke="#d9e8ff" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="1280" y="190" font-size="16" fill="#d9e8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Игла-4</text>
+<text x="1280" y="216" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">к Венцу</text>
+<text x="180" y="286" font-size="14" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">верх 54,0</text>
+<rect x="300" y="300" width="1120" height="160" rx="12" fill="#0d1e32" stroke="#a8bdd5"/>
+<text x="322" y="338" font-size="21" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 0 «Створ»</text>
+<text x="322" y="366" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">200_000</text>
+<text x="430" y="366" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="396" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Большой Шлюз · Игла-4 · досмотр</text>
+<text x="100" y="342" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">54,0–54,8</text>
+<text x="100" y="366" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="460" width="1120" height="180" rx="12" fill="#0d1e32" stroke="#8fb8ff"/>
+<text x="322" y="498" font-size="21" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 1 «Дозор»</text>
+<text x="322" y="526" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">300_000</text>
+<text x="430" y="526" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="556" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">разведка · орбита · связь</text>
+<text x="100" y="502" font-size="15" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">54,8–55,7</text>
+<text x="100" y="526" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="640" width="1120" height="200" rx="12" fill="#0d1e32" stroke="#ff9b6b"/>
+<text x="322" y="678" font-size="21" fill="#ff9b6b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 2 «Стража»</text>
+<text x="322" y="706" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">350_000</text>
+<text x="430" y="706" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="736" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">штаб Караула · комендатура</text>
+<text x="100" y="682" font-size="15" fill="#ff9b6b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">55,7–56,7</text>
+<text x="100" y="706" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="840" width="1120" height="160" rx="12" fill="#0d1e32" stroke="#c7a4ff"/>
+<text x="322" y="878" font-size="21" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 3 «Тихие»</text>
+<text x="322" y="906" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">200_000</text>
+<text x="430" y="906" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="936" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">контрразведка · ключи</text>
+<text x="100" y="882" font-size="15" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">56,7–57,5</text>
+<text x="100" y="906" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="1000" width="1120" height="240" rx="12" fill="#0d1e32" stroke="#8fe3a6"/>
+<text x="322" y="1038" font-size="21" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 4 «Гарнизон»</text>
+<text x="322" y="1066" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">450_000</text>
+<text x="430" y="1066" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="1096" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">казармы · госпитали · биосад</text>
+<text x="100" y="1042" font-size="15" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">57,5–58,7</text>
+<text x="100" y="1066" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="300" y="1240" width="1120" height="220" rx="12" fill="#0d1e32" stroke="#ffb86b"/>
+<text x="322" y="1278" font-size="21" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОЛЬЦО 5 «Арсенал»</text>
+<text x="322" y="1306" font-size="17" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">400_000</text>
+<text x="430" y="1306" font-size="13" fill="#8fa8c0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">человек</text>
+<text x="322" y="1336" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">оружие · ремонт · полигоны</text>
+<text x="100" y="1282" font-size="15" fill="#ffb86b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">58,7–59,8</text>
+<text x="100" y="1306" font-size="12" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">км</text>
+<rect x="830" y="300" width="60" height="1160" rx="4" fill="#6b6f8a" stroke="#d9e8ff"/>
+<text x="910" y="286" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">ствол «Бастион»</text>
+<text x="180" y="1488" font-size="14" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">низ 59,8</text>
+<rect x="1120" y="1102" width="270" height="34" rx="6" fill="#0a1829" stroke="#8fe3a6"/>
+<text x="1255" y="1125" font-size="13" fill="#8fe3a6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">резервный биосад 5,5 млн</text>
+<text x="120" y="1540" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Рабочие оценки отмечены; канон — в обзорном материале 9–16.</text>
+<text x="120" y="1570" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Внутренние размеры не входят в data/*.json и не являются JSON-каноном.</text>
+<rect x="1680" y="130" width="840" height="1680" rx="18" fill="#0a1829" stroke="#2d4863"/>
+<text x="1712" y="178" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Инженерные цифры</text>
+<text x="1712" y="206" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">канон и рабочие оценки</text>
+<rect x="1712" y="235" width="776" height="166" rx="12" fill="#0d1e32" stroke="#8fb8ff"/>
+<text x="1740" y="275" font-size="18" fill="#8fb8ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КОКОН</text>
+<text x="1740" y="307" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12 якорей, 4 пояса; 3 потерянных — аварийный режим; 90 с до критики.</text>
+<rect x="1712" y="421" width="776" height="166" rx="12" fill="#0d1e32" stroke="#ffd166"/>
+<text x="1740" y="461" font-size="18" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">УБЕЖИЩА</text>
+<text x="1740" y="493" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 крепостей-капсул по 50 000 на 72 часа.</text>
+<rect x="1712" y="607" width="776" height="166" rx="12" fill="#0d1e32" stroke="#ff9b6b"/>
+<text x="1740" y="647" font-size="18" fill="#ff9b6b" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КАРАУЛ</text>
+<text x="1740" y="679" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">180 000 на узел; «Дозор», «Стража», «Тихие».</text>
+<rect x="1712" y="793" width="776" height="166" rx="12" fill="#0d1e32" stroke="#c7a4ff"/>
+<text x="1740" y="833" font-size="18" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">СТРАЖ</text>
+<text x="1740" y="865" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">8 минут автономии; затем доклад и подтверждение человека.</text>
+<rect x="1712" y="979" width="776" height="166" rx="12" fill="#0d1e32" stroke="#ff6f61"/>
+<text x="1740" y="1019" font-size="18" fill="#ff6f61" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КЛЮЧ ЩИТА</text>
+<text x="1740" y="1051" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Две половины: капитан и начальник Караула; не «Порог» и не «Молот».</text>
+<rect x="1712" y="1165" width="776" height="166" rx="12" fill="#0d1e32" stroke="#8fe3a6"/>
+<text x="1740" y="1205" font-size="18" fill="#8fe3a6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">РЕЗЕРВ</text>
+<text x="1740" y="1237" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Биосад 5,5 млн; вода, воздух, энергия; резервный контур.</text>
+<rect x="1712" y="1351" width="776" height="166" rx="12" fill="#0d1e32" stroke="#a8bdd5"/>
+<text x="1740" y="1391" font-size="18" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ВХОД</text>
+<text x="1740" y="1423" font-size="14" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Большой Шлюз · Игла-4 · жилы к Архиву и Пределу · 6 малых Мез.</text>
+<text x="1712" y="1745" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Рабочие оценки: 54,0–59,8 км; толщины колец; привязка убежищ к внешним штольням.</text>
+<text x="60" y="1858" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. Разрез не в масштабе; внутренние размеры — рабочие оценки.</text>
+</svg>

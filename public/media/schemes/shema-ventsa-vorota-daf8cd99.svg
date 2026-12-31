@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800" role="img" aria-labelledby="title desc">
+  <title id="title">Ворота Венца — таможня, карантин и допуск</title>
+  <desc id="desc">Схема маршрутов внешнего потока: опознание, коридор, Воротная служба, пять классов груза и людей, карантин, иглы, порты Покрова и обратный поток.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7e9bb8"/>
+    </marker>
+  </defs>
+  <rect width="2600" height="1800" fill="#081321"/>
+  <text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Ворота Венца: таможня, карантин и допуск</text>
+  <text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема маршрута · не заменяет протоколы · один вход, пять потоков, один выход</text>
+
+<rect x="80" y="145" width="450" height="165" rx="12" fill="#0c1d31" stroke="#4e7699" opacity="0.98"/>
+<text x="98" y="174" font-size="18" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Внешний контур</text>
+<text x="98" y="201" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Сеть Организации — постоянно</text>
+<text x="98" y="225" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Чужие — редко, по ключу Куратора</text>
+<line x1="530" y1="227" x2="565" y2="227" stroke="#6f8ba8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="565" y="145" width="450" height="165" rx="12" fill="#0c1d31" stroke="#6e7fa6" opacity="0.98"/>
+<text x="583" y="174" font-size="18" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Дальний рубеж</text>
+<text x="583" y="201" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Глаза»: код, манифест, силуэт</text>
+<text x="583" y="225" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">нет кода — отказ и тревога</text>
+<text x="583" y="249" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">при угрозе — «Полог» и «Молот»</text>
+<line x1="1015" y1="227" x2="1050" y2="227" stroke="#6f8ba8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1050" y="145" width="430" height="165" rx="12" fill="#0c1d31" stroke="#6f7f9d" opacity="0.98"/>
+<text x="1068" y="174" font-size="18" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Коридор подхода</text>
+<text x="1068" y="201" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">высокий → средний → низкий</text>
+<text x="1068" y="225" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">оружие и двигатели под контролем</text>
+<text x="1068" y="249" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">произвольный манёвр запрещён</text>
+<line x1="1480" y1="227" x2="1515" y2="227" stroke="#6f8ba8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1515" y="145" width="610" height="165" rx="12" fill="#0c1d31" stroke="#ffd166" opacity="0.98"/>
+<text x="1533" y="174" font-size="18" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Воротная служба</text>
+<text x="1533" y="201" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Стол учёта · Досмотр · Пломбы</text>
+<text x="1533" y="225" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Карантинная палата · Холодный стол</text>
+<text x="1533" y="249" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">люди, биология, данные — свои контуры</text>
+<rect x="2190" y="145" width="350" height="165" rx="12" fill="#0c1d31" stroke="#9a7bd0" opacity="0.98"/>
+<text x="2208" y="174" font-size="18" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Куратор</text>
+<text x="2208" y="201" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">внешний ключ</text>
+<text x="2208" y="225" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">особые капсулы</text>
+<text x="2208" y="249" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">гости Ветви — отдельно</text>
+<line x1="2150" y1="227" x2="2185" y2="227" stroke="#7d6aa8" stroke-width="1.6" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="565" y="330" width="450" height="66" rx="12" fill="#1a1118" stroke="#ff7a7a" opacity="0.96"/>
+<text x="583" y="359" font-size="15" fill="#ffd6d6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Без кода и манифеста</text>
+<text x="583" y="386" font-size="13" fill="#f0b8b8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">отказ; при угрозе — «Полог», «Молот», «Тени»</text>
+<rect x="80" y="445" width="230" height="154" rx="12" fill="#0b1a2b" stroke="#ffd166" />
+<text x="100" y="479" font-size="18" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ЛЮДИ</text>
+<text x="100" y="507" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">внешний код 0</text>
+<rect x="340" y="445" width="565" height="154" rx="12" fill="#0c1d31" stroke="#ffd166" opacity="0.98"/>
+<text x="358" y="474" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Людской терминал</text>
+<text x="358" y="501" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">72 ч; при флаге — 14 суток</text>
+<text x="358" y="525" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">медицина, багаж, импланты</text>
+<text x="358" y="549" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">без выхода в Мезу</text>
+<line x1="912" y1="522" x2="943" y2="522" stroke="#ffd166" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="950" y="445" width="565" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="968" y="474" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Уровень 0</text>
+<text x="968" y="501" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">только приёмная и карантин</text>
+<text x="968" y="525" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">допуск — через Куратора</text>
+<text x="968" y="549" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">гости Ветви — отдельной капсулой</text>
+<line x1="1522" y1="522" x2="1543" y2="522" stroke="#ffd166" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="1550" y="445" width="810" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="1568" y="474" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Игла → порт → Большой Шлюз</text>
+<text x="1568" y="501" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 портов Покрова; работают все семь</text>
+<text x="1568" y="525" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">местный контроль Мезы</text>
+<text x="1568" y="549" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">дальше — жилые кольца</text>
+<line x1="311" y1="522" x2="333" y2="522" stroke="#ffd166" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="80" y="625" width="230" height="154" rx="12" fill="#0b1a2b" stroke="#69c9e8" />
+<text x="100" y="659" font-size="18" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">СУХОЙ ГРУЗ</text>
+<text x="100" y="687" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">машины, модули</text>
+<rect x="340" y="625" width="565" height="154" rx="12" fill="#0c1d31" stroke="#69c9e8" opacity="0.98"/>
+<text x="358" y="654" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Сухой терминал</text>
+<text x="358" y="681" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">24 часа</text>
+<text x="358" y="705" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">радиация, химия, масса, пломбы</text>
+<text x="358" y="729" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">сверка манифеста</text>
+<line x1="912" y1="702" x2="943" y2="702" stroke="#69c9e8" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="950" y="625" width="565" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="968" y="654" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Стол учёта</text>
+<text x="968" y="681" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">код, воротный лист, получатель</text>
+<text x="968" y="705" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">разрыв пломбы → «Красный»</text>
+<text x="968" y="729" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">квота и приоритет</text>
+<line x1="1522" y1="702" x2="1543" y2="702" stroke="#69c9e8" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="1550" y="625" width="810" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="1568" y="654" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Игла → порт → Меза</text>
+<text x="1568" y="681" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Большой Шлюз принимающей Мезы</text>
+<text x="1568" y="705" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">дальше — склад и Матрица</text>
+<text x="1568" y="729" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">на Покрове пломба не вскрыта</text>
+<line x1="311" y1="702" x2="333" y2="702" stroke="#69c9e8" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="80" y="805" width="230" height="154" rx="12" fill="#0b1a2b" stroke="#67d897" />
+<text x="100" y="839" font-size="18" fill="#67d897" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ЖИВОЙ ГРУЗ</text>
+<text x="100" y="867" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">биология, еда</text>
+<rect x="340" y="805" width="565" height="154" rx="12" fill="#0c1d31" stroke="#67d897" opacity="0.98"/>
+<text x="358" y="834" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Мокрый терминал</text>
+<text x="358" y="861" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">21 сутки; неизвестное — 30</text>
+<text x="358" y="885" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">карантинная оранжерея</text>
+<text x="358" y="909" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Исток и генетический скрин</text>
+<line x1="912" y1="882" x2="943" y2="882" stroke="#67d897" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="950" y="805" width="565" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="968" y="834" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Карантинная палата</text>
+<text x="968" y="861" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">право вето у Истока</text>
+<text x="968" y="885" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">в Сад — не напрямую</text>
+<text x="968" y="909" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">сначала отдельный контур</text>
+<line x1="1522" y1="882" x2="1543" y2="882" stroke="#67d897" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="1550" y="805" width="810" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="1568" y="834" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Игла → порт → Исток/Сад</text>
+<text x="1568" y="861" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">только после допуска</text>
+<text x="1568" y="885" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">двойная пломба</text>
+<text x="1568" y="909" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">биология не идёт в общий поток</text>
+<line x1="311" y1="882" x2="333" y2="882" stroke="#67d897" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="80" y="985" width="230" height="154" rx="12" fill="#0b1a2b" stroke="#c7a4ff" />
+<text x="100" y="1019" font-size="18" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ДАННЫЕ И ИИ</text>
+<text x="100" y="1047" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">архивы, ядра</text>
+<rect x="340" y="985" width="565" height="154" rx="12" fill="#0c1d31" stroke="#c7a4ff" opacity="0.98"/>
+<text x="358" y="1014" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Холодный терминал</text>
+<text x="358" y="1041" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">72 ч; физический носитель — 7 суток</text>
+<text x="358" y="1065" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">изолированная копия</text>
+<text x="358" y="1089" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">никакого прямого «Нерва»</text>
+<line x1="912" y1="1062" x2="943" y2="1062" stroke="#c7a4ff" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="950" y="985" width="565" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="968" y="1014" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Холодный стол</text>
+<text x="968" y="1041" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">песочница, подписи, проверка кода</text>
+<text x="968" y="1065" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">затем — Нить или Память</text>
+<text x="968" y="1089" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">это отдельный карантин</text>
+<line x1="1522" y1="1062" x2="1543" y2="1062" stroke="#c7a4ff" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="1550" y="985" width="810" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="1568" y="1014" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Игла → Нить/Память</text>
+<text x="1568" y="1041" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">внутренняя сеть только после выпуска</text>
+<text x="1568" y="1065" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Тихие» смотрят высокий объём</text>
+<text x="1568" y="1089" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">без незарегистрированных ядер</text>
+<line x1="311" y1="1062" x2="333" y2="1062" stroke="#c7a4ff" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="80" y="1165" width="230" height="154" rx="12" fill="#0b1a2b" stroke="#ff7a7a" />
+<text x="100" y="1199" font-size="18" fill="#ff7a7a" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">КРАСНЫЙ</text>
+<text x="100" y="1227" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">неизвестное</text>
+<rect x="340" y="1165" width="565" height="154" rx="12" fill="#0c1d31" stroke="#ff7a7a" opacity="0.98"/>
+<text x="358" y="1194" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Красный карантин</text>
+<text x="358" y="1221" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">30 суток или отказ</text>
+<text x="358" y="1245" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">платформа отцепляется</text>
+<text x="358" y="1269" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">обычный поток остановлен</text>
+<line x1="912" y1="1242" x2="943" y2="1242" stroke="#ff7a7a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="950" y="1165" width="565" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="968" y="1194" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Щит + Тихие</text>
+<text x="968" y="1221" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">изоляция, обыск, трибунал</text>
+<text x="968" y="1245" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Исток — биология</text>
+<text x="968" y="1269" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Куратор — внешний код</text>
+<line x1="1522" y1="1242" x2="1543" y2="1242" stroke="#ff7a7a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="1550" y="1165" width="810" height="154" rx="12" fill="#0c1d31" stroke="#36526f" opacity="0.98"/>
+<text x="1568" y="1194" font-size="17" fill="#f0f6fe" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Внутрь нельзя</text>
+<text x="1568" y="1221" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">возврат или уничтожение платформы</text>
+<text x="1568" y="1245" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">люди не спускаются</text>
+<text x="1568" y="1269" font-size="14" fill="#bfd0e3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">решение — Воротный совет и Совет</text>
+<line x1="311" y1="1242" x2="333" y2="1242" stroke="#ff7a7a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="80" y="1355" width="2480" height="392" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="110" y="1397" font-size="22" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Что важно помнить</text>
+<text x="110" y="1447" font-size="18" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Обратный поток</text>
+<text x="110" y="1477" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Меза → игла → порт → Воротный стол → корабль.</text>
+<text x="110" y="1503" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Проверка не отменяется на выходе.</text>
+<text x="1330" y="1447" font-size="18" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Аварийный режим</text>
+<text x="1330" y="1477" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Полный «Полог» — 90 секунд; Покров — 13 минут.</text>
+<text x="1330" y="1503" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Иглы — стоп; «Молот» — 3 ключа + Центр.</text>
+<text x="110" y="1572" font-size="18" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Тени и Ветвь</text>
+<text x="110" y="1602" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Тени» — мимо Ворот, через «Тихих».</text>
+<text x="110" y="1628" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Гости Ветви — отдельная капсула и три ключа.</text>
+<text x="1330" y="1572" font-size="18" fill="#dce8f7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Порт 6</text>
+<text x="1330" y="1602" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Тишина»: порт работает в штатном режиме.</text>
+<text x="1330" y="1628" font-size="14" fill="#b9cbe0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Венец не знает, что находится внутри.</text>
+<text x="60" y="1772" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. 7 портов Покрова; работают все семь, порт 6 обслуживает резерв.</text>
+</svg>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1600" viewBox="0 0 2600 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Межзвёздные перелёты: врата, матка и маршрут к Керну</title>
+  <desc id="desc">Схема: три способа перехода — общие врата, свои врата и прыжок матки; маршрут матка → лихтеры → Венец → карантин → игла → порт Покрова → Меза.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7e9bb8"/>
+    </marker>
+  </defs>
+  <rect width="2600" height="1600" fill="#081321"/>
+  <text x="60" y="55" font-size="34" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОСЬ · Межзвёздные перелёты: врата, матка, Керн</text>
+  <text x="60" y="84" font-size="15" fill="#a8bdd5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Три способа и один маршрут · не в масштабе · не визуальный контракт</text>
+
+<rect x="80" y="130" width="780" height="1400" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="112" y="182" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Три способа</text>
+<text x="112" y="210" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">общее, своё и прыжок</text>
+<rect x="112" y="250" width="710" height="330" rx="14" fill="#0d1e32" stroke="#69c9e8" />
+<text x="140" y="294" font-size="22" fill="#69c9e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ОБЩИЕ ВРАТА</text>
+<text x="140" y="342" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Сеть многих; створы фиксированы.</text>
+<text x="140" y="386" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Обычные корабли; матка не проходит.</text>
+<text x="140" y="430" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Маршрут видят операторы и чужие.</text>
+<text x="140" y="528" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Общий створ Керна — карантинный замок.</text>
+<rect x="112" y="640" width="710" height="330" rx="14" fill="#0d1e32" stroke="#c7a4ff" />
+<text x="140" y="684" font-size="22" fill="#c7a4ff" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">СВОИ ВРАТА</text>
+<text x="140" y="732" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Строит Организация; пары закрыты.</text>
+<text x="140" y="776" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Крупнее: проходят матки.</text>
+<text x="140" y="820" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Нет в общем каталоге и на картах.</text>
+<text x="140" y="918" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Дорого, статично, уязвимо; не только у Организации.</text>
+<rect x="112" y="1030" width="710" height="330" rx="14" fill="#0d1e32" stroke="#ffd166" />
+<text x="140" y="1074" font-size="22" fill="#ffd166" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ПРЫЖОК</text>
+<text x="140" y="1122" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Только матка; маяк и лоцман.</text>
+<text x="140" y="1166" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Без врат; можно выйти к скрытой точке.</text>
+<text x="140" y="1210" font-size="16" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Ложный маяк — приманка; усталость — идея.</text>
+<text x="140" y="1308" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Малые суда сами не прыгают.</text>
+<text x="112" y="1435" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Классы маток: «Ковчег», «Рой», «Свод», боевая «Гроза».</text>
+<text x="112" y="1470" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Дома, союзы и государства могут иметь свои врата и матки, если потянут.</text>
+<rect x="900" y="130" width="1620" height="1400" rx="18" fill="#0a1829" stroke="#2d4863" opacity="0.97"/>
+<text x="940" y="182" font-size="26" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Маршрут к Керну</text>
+<text x="940" y="210" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">матка не входит в орбиту и атмосферу</text>
+<rect x="950" y="260" width="1510" height="104" rx="12" fill="#0d1e32" stroke="#ffd166" />
+<circle cx="992" cy="312" r="22" fill="#081321" stroke="#ffd166" stroke-width="2"/>
+<text x="992" y="318" font-size="17" fill="#ffd166" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<text x="1030" y="302" font-size="20" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Матка на внешнем якоре</text>
+<text x="1030" y="332" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">свой створ или прыжок на маяк</text>
+<line x1="1705" y1="368" x2="1705" y2="397" stroke="#ffd166" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="950" y="405" width="1510" height="104" rx="12" fill="#0d1e32" stroke="#69c9e8" />
+<circle cx="992" cy="457" r="22" fill="#081321" stroke="#69c9e8" stroke-width="2"/>
+<text x="992" y="463" font-size="17" fill="#69c9e8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2</text>
+<text x="1030" y="447" font-size="20" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Лихтеры и катера</text>
+<text x="1030" y="477" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">малые суда без собственного прыжка</text>
+<line x1="1705" y1="513" x2="1705" y2="542" stroke="#69c9e8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="950" y="550" width="1510" height="104" rx="12" fill="#0d1e32" stroke="#6ea8ff" />
+<circle cx="992" cy="602" r="22" fill="#081321" stroke="#6ea8ff" stroke-width="2"/>
+<text x="992" y="608" font-size="17" fill="#6ea8ff" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">3</text>
+<text x="1030" y="592" font-size="20" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Венец: опознание и досмотр</text>
+<text x="1030" y="622" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">«Глаза», код, манифест, пломбы</text>
+<line x1="1705" y1="658" x2="1705" y2="687" stroke="#6ea8ff" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="950" y="695" width="1510" height="104" rx="12" fill="#0d1e32" stroke="#67d897" />
+<circle cx="992" cy="747" r="22" fill="#081321" stroke="#67d897" stroke-width="2"/>
+<text x="992" y="753" font-size="17" fill="#67d897" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">4</text>
+<text x="1030" y="737" font-size="20" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Карантин и таможня</text>
+<text x="1030" y="767" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">люди, сухой груз, живой груз, данные, красный</text>
+<line x1="1705" y1="803" x2="1705" y2="832" stroke="#67d897" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="950" y="840" width="1510" height="104" rx="12" fill="#0d1e32" stroke="#ffb86b" />
+<circle cx="992" cy="892" r="22" fill="#081321" stroke="#ffb86b" stroke-width="2"/>
+<text x="992" y="898" font-size="17" fill="#ffb86b" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">5</text>
+<text x="1030" y="882" font-size="20" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Иглы</text>
+<text x="1030" y="912" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 игл к 7 большим Мезам; порт 6 «Тишина» — штатный резерв</text>
+<line x1="1705" y1="948" x2="1705" y2="977" stroke="#ffb86b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="950" y="985" width="1510" height="104" rx="12" fill="#0d1e32" stroke="#5bd3c5" />
+<circle cx="992" cy="1037" r="22" fill="#081321" stroke="#5bd3c5" stroke-width="2"/>
+<text x="992" y="1043" font-size="17" fill="#5bd3c5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">6</text>
+<text x="1030" y="1027" font-size="20" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Порт Покрова</text>
+<text x="1030" y="1057" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7 портов; работают все семь</text>
+<line x1="1705" y1="1093" x2="1705" y2="1122" stroke="#5bd3c5" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="950" y="1130" width="1510" height="104" rx="12" fill="#0d1e32" stroke="#c7a4ff" />
+<circle cx="992" cy="1182" r="22" fill="#081321" stroke="#c7a4ff" stroke-width="2"/>
+<text x="992" y="1188" font-size="17" fill="#c7a4ff" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">7</text>
+<text x="1030" y="1172" font-size="20" fill="#e7eef8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Большой Шлюз Мезы</text>
+<text x="1030" y="1202" font-size="14" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">местный контроль и путь вниз</text>
+<text x="940" y="1380" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">В нашем случае владелец маток — Организация. Сборка — на её верфях; тяжёлые доки Венца только обслуживают и ремонтируют корпуса.</text>
+<text x="940" y="1415" font-size="15" fill="#c7d7e8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Прыжок без маяка и лоцмана не начинают. Лоцман — инженер-штурман; никаких препаратов и «навигаторов-оракулов».</text>
+<text x="940" y="1450" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Усталость после прыжка зафиксирована как идея; её единицы и пороги пока не заданы.</text>
+<text x="940" y="1490" font-size="15" fill="#9eb3cc" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Общие врата Керна официально закрыты; закрытый трафик идёт через свои врата, прыжковые маршруты и Венец.</text>
+<text x="60" y="1568" font-size="13" fill="#6f8aa6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Схема; не заменяет протоколы. Публичный створ Керна — карантинный замок; свои створы и маршруты скрыты.</text>
+</svg>
